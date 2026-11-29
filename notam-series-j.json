@@ -1,8 +1,8 @@
 {
   "date": "2026-11-29",
-  "reportTime": "10:24",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 62,
+  "noticeCount": 58,
   "areas": [
     {
       "id": "J6612/26",
@@ -875,35 +875,6 @@
       "altitude": "6000FT AMSL \u2013 7500FT AMSL"
     },
     {
-      "id": "J7425/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611280100/2611291100 DAILY 0100-1100",
-      "kind": "polygon",
-      "points": [
-        [
-          17.69151667,
-          99.15487222
-        ],
-        [
-          17.681825,
-          99.15826111
-        ],
-        [
-          17.67595,
-          99.15235278
-        ],
-        [
-          17.68235833,
-          99.14573056
-        ],
-        [
-          17.69151667,
-          99.15487222
-        ]
-      ],
-      "altitude": "GND \u2013 700FT AGL"
-    },
-    {
       "id": "J7427/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612020100/2612061500 DAILY 0100-1500",
@@ -1346,18 +1317,6 @@
       "altitude": "6000FT AMSL \u2013 7500FT AMSL"
     },
     {
-      "id": "J7583/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611270000/2611291100 DAILY 0000-1100",
-      "kind": "circle",
-      "center": [
-        12.55283333,
-        101.68027778
-      ],
-      "radiusMeters": 5556.0,
-      "altitude": "SFC \u2013 800FT AMSL"
-    },
-    {
       "id": "J7585/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612050100/2702281030 DEC 05-20 26-FEB 28 0100-1030",
@@ -1526,18 +1485,6 @@
       "altitude": "GND \u2013 150FT AGL"
     },
     {
-      "id": "J7295/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611270100/2611291100 DAILY 0100-1100",
-      "kind": "circle",
-      "center": [
-        18.73914444,
-        98.87959444
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 148FT AGL"
-    },
-    {
       "id": "J7296/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611271100/2611292000 DAILY 1100-2000",
@@ -1572,18 +1519,6 @@
       ],
       "radiusMeters": 1852.0,
       "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
-      "id": "J7391/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611150000/2611291050 DAILY 0000-1050",
-      "kind": "circle",
-      "center": [
-        20.00304167,
-        99.92023056
-      ],
-      "radiusMeters": 463.0,
-      "altitude": "GND \u2013 98.50FT AGL"
     },
     {
       "id": "J7593/26",
@@ -1634,5 +1569,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-11-29T10:24:42+00:00"
+  "syncedAt": "2026-11-29T11:56:30+00:00"
 }
