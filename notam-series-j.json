@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "reportTime": "00:56",
+  "reportTime": "01:24",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 56,
   "areas": [
@@ -1545,5 +1545,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-11-30T00:56:30+00:00"
+  "syncedAt": "2026-11-30T01:24:38+00:00"
 }
