@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 64,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6612/26",
@@ -940,35 +940,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7472/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2611200000/2611300500 DAILY 0000-0500",
-      "kind": "polygon",
-      "points": [
-        [
-          15.08333333,
-          102.2
-        ],
-        [
-          15.08333333,
-          102.55
-        ],
-        [
-          14.41666667,
-          102.55
-        ],
-        [
-          14.41666667,
-          102.2
-        ],
-        [
-          15.08333333,
-          102.2
-        ]
-      ],
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
       "id": "J7480/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612010200/2612291000 01 08 15 22 29 0200-1000",
@@ -1658,5 +1629,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-11-30T04:56:19+00:00"
+  "syncedAt": "2026-11-30T06:56:28+00:00"
 }
