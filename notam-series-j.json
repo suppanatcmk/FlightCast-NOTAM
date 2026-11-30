@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "reportTime": "02:56",
+  "reportTime": "04:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 61,
+  "noticeCount": 64,
   "areas": [
     {
       "id": "J6612/26",
@@ -1460,6 +1460,47 @@
       "altitude": "GND \u2013 3400FT AMSL"
     },
     {
+      "id": "J7600/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612170600/2612180830 DAILY 0600-0830",
+      "kind": "circle",
+      "center": [
+        14.82027778,
+        100.68138889
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 1500FT AGL"
+    },
+    {
+      "id": "J7602/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2611300415/2612111000 NOV 30 0415-1000, DEC 01-11 0200-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          15.42711389,
+          104.63836944
+        ],
+        [
+          15.38891667,
+          104.63843611
+        ],
+        [
+          15.38885556,
+          104.60359444
+        ],
+        [
+          15.42705278,
+          104.60351944
+        ],
+        [
+          15.42711389,
+          104.63836944
+        ]
+      ],
+      "altitude": "GND \u2013 650FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1558,7 +1599,7 @@
     },
     {
       "id": "J7599/26",
-      "summary": "CENTRE 123749.15N0995712.40E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/1500FT AMSL VTSR (RANONG)",
+      "summary": "CENTRE 123749.15N0995712.40E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/1500FT AMSL VTSB (SURAT THANI)",
       "validityUtc": "2612020230/2612020400 PAPI RWY 16 FLTCK WILL TAKE PLACE RADIUS 6NM",
       "kind": "point",
       "center": [
@@ -1567,6 +1608,18 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 1500FT AMSL"
+    },
+    {
+      "id": "J7601/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612170300/2612170800",
+      "kind": "circle",
+      "center": [
+        9.12677778,
+        99.16477778
+      ],
+      "radiusMeters": 111.12,
+      "altitude": "GND \u2013 295FT AGL"
     },
     {
       "id": "J7590/26",
@@ -1605,5 +1658,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-11-30T02:56:21+00:00"
+  "syncedAt": "2026-11-30T04:56:19+00:00"
 }
