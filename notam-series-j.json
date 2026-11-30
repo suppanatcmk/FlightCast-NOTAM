@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "reportTime": "01:24",
+  "reportTime": "02:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 56,
+  "noticeCount": 61,
   "areas": [
     {
       "id": "J6612/26",
@@ -1412,6 +1412,54 @@
       "altitude": "GND \u2013 UNL"
     },
     {
+      "id": "J7595/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612010600/2612010800",
+      "kind": "circle",
+      "center": [
+        18.01444444,
+        103.96361111
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J7596/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612010300/2612010600",
+      "kind": "circle",
+      "center": [
+        17.86833333,
+        102.73111111
+      ],
+      "radiusMeters": 1852.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J7597/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612010200/2612031300 DAILY 0200-1300",
+      "kind": "circle",
+      "center": [
+        17.10308333,
+        98.97168333
+      ],
+      "radiusMeters": 5556.0,
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
+      "id": "J7598/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612020200/2612040930 DAILY 0200-0930",
+      "kind": "circle",
+      "center": [
+        14.47364722,
+        101.39005278
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 3400FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1509,6 +1557,18 @@
       "altitude": "GND \u2013 296FT AGL"
     },
     {
+      "id": "J7599/26",
+      "summary": "CENTRE 123749.15N0995712.40E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/1500FT AMSL VTSR (RANONG)",
+      "validityUtc": "2612020230/2612020400 PAPI RWY 16 FLTCK WILL TAKE PLACE RADIUS 6NM",
+      "kind": "point",
+      "center": [
+        12.63031944,
+        99.95344444
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 1500FT AMSL"
+    },
+    {
       "id": "J7590/26",
       "summary": "CENTRE 094639N0983508E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/5500FT AMSL VTST (TRANG)",
       "validityUtc": "2612020745/2612030400 02 0745-1030, 03 0200-0400DVOR/DME FLTCK WILL TAKE PLACE RADIUS 7NM",
@@ -1545,5 +1605,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-11-30T01:24:38+00:00"
+  "syncedAt": "2026-11-30T02:56:21+00:00"
 }
