@@ -1,8 +1,8 @@
 {
   "date": "2026-12-01",
-  "reportTime": "02:03",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 53,
+  "noticeCount": 56,
   "areas": [
     {
       "id": "J6612/26",
@@ -1304,6 +1304,47 @@
       "altitude": "GND \u2013 11000FT AGL"
     },
     {
+      "id": "J7606/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612010240/2702281030 DAILY 0100-1030",
+      "kind": "polygon",
+      "points": [
+        [
+          14.57819167,
+          101.10719444
+        ],
+        [
+          14.57717222,
+          101.21744444
+        ],
+        [
+          14.45721389,
+          101.20735278
+        ],
+        [
+          14.45675278,
+          101.11220556
+        ],
+        [
+          14.57819167,
+          101.10719444
+        ]
+      ],
+      "altitude": "GND \u2013 3500FT AGL"
+    },
+    {
+      "id": "J7607/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612011400/2612032000 DAILY 1400-2000",
+      "kind": "circle",
+      "center": [
+        12.28264722,
+        101.65504722
+      ],
+      "radiusMeters": 88896.0,
+      "altitude": "SFC \u2013 5000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1339,6 +1380,18 @@
       "radiusMeters": 27780.0,
       "exclusion": "EXCLUDING PHNOM PENH FIR",
       "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7608/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612070200/2612080500 DAILY 0200-0500",
+      "kind": "circle",
+      "center": [
+        13.76875556,
+        102.31554722
+      ],
+      "radiusMeters": 27780.0,
+      "altitude": "GND \u2013 11000FT AMSL"
     },
     {
       "id": "J7190/26",
@@ -1437,5 +1490,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-01T02:03:05+00:00"
+  "syncedAt": "2026-12-01T03:56:16+00:00"
 }
