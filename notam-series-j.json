@@ -1,8 +1,8 @@
 {
   "date": "2026-12-01",
-  "reportTime": "01:56",
+  "reportTime": "02:03",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 54,
+  "noticeCount": 53,
   "areas": [
     {
       "id": "J6612/26",
@@ -1317,7 +1317,7 @@
     },
     {
       "id": "J7584/26",
-      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBS (BANGKOK/SUVARNABHUMI INTL AIRPORT)",
+      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBW (PRACHIN BURI/WATTHANA NAKHON)",
       "validityUtc": "2612040200/2612040500 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 25NM CENTRE",
       "kind": "point",
       "center": [
@@ -1325,18 +1325,6 @@
         100.60555556
       ],
       "pointRole": "location",
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7538/26",
-      "summary": "ILS/DME RWY 01 FLTCK WILL TAKE PLACE",
-      "validityUtc": "2611292230/2612010200 DAILY 2230-0200",
-      "kind": "circle",
-      "center": [
-        13.68583333,
-        100.74888889
-      ],
-      "radiusMeters": 46300.0,
       "altitude": "GND \u2013 3000FT AMSL"
     },
     {
@@ -1449,5 +1437,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-01T01:56:56+00:00"
+  "syncedAt": "2026-12-01T02:03:05+00:00"
 }
