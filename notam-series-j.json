@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "reportTime": "05:56",
+  "reportTime": "07:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 56,
   "areas": [
@@ -1042,18 +1042,6 @@
       "altitude": "6000FT AMSL \u2013 7500FT AMSL"
     },
     {
-      "id": "J7579/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612020200/2612021100",
-      "kind": "circle",
-      "center": [
-        13.67013889,
-        99.73408333
-      ],
-      "radiusMeters": 5556.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7581/26",
       "summary": "AERIAL PHOTO WILL TAKE PLACE",
       "validityUtc": "2612030000/2612251000 DAILY 0000-1000",
@@ -1202,18 +1190,6 @@
       "altitude": "GND \u2013 6000FT AGL"
     },
     {
-      "id": "J7596/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612010300/2612010600",
-      "kind": "circle",
-      "center": [
-        17.86833333,
-        102.73111111
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
       "id": "J7597/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612010200/2612031300 DAILY 0200-1300",
@@ -1343,6 +1319,56 @@
       ],
       "radiusMeters": 88896.0,
       "altitude": "SFC \u2013 5000FT AMSL"
+    },
+    {
+      "id": "J7610/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612021200/2612091600 02 09 1200-1600",
+      "kind": "polygon",
+      "points": [
+        [
+          15.17920833,
+          100.922875
+        ],
+        [
+          15.16349167,
+          100.92465
+        ],
+        [
+          15.16666667,
+          100.89026389
+        ],
+        [
+          15.17920833,
+          100.922875
+        ]
+      ],
+      "altitude": "GND \u2013 11000FT AGL"
+    },
+    {
+      "id": "J7611/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612171200/2612241600 17 24 1200-1600",
+      "kind": "polygon",
+      "points": [
+        [
+          15.17920833,
+          100.922875
+        ],
+        [
+          15.16349167,
+          100.92465
+        ],
+        [
+          15.16666667,
+          100.89026389
+        ],
+        [
+          15.17920833,
+          100.922875
+        ]
+      ],
+      "altitude": "GND \u2013 11000FT AGL"
     },
     {
       "id": "J6980/26",
@@ -1490,5 +1516,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-01T05:56:22+00:00"
+  "syncedAt": "2026-12-01T07:56:21+00:00"
 }
