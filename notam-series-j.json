@@ -1,8 +1,8 @@
 {
   "date": "2026-12-01",
-  "reportTime": "13:56",
+  "reportTime": "15:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 56,
+  "noticeCount": 55,
   "areas": [
     {
       "id": "J6612/26",
@@ -972,35 +972,6 @@
       "altitude": "SFC \u2013 800FT AMSL"
     },
     {
-      "id": "J7568/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2611282200/2612011400 28 30 2200-1400",
-      "kind": "polygon",
-      "points": [
-        [
-          14.99116667,
-          100.83969444
-        ],
-        [
-          14.97413889,
-          100.861
-        ],
-        [
-          14.93422222,
-          100.83266667
-        ],
-        [
-          14.95,
-          100.81630556
-        ],
-        [
-          14.99116667,
-          100.83969444
-        ]
-      ],
-      "altitude": "GND \u2013 15000FT AGL"
-    },
-    {
       "id": "J7571/26",
       "summary": "PJE WILL TAKE PLACE",
       "validityUtc": "2612020700/2612051100 02 05 0700-1100",
@@ -1516,5 +1487,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-01T13:56:25+00:00"
+  "syncedAt": "2026-12-01T15:56:27+00:00"
 }
