@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "reportTime": "14:56",
+  "reportTime": "15:41",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 62,
   "areas": [
     {
       "id": "J6612/26",
@@ -1591,7 +1591,7 @@
     },
     {
       "id": "J7584/26",
-      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBL (LOP BURI/KHOK KATHIAM)",
+      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBP (PRACHUAP KHIRI KHAN)",
       "validityUtc": "2612040200/2612040500 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 25NM CENTRE",
       "kind": "point",
       "center": [
@@ -1600,18 +1600,6 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7621/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612021030/2612021500",
-      "kind": "circle",
-      "center": [
-        14.87463889,
-        100.66338889
-      ],
-      "radiusMeters": 22224.0,
-      "altitude": "GND \u2013 2000FT AMSL"
     },
     {
       "id": "J7622/26",
@@ -1725,5 +1713,5 @@
       "altitude": "GND \u2013 296FT AGL"
     }
   ],
-  "syncedAt": "2026-12-02T14:56:36+00:00"
+  "syncedAt": "2026-12-02T15:41:27+00:00"
 }
