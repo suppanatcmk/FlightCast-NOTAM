@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 52,
+  "noticeCount": 56,
   "areas": [
     {
       "id": "J6612/26",
@@ -1318,6 +1318,114 @@
       "altitude": "GND \u2013 11000FT AGL"
     },
     {
+      "id": "J7613/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612050130/2612060930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          18.69571111,
+          100.68743611
+        ],
+        [
+          18.69571111,
+          100.74485
+        ],
+        [
+          18.64098889,
+          100.74485
+        ],
+        [
+          18.64098889,
+          100.68743611
+        ],
+        [
+          18.69571111,
+          100.68743611
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7614/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612030900/2612251100 03 0900-1300, 10 18 25 0500-1100",
+      "kind": "polygon",
+      "points": [
+        [
+          15.35,
+          100.88607778
+        ],
+        [
+          15.31911944,
+          100.91520556
+        ],
+        [
+          15.307725,
+          100.88775833
+        ],
+        [
+          15.35,
+          100.88607778
+        ]
+      ],
+      "altitude": "GND \u2013 11000FT AGL"
+    },
+    {
+      "id": "J7615/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612041200/2612270500 04 11 19 26 1200-1600 2300-0500",
+      "kind": "polygon",
+      "points": [
+        [
+          15.18654722,
+          100.91010556
+        ],
+        [
+          15.16626667,
+          100.927825
+        ],
+        [
+          15.16134167,
+          100.91121944
+        ],
+        [
+          15.18654722,
+          100.91010556
+        ]
+      ],
+      "altitude": "GND \u2013 11000FT AGL"
+    },
+    {
+      "id": "J7616/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612030130/2612040930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          17.12148889,
+          100.91690278
+        ],
+        [
+          17.12148889,
+          100.96443333
+        ],
+        [
+          17.06683333,
+          100.96443333
+        ],
+        [
+          17.06683333,
+          100.91690278
+        ],
+        [
+          17.12148889,
+          100.91690278
+        ]
+      ],
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1451,5 +1559,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-02T01:56:14+00:00"
+  "syncedAt": "2026-12-02T03:56:21+00:00"
 }
