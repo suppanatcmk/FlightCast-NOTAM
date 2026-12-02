@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 56,
+  "noticeCount": 59,
   "areas": [
     {
       "id": "J6612/26",
@@ -1426,6 +1426,84 @@
       "altitude": "GND \u2013 3300FT AGL"
     },
     {
+      "id": "J7617/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612040300/2612091100 04 08 09 0300-1100",
+      "kind": "polygon",
+      "points": [
+        [
+          15.36388889,
+          100.54305556
+        ],
+        [
+          14.97611111,
+          100.68861111
+        ],
+        [
+          14.94138889,
+          100.59166667
+        ],
+        [
+          15.32916667,
+          100.44583333
+        ],
+        [
+          15.36388889,
+          100.54305556
+        ]
+      ],
+      "altitude": "GND \u2013 13000FT AMSL"
+    },
+    {
+      "id": "J7618/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612040300/2612091100 04 08 09 0300-1100",
+      "kind": "polygon",
+      "points": [
+        [
+          15.695,
+          100.44361111
+        ],
+        [
+          15.69388889,
+          100.58333333
+        ],
+        [
+          15.55833333,
+          100.5825
+        ],
+        [
+          15.55944444,
+          100.54361111
+        ],
+        [
+          15.36388889,
+          100.54305556
+        ],
+        [
+          15.32944444,
+          100.44583333
+        ],
+        [
+          15.695,
+          100.44361111
+        ]
+      ],
+      "altitude": "GND \u2013 FL240"
+    },
+    {
+      "id": "J7619/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612071000/2612081659 07 1000-1659 08 0400-1659",
+      "kind": "circle",
+      "center": [
+        13.72638889,
+        100.51083333
+      ],
+      "radiusMeters": 1037.12,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1499,18 +1577,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7599/26",
-      "summary": "CENTRE 123749.15N0995712.40E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/1500FT AMSL VTSB (SURAT THANI)",
-      "validityUtc": "2612020230/2612020400 PAPI RWY 16 FLTCK WILL TAKE PLACE RADIUS 6NM",
-      "kind": "point",
-      "center": [
-        12.63031944,
-        99.95344444
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 1500FT AMSL"
-    },
-    {
       "id": "J7601/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612170300/2612170800",
@@ -1559,5 +1625,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-02T03:56:21+00:00"
+  "syncedAt": "2026-12-02T05:56:21+00:00"
 }
