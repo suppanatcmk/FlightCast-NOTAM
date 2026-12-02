@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "reportTime": "05:56",
+  "reportTime": "07:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 59,
+  "noticeCount": 61,
   "areas": [
     {
       "id": "J6612/26",
@@ -1517,7 +1517,7 @@
     },
     {
       "id": "J7584/26",
-      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBW (PRACHIN BURI/WATTHANA NAKHON)",
+      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBL (LOP BURI/KHOK KATHIAM)",
       "validityUtc": "2612040200/2612040500 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 25NM CENTRE",
       "kind": "point",
       "center": [
@@ -1525,6 +1525,31 @@
         100.60555556
       ],
       "pointRole": "location",
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7621/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612021030/2612021500",
+      "kind": "circle",
+      "center": [
+        14.87463889,
+        100.66338889
+      ],
+      "radiusMeters": 22224.0,
+      "altitude": "GND \u2013 2000FT AMSL"
+    },
+    {
+      "id": "J7622/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612070800/2612071100",
+      "kind": "circle",
+      "center": [
+        11.78841667,
+        99.804625
+      ],
+      "radiusMeters": 18520.0,
+      "exclusion": "EXCLUDING YANGON FIR",
       "altitude": "GND \u2013 3000FT AMSL"
     },
     {
@@ -1625,5 +1650,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-02T05:56:21+00:00"
+  "syncedAt": "2026-12-02T07:56:22+00:00"
 }
