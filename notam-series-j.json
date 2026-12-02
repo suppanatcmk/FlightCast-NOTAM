@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "reportTime": "07:56",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 61,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6612/26",
@@ -1504,6 +1504,35 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
+      "id": "J7624/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612042230/2612081300 DAILY 2230-0300 1100-1300",
+      "kind": "polygon",
+      "points": [
+        [
+          14.98233333,
+          100.84036111
+        ],
+        [
+          14.97552778,
+          100.85119444
+        ],
+        [
+          14.93052778,
+          100.82672222
+        ],
+        [
+          14.93938889,
+          100.81605556
+        ],
+        [
+          14.98233333,
+          100.84036111
+        ]
+      ],
+      "altitude": "GND \u2013 15000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1551,6 +1580,19 @@
       "radiusMeters": 18520.0,
       "exclusion": "EXCLUDING YANGON FIR",
       "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7625/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612040200/2612080500 04 08 0200-0500",
+      "kind": "circle",
+      "center": [
+        11.78841667,
+        99.804625
+      ],
+      "radiusMeters": 37040.0,
+      "exclusion": "EXCLUDING YANGON FIR",
+      "altitude": "GND \u2013 10000FT AMSL"
     },
     {
       "id": "J7604/26",
@@ -1650,5 +1692,5 @@
       "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-02T07:56:22+00:00"
+  "syncedAt": "2026-12-02T09:56:50+00:00"
 }
