@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 62,
   "areas": [
     {
       "id": "J6612/26",
@@ -1678,19 +1678,7 @@
       ],
       "radiusMeters": 3333.6,
       "altitude": "GND \u2013 296FT AGL"
-    },
-    {
-      "id": "J7588/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612020300/2612021100",
-      "kind": "circle",
-      "center": [
-        17.47038889,
-        101.72286111
-      ],
-      "radiusMeters": 555.6,
-      "altitude": "GND \u2013 300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-02T09:56:50+00:00"
+  "syncedAt": "2026-12-02T11:56:23+00:00"
 }
