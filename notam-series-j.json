@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "reportTime": "10:56",
+  "reportTime": "12:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 68,
   "areas": [
@@ -1853,5 +1853,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-03T10:56:24+00:00"
+  "syncedAt": "2026-12-03T12:56:14+00:00"
 }
