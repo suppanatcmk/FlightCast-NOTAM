@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "reportTime": "08:56",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 68,
   "areas": [
@@ -1100,30 +1100,6 @@
       "altitude": "GND \u2013 3500FT AMSL"
     },
     {
-      "id": "J7587/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612010000/2612031000 DAILY 0000-1000",
-      "kind": "circle",
-      "center": [
-        12.43616667,
-        99.86611111
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 1000FT AMSL"
-    },
-    {
-      "id": "J7592/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611280130/2612031000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        16.89288056,
-        102.2745
-      ],
-      "radiusMeters": 3333.6,
-      "altitude": "GND \u2013 650FT AGL"
-    },
-    {
       "id": "J7594/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2611280615/2612281100",
@@ -1783,6 +1759,18 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
+      "id": "J7637/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612040000/2612040400",
+      "kind": "circle",
+      "center": [
+        18.29841667,
+        99.49689444
+      ],
+      "radiusMeters": 148.16,
+      "altitude": "GND \u2013 148FT AGL"
+    },
+    {
       "id": "J7601/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612170300/2612170800",
@@ -1834,6 +1822,18 @@
         ]
       ],
       "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7638/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612040100/2612061000 DAILY 0100-1000",
+      "kind": "circle",
+      "center": [
+        14.94283333,
+        102.29883889
+      ],
+      "radiusMeters": 1852.0,
+      "altitude": "GND \u2013 295FT AGL"
     }
   ],
   "unmapped": [
@@ -1853,5 +1853,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-03T08:56:16+00:00"
+  "syncedAt": "2026-12-03T10:56:24+00:00"
 }
