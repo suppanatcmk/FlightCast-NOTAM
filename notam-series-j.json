@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "reportTime": "06:56",
+  "reportTime": "08:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 69,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6612/26",
@@ -1783,30 +1783,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7634/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612030700/2612030800",
-      "kind": "circle",
-      "center": [
-        18.76065833,
-        98.92866389
-      ],
-      "radiusMeters": 370.4,
-      "altitude": "GND \u2013 300FT AGL"
-    },
-    {
-      "id": "J7635/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612030700/2612030800",
-      "kind": "circle",
-      "center": [
-        18.75988889,
-        98.94622222
-      ],
-      "radiusMeters": 370.4,
-      "altitude": "GND \u2013 300FT AGL"
-    },
-    {
       "id": "J7601/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612170300/2612170800",
@@ -1870,7 +1846,12 @@
       "id": "J7405/26",
       "validityUtc": "2611230100/2612070100",
       "notice": "TRIGGER NOTAM NON-AIRAC AIP SUP A37/26 WEF 23 NOV 2026 TIL 25 DEC 2026 MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATIONGND/FL400"
+    },
+    {
+      "id": "J7636/26",
+      "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
+      "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-03T06:56:20+00:00"
+  "syncedAt": "2026-12-03T08:56:16+00:00"
 }
