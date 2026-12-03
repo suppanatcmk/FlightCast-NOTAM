@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 62,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6612/26",
@@ -1578,6 +1578,83 @@
       "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     },
     {
+      "id": "J7628/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612050030/2612061000 DAILY 0030-1000",
+      "kind": "circle",
+      "center": [
+        15.48334722,
+        101.30321111
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7629/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612050030/2612061000 DAILY 0030-1000",
+      "kind": "circle",
+      "center": [
+        15.29426667,
+        101.44831111
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7630/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612050030/2612061000 DAILY 0030-1000",
+      "kind": "circle",
+      "center": [
+        15.49204444,
+        100.99011389
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7631/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612070100/2612301000 07-11, 14-18, 21-25, 28-30 0100-1000",
+      "kind": "circle",
+      "center": [
+        13.72201111,
+        100.53383333
+      ],
+      "radiusMeters": 129.64,
+      "altitude": "GND \u2013 800FT AGL"
+    },
+    {
+      "id": "J7633/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612050030/2612071000 DAILY 0030-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          14.65435556,
+          101.9276
+        ],
+        [
+          14.65435556,
+          102.14803056
+        ],
+        [
+          14.44099167,
+          102.15628333
+        ],
+        [
+          14.44193056,
+          101.9242
+        ],
+        [
+          14.65435556,
+          101.9276
+        ]
+      ],
+      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1711,7 +1788,36 @@
       ],
       "radiusMeters": 3333.6,
       "altitude": "GND \u2013 296FT AGL"
+    },
+    {
+      "id": "J7632/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612040030/2612051000 DAILY 0030-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          15.08910833,
+          102.17943333
+        ],
+        [
+          14.93013056,
+          102.26585833
+        ],
+        [
+          14.77881944,
+          101.97732778
+        ],
+        [
+          14.93556389,
+          101.89236111
+        ],
+        [
+          15.08910833,
+          102.17943333
+        ]
+      ],
+      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-03T01:56:14+00:00"
+  "syncedAt": "2026-12-03T03:56:17+00:00"
 }
