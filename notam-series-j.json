@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "reportTime": "12:56",
+  "reportTime": "14:57",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 67,
   "areas": [
     {
       "id": "J6612/26",
@@ -1113,18 +1113,6 @@
       "altitude": "GND \u2013 UNL"
     },
     {
-      "id": "J7597/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612010200/2612031300 DAILY 0200-1300",
-      "kind": "circle",
-      "center": [
-        17.10308333,
-        98.97168333
-      ],
-      "radiusMeters": 5556.0,
-      "altitude": "GND \u2013 3300FT AGL"
-    },
-    {
       "id": "J7598/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612020200/2612040930 DAILY 0200-0930",
@@ -1853,5 +1841,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-03T12:56:14+00:00"
+  "syncedAt": "2026-12-03T14:57:25+00:00"
 }
