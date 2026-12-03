@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "reportTime": "03:56",
+  "reportTime": "04:38",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 67,
   "areas": [
     {
       "id": "J6612/26",
@@ -1504,6 +1504,35 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
+      "id": "J7620/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612080300/2612090530 DAILY 0300-0530",
+      "kind": "polygon",
+      "points": [
+        [
+          18.70425278,
+          98.52069444
+        ],
+        [
+          14.88304167,
+          100.700025
+        ],
+        [
+          14.80317222,
+          100.54880278
+        ],
+        [
+          18.62278056,
+          98.36729722
+        ],
+        [
+          18.70425278,
+          98.52069444
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
       "id": "J7624/26",
       "summary": "GUN FRNG WILL TAKE PLACE",
       "validityUtc": "2612042230/2612081300 DAILY 2230-0300 1100-1300",
@@ -1766,18 +1795,6 @@
       "altitude": "GND \u2013 295FT AGL"
     },
     {
-      "id": "J7590/26",
-      "summary": "CENTRE 094639N0983508E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/5500FT AMSL VTST (TRANG)",
-      "validityUtc": "2612020745/2612030400 02 0745-1030, 03 0200-0400DVOR/DME FLTCK WILL TAKE PLACE RADIUS 7NM",
-      "kind": "point",
-      "center": [
-        9.7775,
-        98.58555556
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 5500FT AMSL"
-    },
-    {
       "id": "J7570/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
@@ -1819,5 +1836,17 @@
       "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-03T03:56:17+00:00"
+  "unmapped": [
+    {
+      "id": "J6983/26",
+      "validityUtc": "2609300315/2612311659VT R3 ACTGND/6000FT AMSL",
+      "notice": ""
+    },
+    {
+      "id": "J7405/26",
+      "validityUtc": "2611230100/2612070100",
+      "notice": "TRIGGER NOTAM NON-AIRAC AIP SUP A37/26 WEF 23 NOV 2026 TIL 25 DEC 2026 MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATIONGND/FL400"
+    }
+  ],
+  "syncedAt": "2026-12-03T04:38:24+00:00"
 }
