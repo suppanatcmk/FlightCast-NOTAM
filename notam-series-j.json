@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 69,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6612/26",
@@ -1665,6 +1665,18 @@
       "altitude": "SFC \u2013 5000FT AMSL"
     },
     {
+      "id": "J7643/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612060130/2612121000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        18.98081944,
+        99.28661389
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 500FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1675,18 +1687,6 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
-      "id": "J7584/26",
-      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBL (LOP BURI/KHOK KATHIAM)",
-      "validityUtc": "2612040200/2612040500 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 25NM CENTRE",
-      "kind": "point",
-      "center": [
-        13.91444444,
-        100.60555556
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 3000FT AMSL"
     },
     {
       "id": "J7640/26",
@@ -1788,18 +1788,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7637/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612040000/2612040400",
-      "kind": "circle",
-      "center": [
-        18.29841667,
-        99.49689444
-      ],
-      "radiusMeters": 148.16,
-      "altitude": "GND \u2013 148FT AGL"
-    },
-    {
       "id": "J7601/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612170300/2612170800",
@@ -1882,5 +1870,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-04T03:56:35+00:00"
+  "syncedAt": "2026-12-04T05:56:19+00:00"
 }
