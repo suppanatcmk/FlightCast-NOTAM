@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 66,
+  "noticeCount": 69,
   "areas": [
     {
       "id": "J6612/26",
@@ -1624,6 +1624,47 @@
       "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     },
     {
+      "id": "J7641/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612071200/2612071430 1200-1230 1400-1430",
+      "kind": "circle",
+      "center": [
+        8.45009444,
+        99.95268611
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7642/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612070200/2612070600",
+      "kind": "polygon",
+      "points": [
+        [
+          8.5,
+          97.41666667
+        ],
+        [
+          8.5,
+          97.78333333
+        ],
+        [
+          8.0,
+          97.78333333
+        ],
+        [
+          8.0,
+          97.66666667
+        ],
+        [
+          8.5,
+          97.41666667
+        ]
+      ],
+      "altitude": "SFC \u2013 5000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1637,7 +1678,7 @@
     },
     {
       "id": "J7584/26",
-      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBP (PRACHUAP KHIRI KHAN)",
+      "summary": "135452N1003620E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL VTBL (LOP BURI/KHOK KATHIAM)",
       "validityUtc": "2612040200/2612040500 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 25NM CENTRE",
       "kind": "point",
       "center": [
@@ -1646,6 +1687,18 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7640/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612110100/2612111000",
+      "kind": "circle",
+      "center": [
+        14.8075,
+        100.69833333
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 1500FT AGL"
     },
     {
       "id": "J7622/26",
@@ -1826,8 +1879,8 @@
     {
       "id": "J7636/26",
       "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
-      "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-04T01:56:51+00:00"
+  "syncedAt": "2026-12-04T03:56:35+00:00"
 }
