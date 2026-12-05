@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "reportTime": "09:56",
+  "reportTime": "10:43",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 72,
+  "noticeCount": 71,
   "areas": [
     {
       "id": "J6612/26",
@@ -1824,35 +1824,6 @@
       "altitude": "GND \u2013 296FT AGL"
     },
     {
-      "id": "J7632/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612040030/2612051000 DAILY 0030-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          15.08910833,
-          102.17943333
-        ],
-        [
-          14.93013056,
-          102.26585833
-        ],
-        [
-          14.77881944,
-          101.97732778
-        ],
-        [
-          14.93556389,
-          101.89236111
-        ],
-        [
-          15.08910833,
-          102.17943333
-        ]
-      ],
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
       "id": "J7638/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612040100/2612061000 DAILY 0100-1000",
@@ -1892,5 +1863,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-05T09:56:24+00:00"
+  "syncedAt": "2026-12-05T10:43:24+00:00"
 }
