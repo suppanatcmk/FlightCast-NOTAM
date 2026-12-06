@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "reportTime": "02:56",
+  "reportTime": "04:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 71,
+  "noticeCount": 69,
   "areas": [
     {
       "id": "J6612/26",
@@ -1851,17 +1851,7 @@
       "id": "J7636/26",
       "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
-    },
-    {
-      "id": "J7646/26",
-      "validityUtc": "2612050100/2612060400DAILY 0100-0400VT D43 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
-    },
-    {
-      "id": "J7647/26",
-      "validityUtc": "2612050100/2612060400DAILY 0100-0400VT D30W AREA 1 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-06T02:56:15+00:00"
+  "syncedAt": "2026-12-06T04:56:24+00:00"
 }
