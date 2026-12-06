@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
-  "reportTime": "08:52",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 72,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6612/26",
@@ -1222,35 +1222,6 @@
       "altitude": "GND \u2013 11000FT AGL"
     },
     {
-      "id": "J7613/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612050130/2612060930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          18.69571111,
-          100.68743611
-        ],
-        [
-          18.69571111,
-          100.74485
-        ],
-        [
-          18.64098889,
-          100.74485
-        ],
-        [
-          18.64098889,
-          100.68743611
-        ],
-        [
-          18.69571111,
-          100.68743611
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
       "id": "J7614/26",
       "summary": "GUN FRNG WILL TAKE PLACE",
       "validityUtc": "2612030900/2612251100 03 0900-1300, 10 18 25 0500-1100",
@@ -1435,42 +1406,6 @@
         ]
       ],
       "altitude": "GND \u2013 15000FT AGL"
-    },
-    {
-      "id": "J7628/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612050030/2612061000 DAILY 0030-1000",
-      "kind": "circle",
-      "center": [
-        15.48334722,
-        101.30321111
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7629/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612050030/2612061000 DAILY 0030-1000",
-      "kind": "circle",
-      "center": [
-        15.29426667,
-        101.44831111
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7630/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612050030/2612061000 DAILY 0030-1000",
-      "kind": "circle",
-      "center": [
-        15.49204444,
-        100.99011389
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     },
     {
       "id": "J7631/26",
@@ -1689,6 +1624,18 @@
       "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     },
     {
+      "id": "J7659/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612070130/2612101000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        14.62914167,
+        100.93668333
+      ],
+      "radiusMeters": 11926.88,
+      "altitude": "GND \u2013 700FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1858,18 +1805,6 @@
       ],
       "radiusMeters": 3333.6,
       "altitude": "GND \u2013 296FT AGL"
-    },
-    {
-      "id": "J7638/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612040100/2612061000 DAILY 0100-1000",
-      "kind": "circle",
-      "center": [
-        14.94283333,
-        102.29883889
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 295FT AGL"
     }
   ],
   "unmapped": [
@@ -1889,5 +1824,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-06T08:52:37+00:00"
+  "syncedAt": "2026-12-06T10:56:18+00:00"
 }
