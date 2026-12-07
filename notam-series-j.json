@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 66,
+  "noticeCount": 61,
   "areas": [
     {
       "id": "J6612/26",
@@ -1379,35 +1379,6 @@
       "altitude": "GND \u2013 800FT AGL"
     },
     {
-      "id": "J7633/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612050030/2612071000 DAILY 0030-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          14.65435556,
-          101.9276
-        ],
-        [
-          14.65435556,
-          102.14803056
-        ],
-        [
-          14.44099167,
-          102.15628333
-        ],
-        [
-          14.44193056,
-          101.9242
-        ],
-        [
-          14.65435556,
-          101.9276
-        ]
-      ],
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
       "id": "J7641/26",
       "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
       "validityUtc": "2612071200/2612071430 1200-1230 1400-1430",
@@ -1492,42 +1463,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7656/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612070030/2612071000",
-      "kind": "circle",
-      "center": [
-        15.29426667,
-        101.44831111
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7657/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612070030/2612071000",
-      "kind": "circle",
-      "center": [
-        15.48334722,
-        101.30321111
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7658/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612070030/2612071000",
-      "kind": "circle",
-      "center": [
-        15.49204444,
-        100.99011389
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
     },
     {
       "id": "J7659/26",
@@ -1634,19 +1569,6 @@
       ],
       "radiusMeters": 9260.0,
       "altitude": "GND \u2013 1500FT AGL"
-    },
-    {
-      "id": "J7622/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612070800/2612071100",
-      "kind": "circle",
-      "center": [
-        11.78841667,
-        99.804625
-      ],
-      "radiusMeters": 18520.0,
-      "exclusion": "EXCLUDING YANGON FIR",
-      "altitude": "GND \u2013 3000FT AMSL"
     },
     {
       "id": "J7625/26",
@@ -1795,5 +1717,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-07T09:56:22+00:00"
+  "syncedAt": "2026-12-07T11:56:13+00:00"
 }
