@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "reportTime": "07:43",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 64,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6612/26",
@@ -15,18 +15,6 @@
       ],
       "radiusMeters": 5556.0,
       "altitude": "GND \u2013 9000FT AMSL"
-    },
-    {
-      "id": "J6613/26",
-      "summary": "PJE WILL TAKE PLACE",
-      "validityUtc": "2609100200/2612080900 DAILY 0200-0300 0400-0500 0600-0700 0800-0900",
-      "kind": "circle",
-      "center": [
-        13.14027778,
-        101.04666667
-      ],
-      "radiusMeters": 5556.0,
-      "altitude": "GND \u2013 FL130"
     },
     {
       "id": "J6939/26",
@@ -1465,35 +1453,6 @@
       "altitude": "GND \u2013 700FT AGL"
     },
     {
-      "id": "J7660/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612070130/2612080930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          19.24652222,
-          100.21316667
-        ],
-        [
-          19.24652222,
-          100.33104167
-        ],
-        [
-          19.10297778,
-          100.33104167
-        ],
-        [
-          19.10297778,
-          100.21316667
-        ],
-        [
-          19.24652222,
-          100.21316667
-        ]
-      ],
-      "altitude": "GND \u2013 3300FT AGL"
-    },
-    {
       "id": "J7661/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612070130/2612101000 DAILY 0130-1000",
@@ -1685,6 +1644,18 @@
       "altitude": "GND \u2013 6000FT AGL"
     },
     {
+      "id": "J7670/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612091000/2612091500",
+      "kind": "circle",
+      "center": [
+        19.30771667,
+        97.96166667
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1500FT AGL"
+    },
+    {
       "id": "J7650/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612080130/2612081030",
@@ -1769,5 +1740,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-08T07:43:38+00:00"
+  "syncedAt": "2026-12-08T09:56:22+00:00"
 }
