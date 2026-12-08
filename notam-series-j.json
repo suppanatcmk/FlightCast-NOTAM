@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 59,
+  "noticeCount": 64,
   "areas": [
     {
       "id": "J6612/26",
@@ -1535,6 +1535,30 @@
       "altitude": "GND \u2013 3300FT AGL"
     },
     {
+      "id": "J7666/26",
+      "summary": "PJE WILL TAKE PLACE",
+      "validityUtc": "2612080230/2701051130 DEC 08 0230-1130, 09-JAN 05 0030-1130",
+      "kind": "circle",
+      "center": [
+        17.50480556,
+        103.54958333
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 FL130"
+    },
+    {
+      "id": "J7667/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612091030/2612091400",
+      "kind": "circle",
+      "center": [
+        18.91461944,
+        98.937625
+      ],
+      "radiusMeters": 1852.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1657,6 +1681,42 @@
       "altitude": "GND \u2013 148FT AGL"
     },
     {
+      "id": "J7663/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612081020/2612081130",
+      "kind": "circle",
+      "center": [
+        18.29628889,
+        99.51829167
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J7664/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612081130/2612081230",
+      "kind": "circle",
+      "center": [
+        18.28033333,
+        99.51276111
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J7665/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612081230/2612081400",
+      "kind": "circle",
+      "center": [
+        18.26599167,
+        99.49445
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
       "id": "J7601/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612170300/2612170800",
@@ -1693,5 +1753,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-08T01:56:51+00:00"
+  "syncedAt": "2026-12-08T03:56:18+00:00"
 }
