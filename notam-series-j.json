@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "reportTime": "17:56",
+  "reportTime": "19:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 57,
   "areas": [
@@ -1651,5 +1651,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-08T17:56:21+00:00"
+  "syncedAt": "2026-12-08T19:56:19+00:00"
 }
