@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "reportTime": "13:56",
+  "reportTime": "15:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 59,
+  "noticeCount": 58,
   "areas": [
     {
       "id": "J6939/26",
@@ -1615,18 +1615,6 @@
       "altitude": "GND \u2013 1500FT AGL"
     },
     {
-      "id": "J7665/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612081230/2612081400",
-      "kind": "circle",
-      "center": [
-        18.26599167,
-        99.49445
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
       "id": "J7671/26",
       "summary": "ILS/DME RWY 32 FLTCK WILL TAKE PLACE",
       "validityUtc": "2612170600/2612181100 17 0600-1100 18 0200-0500 0700-1100",
@@ -1675,5 +1663,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-08T13:56:27+00:00"
+  "syncedAt": "2026-12-08T15:56:51+00:00"
 }
