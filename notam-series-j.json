@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 64,
   "areas": [
@@ -1559,6 +1559,47 @@
       "altitude": "GND \u2013 6000FT AGL"
     },
     {
+      "id": "J7668/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612080448/2612091000 08 0448-1000, 09 0200-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          15.59611389,
+          105.04119167
+        ],
+        [
+          15.59610833,
+          105.06236667
+        ],
+        [
+          15.56871667,
+          105.06235833
+        ],
+        [
+          15.56871944,
+          105.04118611
+        ],
+        [
+          15.59611389,
+          105.04119167
+        ]
+      ],
+      "altitude": "GND \u2013 700FT AGL"
+    },
+    {
+      "id": "J7669/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612170100/2612311000 DAILY 0100-1000",
+      "kind": "circle",
+      "center": [
+        18.36877222,
+        98.40384167
+      ],
+      "radiusMeters": 16668.0,
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1581,19 +1622,6 @@
       ],
       "radiusMeters": 9260.0,
       "altitude": "GND \u2013 1500FT AGL"
-    },
-    {
-      "id": "J7625/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612040200/2612080500 04 08 0200-0500",
-      "kind": "circle",
-      "center": [
-        11.78841667,
-        99.804625
-      ],
-      "radiusMeters": 37040.0,
-      "exclusion": "EXCLUDING YANGON FIR",
-      "altitude": "GND \u2013 10000FT AMSL"
     },
     {
       "id": "J7639/26",
@@ -1619,18 +1647,6 @@
       "radiusMeters": 27780.0,
       "exclusion": "EXCLUDING PHNOM PENH FIR",
       "altitude": "GND \u2013 10000FT AMSL"
-    },
-    {
-      "id": "J7608/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612070200/2612080500 DAILY 0200-0500",
-      "kind": "circle",
-      "center": [
-        13.76875556,
-        102.31554722
-      ],
-      "radiusMeters": 27780.0,
-      "altitude": "GND \u2013 11000FT AMSL"
     },
     {
       "id": "J7190/26",
@@ -1753,5 +1769,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-08T03:56:18+00:00"
+  "syncedAt": "2026-12-08T05:56:20+00:00"
 }
