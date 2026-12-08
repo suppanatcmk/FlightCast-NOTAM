@@ -1,21 +1,9 @@
 {
   "date": "2026-12-08",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 61,
   "areas": [
-    {
-      "id": "J6612/26",
-      "summary": "PJE WILL TAKE PLACE",
-      "validityUtc": "2609100000/2612081100 DAILY 0000-1100",
-      "kind": "circle",
-      "center": [
-        13.14027778,
-        101.04666667
-      ],
-      "radiusMeters": 5556.0,
-      "altitude": "GND \u2013 9000FT AMSL"
-    },
     {
       "id": "J6939/26",
       "summary": "PJE WILL TAKE PLACE",
@@ -1656,30 +1644,6 @@
       "altitude": "GND \u2013 1500FT AGL"
     },
     {
-      "id": "J7650/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612080130/2612081030",
-      "kind": "circle",
-      "center": [
-        18.29505278,
-        99.48118056
-      ],
-      "radiusMeters": 240.76,
-      "altitude": "GND \u2013 148FT AGL"
-    },
-    {
-      "id": "J7663/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612081020/2612081130",
-      "kind": "circle",
-      "center": [
-        18.29628889,
-        99.51829167
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
       "id": "J7664/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612081130/2612081230",
@@ -1702,6 +1666,18 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J7671/26",
+      "summary": "ILS/DME RWY 32 FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612170600/2612181100 17 0600-1100 18 0200-0500 0700-1100",
+      "kind": "circle",
+      "center": [
+        16.78305556,
+        100.27916667
+      ],
+      "radiusMeters": 27780.0,
+      "altitude": "GND \u2013 3500FT AMSL"
     },
     {
       "id": "J7601/26",
@@ -1740,5 +1716,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-08T09:56:22+00:00"
+  "syncedAt": "2026-12-08T11:56:47+00:00"
 }
