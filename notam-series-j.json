@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "reportTime": "11:56",
+  "reportTime": "13:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 67,
   "areas": [
     {
       "id": "J6939/26",
@@ -1836,12 +1836,7 @@
       "id": "J7636/26",
       "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
-    },
-    {
-      "id": "J7683/26",
-      "validityUtc": "2612091100/2612091300",
-      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WI AREA 0.01NM EITHER SIDE OF A LINE 172550.89N0994707.91E-172600.14N0994715.46E (SI SATCHANALAI DISTRICT SUKHOTHAI PROVINCE)GND/700FT AGL"
     }
   ],
-  "syncedAt": "2026-12-09T11:56:21+00:00"
+  "syncedAt": "2026-12-09T13:56:25+00:00"
 }
