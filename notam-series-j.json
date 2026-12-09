@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "reportTime": "07:56",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 66,
+  "noticeCount": 69,
   "areas": [
     {
       "id": "J6939/26",
@@ -1383,35 +1383,6 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
-      "id": "J7662/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612080130/2612090930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          19.36566389,
-          99.17667222
-        ],
-        [
-          19.36566389,
-          99.26422222
-        ],
-        [
-          19.29655,
-          99.26422222
-        ],
-        [
-          19.29655,
-          99.17667222
-        ],
-        [
-          19.36566389,
-          99.17667222
-        ]
-      ],
-      "altitude": "GND \u2013 3300FT AGL"
-    },
-    {
       "id": "J7666/26",
       "summary": "PJE WILL TAKE PLACE",
       "validityUtc": "2612080230/2701051130 DEC 08 0230-1130, 09-JAN 05 0030-1130",
@@ -1645,6 +1616,113 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
+      "id": "J7684/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612100130/2612130930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          17.10291111,
+          99.46998611
+        ],
+        [
+          17.10267222,
+          99.56398056
+        ],
+        [
+          17.04843889,
+          99.56381667
+        ],
+        [
+          17.04867778,
+          99.46985
+        ],
+        [
+          17.10291111,
+          99.46998611
+        ]
+      ],
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
+      "id": "J7685/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612130130/2701131000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        13.65097778,
+        101.46995833
+      ],
+      "radiusMeters": 13686.28,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7686/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612100100/2702281030 DAILY 0100-1030",
+      "kind": "polygon",
+      "points": [
+        [
+          13.60400278,
+          101.43990278
+        ],
+        [
+          13.60124722,
+          101.58028889
+        ],
+        [
+          13.331725,
+          101.81150556
+        ],
+        [
+          13.24591389,
+          101.81033611
+        ],
+        [
+          13.25021944,
+          101.61453611
+        ],
+        [
+          13.42326667,
+          101.43541389
+        ],
+        [
+          13.60400278,
+          101.43990278
+        ]
+      ],
+      "altitude": "GND \u2013 3500FT AGL"
+    },
+    {
+      "id": "J7687/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612100130/2612130930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          17.24749167,
+          99.48916389
+        ],
+        [
+          17.24734722,
+          99.54560556
+        ],
+        [
+          17.19311389,
+          99.54544444
+        ],
+        [
+          17.19325833,
+          99.48902222
+        ],
+        [
+          17.24749167,
+          99.48916389
+        ]
+      ],
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1816,8 +1894,8 @@
     {
       "id": "J7683/26",
       "validityUtc": "2612091100/2612091300",
-      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WI AREA 0.01NM EITHER SIDE OF A LINE 172550.89N0994707.91E-172600.14N0994715.46E (SI SATCHANALAI DISTRICT SUKHOTHAI PROVINCE)GND/700FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WI AREA 0.01NM EITHER SIDE OF A LINE 172550.89N0994707.91E-172600.14N0994715.46E (SI SATCHANALAI DISTRICT SUKHOTHAI PROVINCE)GND/700FT AGL"
     }
   ],
-  "syncedAt": "2026-12-09T07:56:23+00:00"
+  "syncedAt": "2026-12-09T09:56:20+00:00"
 }
