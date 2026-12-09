@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "reportTime": "00:56",
+  "reportTime": "02:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 57,
+  "noticeCount": 62,
   "areas": [
     {
       "id": "J6939/26",
@@ -1506,6 +1506,113 @@
       "altitude": "GND \u2013 3300FT AGL"
     },
     {
+      "id": "J7672/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612110300/2612111100",
+      "kind": "polygon",
+      "points": [
+        [
+          15.36388889,
+          100.54305556
+        ],
+        [
+          14.97611111,
+          100.68861111
+        ],
+        [
+          14.94138889,
+          100.59166667
+        ],
+        [
+          15.32944444,
+          100.44583333
+        ],
+        [
+          15.36388889,
+          100.54305556
+        ]
+      ],
+      "altitude": "GND \u2013 FL130"
+    },
+    {
+      "id": "J7673/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612090158/2612100930 09 0158-0930, 10 0130-0930",
+      "kind": "circle",
+      "center": [
+        18.36732222,
+        98.68801111
+      ],
+      "radiusMeters": 5722.68,
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
+      "id": "J7674/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612110300/2612111100",
+      "kind": "polygon",
+      "points": [
+        [
+          15.695,
+          100.44361111
+        ],
+        [
+          15.69388889,
+          100.58333333
+        ],
+        [
+          15.55833333,
+          100.5825
+        ],
+        [
+          15.55944444,
+          100.54361111
+        ],
+        [
+          15.36388889,
+          100.54305556
+        ],
+        [
+          15.32944444,
+          100.44583333
+        ],
+        [
+          15.695,
+          100.44361111
+        ]
+      ],
+      "altitude": "GND \u2013 FL240"
+    },
+    {
+      "id": "J7676/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612150240/2612170500 15 17 0240-0500",
+      "kind": "polygon",
+      "points": [
+        [
+          18.07108611,
+          103.78511667
+        ],
+        [
+          18.02955,
+          103.95460556
+        ],
+        [
+          14.43444167,
+          103.00591944
+        ],
+        [
+          14.47549722,
+          102.83943611
+        ],
+        [
+          18.07108611,
+          103.78511667
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1528,6 +1635,18 @@
       ],
       "radiusMeters": 9260.0,
       "altitude": "GND \u2013 1500FT AGL"
+    },
+    {
+      "id": "J7675/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612142300/2612171200 DAILY 2300-0100, 0900-1200",
+      "kind": "circle",
+      "center": [
+        14.87329444,
+        100.68166667
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 5000FT AGL"
     },
     {
       "id": "J7639/26",
@@ -1651,5 +1770,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-09T00:56:23+00:00"
+  "syncedAt": "2026-12-09T02:56:20+00:00"
 }
