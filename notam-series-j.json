@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "reportTime": "15:56",
+  "reportTime": "17:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 65,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6939/26",
@@ -682,18 +682,6 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
-      "id": "J7446/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612091100/2612091659",
-      "kind": "circle",
-      "center": [
-        13.72565556,
-        100.51216389
-      ],
-      "radiusMeters": 370.4,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7480/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612010200/2612291000 01 08 15 22 29 0200-1000",
@@ -1105,31 +1093,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7610/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612021200/2612091600 02 09 1200-1600",
-      "kind": "polygon",
-      "points": [
-        [
-          15.17920833,
-          100.922875
-        ],
-        [
-          15.16349167,
-          100.92465
-        ],
-        [
-          15.16666667,
-          100.89026389
-        ],
-        [
-          15.17920833,
-          100.922875
-        ]
-      ],
-      "altitude": "GND \u2013 11000FT AGL"
     },
     {
       "id": "J7611/26",
@@ -1814,5 +1777,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-09T15:56:21+00:00"
+  "syncedAt": "2026-12-09T17:56:28+00:00"
 }
