@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "reportTime": "05:45",
+  "reportTime": "07:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 66,
   "areas": [
     {
       "id": "J6939/26",
@@ -1608,6 +1608,43 @@
       "altitude": "GND \u2013 FL130"
     },
     {
+      "id": "J7680/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612092300/2612101100",
+      "kind": "polygon",
+      "points": [
+        [
+          8.0,
+          98.38912778
+        ],
+        [
+          7.99331667,
+          98.38206667
+        ],
+        [
+          7.99053611,
+          98.37150278
+        ],
+        [
+          7.98425,
+          98.36355278
+        ],
+        [
+          7.99309167,
+          98.36812222
+        ],
+        [
+          7.99736111,
+          98.37918056
+        ],
+        [
+          8.0,
+          98.38912778
+        ]
+      ],
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1729,6 +1766,18 @@
       "altitude": "GND \u2013 3500FT AMSL"
     },
     {
+      "id": "J7681/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612150300/2612161600 DAILY 0300-1600",
+      "kind": "circle",
+      "center": [
+        16.79343333,
+        100.27968333
+      ],
+      "radiusMeters": 277.8,
+      "altitude": "GND \u2013 329FT AGL"
+    },
+    {
       "id": "J7601/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612170300/2612170800",
@@ -1763,7 +1812,12 @@
       "id": "J7636/26",
       "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
+    },
+    {
+      "id": "J7683/26",
+      "validityUtc": "2612091100/2612091300",
+      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WI AREA 0.01NM EITHER SIDE OF A LINE 172550.89N0994707.91E-172600.14N0994715.46E (SI SATCHANALAI DISTRICT SUKHOTHAI PROVINCE)GND/700FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-09T05:45:43+00:00"
+  "syncedAt": "2026-12-09T07:56:23+00:00"
 }
