@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "reportTime": "00:56",
+  "reportTime": "02:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 64,
   "areas": [
     {
       "id": "J6939/26",
@@ -1608,6 +1608,35 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
+      "id": "J7693/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612100205/2612120900 10 0205-0900, 11 12 0130-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.46083333,
+          99.72861111
+        ],
+        [
+          12.45888889,
+          99.83916667
+        ],
+        [
+          12.28722222,
+          99.84055556
+        ],
+        [
+          12.44055556,
+          99.81722222
+        ],
+        [
+          12.46083333,
+          99.72861111
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1777,5 +1806,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-10T00:56:54+00:00"
+  "syncedAt": "2026-12-10T02:56:58+00:00"
 }
