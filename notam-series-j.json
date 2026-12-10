@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
-  "reportTime": "09:37",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 65,
+  "noticeCount": 62,
   "areas": [
     {
       "id": "J6939/26",
@@ -1256,30 +1256,6 @@
       "altitude": "GND \u2013 3500FT AGL"
     },
     {
-      "id": "J7659/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612070130/2612101000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        14.62914167,
-        100.93668333
-      ],
-      "radiusMeters": 11926.88,
-      "altitude": "GND \u2013 700FT AGL"
-    },
-    {
-      "id": "J7661/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612070130/2612101000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        14.9,
-        103.902875
-      ],
-      "radiusMeters": 2592.8,
-      "altitude": "GND \u2013 400FT AGL"
-    },
-    {
       "id": "J7666/26",
       "summary": "PJE WILL TAKE PLACE",
       "validityUtc": "2612080230/2701051130 DEC 08 0230-1130, 09-JAN 05 0030-1130",
@@ -1421,43 +1397,6 @@
       ],
       "radiusMeters": 5556.0,
       "altitude": "GND \u2013 FL130"
-    },
-    {
-      "id": "J7680/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612092300/2612101100",
-      "kind": "polygon",
-      "points": [
-        [
-          8.0,
-          98.38912778
-        ],
-        [
-          7.99331667,
-          98.38206667
-        ],
-        [
-          7.99053611,
-          98.37150278
-        ],
-        [
-          7.98425,
-          98.36355278
-        ],
-        [
-          7.99309167,
-          98.36812222
-        ],
-        [
-          7.99736111,
-          98.37918056
-        ],
-        [
-          8.0,
-          98.38912778
-        ]
-      ],
-      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7684/26",
@@ -1818,5 +1757,5 @@
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
     }
   ],
-  "syncedAt": "2026-12-10T09:37:45+00:00"
+  "syncedAt": "2026-12-10T11:56:19+00:00"
 }
