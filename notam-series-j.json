@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "reportTime": "01:56",
+  "reportTime": "03:28",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 62,
+  "noticeCount": 65,
   "areas": [
     {
       "id": "J6939/26",
@@ -1535,35 +1535,6 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
-      "id": "J7693/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612100205/2612120900 10 0205-0900, 11 12 0130-0900",
-      "kind": "polygon",
-      "points": [
-        [
-          12.46083333,
-          99.72861111
-        ],
-        [
-          12.45888889,
-          99.83916667
-        ],
-        [
-          12.28722222,
-          99.84055556
-        ],
-        [
-          12.44055556,
-          99.81722222
-        ],
-        [
-          12.46083333,
-          99.72861111
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AGL"
-    },
-    {
       "id": "J7694/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612100400/2612131659 DAILY 0400-1659",
@@ -1586,6 +1557,59 @@
       ],
       "radiusMeters": 3704.0,
       "altitude": "GND \u2013 500FT AGL"
+    },
+    {
+      "id": "J7697/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612250800/2612251600",
+      "kind": "circle",
+      "center": [
+        13.72353333,
+        100.528275
+      ],
+      "radiusMeters": 92.6,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7698/26",
+      "summary": "PJE WILL TAKE PLACE",
+      "validityUtc": "2612312330/2703311130 DAILY 2330-1130",
+      "kind": "circle",
+      "center": [
+        12.6745,
+        101.54730556
+      ],
+      "radiusMeters": 5556.0,
+      "altitude": "GND \u2013 FL130"
+    },
+    {
+      "id": "J7700/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612110320/2612120900 11 0320-0900, 12 0130-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.46083333,
+          99.72861111
+        ],
+        [
+          12.45888889,
+          99.83916667
+        ],
+        [
+          12.45388889,
+          99.84055556
+        ],
+        [
+          12.44055556,
+          99.81722222
+        ],
+        [
+          12.46083333,
+          99.72861111
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AGL"
     },
     {
       "id": "J6980/26",
@@ -1755,7 +1779,12 @@
       "id": "J7636/26",
       "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
       "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
+    },
+    {
+      "id": "J7699/26",
+      "validityUtc": "2612150230/261217050015 17 0230-0300 0430-0500MIL AIRPORT SURVEILLANCE RADAR (ASR) FLTCK WILL TAKE PLACE",
+      "notice": "WI AREA 2NM EITHER SIDE OF A LINE : ON RDL060 FM UDN DVOR TO DIST 70NM (UDON THANI, SAKON NAKHON AND BUENG KAN PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCFL290/FL310"
     }
   ],
-  "syncedAt": "2026-12-11T01:56:27+00:00"
+  "syncedAt": "2026-12-11T03:28:27+00:00"
 }
