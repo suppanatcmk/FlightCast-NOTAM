@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "reportTime": "05:56",
+  "reportTime": "07:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 66,
+  "noticeCount": 64,
   "areas": [
     {
       "id": "J6939/26",
@@ -1399,35 +1399,6 @@
       "altitude": "GND \u2013 FL130"
     },
     {
-      "id": "J7684/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612100130/2612130930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          17.10291111,
-          99.46998611
-        ],
-        [
-          17.10267222,
-          99.56398056
-        ],
-        [
-          17.04843889,
-          99.56381667
-        ],
-        [
-          17.04867778,
-          99.46985
-        ],
-        [
-          17.10291111,
-          99.46998611
-        ]
-      ],
-      "altitude": "GND \u2013 3300FT AGL"
-    },
-    {
       "id": "J7685/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612130130/2701131000 DAILY 0130-1000",
@@ -1475,35 +1446,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7687/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612100130/2612130930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          17.24749167,
-          99.48916389
-        ],
-        [
-          17.24734722,
-          99.54560556
-        ],
-        [
-          17.19311389,
-          99.54544444
-        ],
-        [
-          17.19325833,
-          99.48902222
-        ],
-        [
-          17.24749167,
-          99.48916389
-        ]
-      ],
-      "altitude": "GND \u2013 3300FT AGL"
     },
     {
       "id": "J7694/26",
@@ -1798,5 +1740,5 @@
       "notice": "WI AREA 2NM EITHER SIDE OF A LINE : ON RDL060 FM UDN DVOR TO DIST 70NM (UDON THANI, SAKON NAKHON AND BUENG KAN PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCFL290/FL310"
     }
   ],
-  "syncedAt": "2026-12-11T05:56:20+00:00"
+  "syncedAt": "2026-12-11T07:56:27+00:00"
 }
