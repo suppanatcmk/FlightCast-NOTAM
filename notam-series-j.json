@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "reportTime": "19:56",
+  "reportTime": "20:52",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 65,
   "areas": [
@@ -1668,5 +1668,5 @@
       "notice": "WI AREA 2NM EITHER SIDE OF A LINE : ON RDL060 FM UDN DVOR TO DIST 70NM (UDON THANI, SAKON NAKHON AND BUENG KAN PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCFL290/FL310"
     }
   ],
-  "syncedAt": "2026-12-11T19:56:31+00:00"
+  "syncedAt": "2026-12-11T20:52:58+00:00"
 }
