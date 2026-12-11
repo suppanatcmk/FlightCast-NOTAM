@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "reportTime": "07:56",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 64,
+  "noticeCount": 66,
   "areas": [
     {
       "id": "J6939/26",
@@ -1566,6 +1566,18 @@
       "altitude": "GND \u2013 3300FT AGL"
     },
     {
+      "id": "J7707/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612110915/2612131659 11 0915-1659, 12 13 0400-1659",
+      "kind": "circle",
+      "center": [
+        14.57247222,
+        101.39638889
+      ],
+      "radiusMeters": 1037.12,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1576,6 +1588,18 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7708/26",
+      "summary": "PJE WILL TAKE PLACE",
+      "validityUtc": "2612260000/2612271000 DAILY 0000-1000",
+      "kind": "circle",
+      "center": [
+        14.10194444,
+        99.91722222
+      ],
+      "radiusMeters": 18520.0,
+      "altitude": "GND \u2013 FL140"
     },
     {
       "id": "J7640/26",
@@ -1740,5 +1764,5 @@
       "notice": "WI AREA 2NM EITHER SIDE OF A LINE : ON RDL060 FM UDN DVOR TO DIST 70NM (UDON THANI, SAKON NAKHON AND BUENG KAN PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCFL290/FL310"
     }
   ],
-  "syncedAt": "2026-12-11T07:56:27+00:00"
+  "syncedAt": "2026-12-11T09:56:23+00:00"
 }
