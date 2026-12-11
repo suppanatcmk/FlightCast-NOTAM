@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "reportTime": "11:56",
+  "reportTime": "13:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 62,
+  "noticeCount": 65,
   "areas": [
     {
       "id": "J6939/26",
@@ -602,72 +602,6 @@
         ]
       ],
       "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
-      "id": "J7290/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611160600/2612111300 DAILY 0600-1300",
-      "kind": "polygon",
-      "points": [
-        [
-          15.09694444,
-          100.66138889
-        ],
-        [
-          14.94166667,
-          100.89944444
-        ],
-        [
-          14.80694444,
-          100.86666667
-        ],
-        [
-          14.8675,
-          100.74138889
-        ],
-        [
-          14.95916667,
-          100.765
-        ],
-        [
-          15.02361111,
-          100.65388889
-        ],
-        [
-          15.09694444,
-          100.66138889
-        ]
-      ],
-      "altitude": "8000FT AMSL \u2013 12000FT AMSL"
-    },
-    {
-      "id": "J7292/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611160600/2612111300 DAILY 0600-1300",
-      "kind": "polygon",
-      "points": [
-        [
-          15.19,
-          100.60444444
-        ],
-        [
-          14.99583333,
-          100.72222222
-        ],
-        [
-          14.90194444,
-          100.5625
-        ],
-        [
-          15.09388889,
-          100.44138889
-        ],
-        [
-          15.19,
-          100.60444444
-        ]
-      ],
-      "altitude": "GND \u2013 8000FT AMSL"
     },
     {
       "id": "J7364/26",
@@ -1495,6 +1429,59 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
+      "id": "J7710/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612121100/2612121400",
+      "kind": "circle",
+      "center": [
+        10.35227222,
+        99.24236667
+      ],
+      "radiusMeters": 1500.12,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7711/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612140100/2612140500",
+      "kind": "polygon",
+      "points": [
+        [
+          9.35960556,
+          99.83092222
+        ],
+        [
+          9.14561111,
+          99.91106389
+        ],
+        [
+          9.12762778,
+          99.85185556
+        ],
+        [
+          9.304725,
+          99.76742222
+        ],
+        [
+          9.35960556,
+          99.83092222
+        ]
+      ],
+      "altitude": "GND \u2013 700FT AGL"
+    },
+    {
+      "id": "J7714/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612130100/2612131100",
+      "kind": "circle",
+      "center": [
+        13.74654167,
+        100.57357778
+      ],
+      "radiusMeters": 111.12,
+      "altitude": "GND \u2013 600FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1580,6 +1567,30 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
+      "id": "J7712/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612122300/2612130200",
+      "kind": "circle",
+      "center": [
+        18.78702778,
+        99.008725
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 148FT AGL"
+    },
+    {
+      "id": "J7713/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612140200/2612140500",
+      "kind": "circle",
+      "center": [
+        18.79128333,
+        99.00041667
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 148FT AGL"
+    },
+    {
       "id": "J7688/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612091000/2612151400 09 1000-1400, 10-15 0800-1400",
@@ -1657,5 +1668,5 @@
       "notice": "WI AREA 2NM EITHER SIDE OF A LINE : ON RDL060 FM UDN DVOR TO DIST 70NM (UDON THANI, SAKON NAKHON AND BUENG KAN PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCFL290/FL310"
     }
   ],
-  "syncedAt": "2026-12-11T11:56:40+00:00"
+  "syncedAt": "2026-12-11T13:56:47+00:00"
 }
