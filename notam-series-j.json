@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "reportTime": "10:56",
+  "reportTime": "11:06",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 68,
   "areas": [
@@ -1673,5 +1673,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-12T10:56:18+00:00"
+  "syncedAt": "2026-12-12T11:07:00+00:00"
 }
