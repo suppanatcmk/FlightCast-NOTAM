@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "reportTime": "08:56",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 69,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6939/26",
@@ -1087,18 +1087,6 @@
       "altitude": "GND \u2013 800FT AGL"
     },
     {
-      "id": "J7643/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612060130/2612121000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        18.98081944,
-        99.28661389
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 500FT AGL"
-    },
-    {
       "id": "J7644/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612100530/2612301130 DAILY 0530-1130",
@@ -1333,35 +1321,6 @@
       ],
       "radiusMeters": 5556.0,
       "altitude": "GND \u2013 FL130"
-    },
-    {
-      "id": "J7700/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612110320/2612120900 11 0320-0900, 12 0130-0900",
-      "kind": "polygon",
-      "points": [
-        [
-          12.46083333,
-          99.72861111
-        ],
-        [
-          12.45888889,
-          99.83916667
-        ],
-        [
-          12.45388889,
-          99.84055556
-        ],
-        [
-          12.44055556,
-          99.81722222
-        ],
-        [
-          12.46083333,
-          99.72861111
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AGL"
     },
     {
       "id": "J7701/26",
@@ -1663,6 +1622,18 @@
       "altitude": "GND \u2013 295FT AGL"
     },
     {
+      "id": "J7719/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612131300/2612131330",
+      "kind": "circle",
+      "center": [
+        8.45011111,
+        99.95266389
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J7570/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
@@ -1702,5 +1673,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-12T08:56:26+00:00"
+  "syncedAt": "2026-12-12T10:56:18+00:00"
 }
