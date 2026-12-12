@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "reportTime": "11:06",
+  "reportTime": "12:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 69,
   "areas": [
     {
       "id": "J6939/26",
@@ -1453,6 +1453,39 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
+      "id": "J7720/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612140200/2612160900 DAILY 0200-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.43383056,
+          101.61833056
+        ],
+        [
+          11.91666667,
+          101.66666667
+        ],
+        [
+          11.91666667,
+          101.305
+        ],
+        [
+          12.30533056,
+          101.17566667
+        ],
+        [
+          12.42566667,
+          101.33683056
+        ],
+        [
+          12.43383056,
+          101.61833056
+        ]
+      ],
+      "altitude": "SFC \u2013 FL150"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1670,8 +1703,8 @@
     {
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
-      "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-12T11:07:00+00:00"
+  "syncedAt": "2026-12-12T12:56:46+00:00"
 }
