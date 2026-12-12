@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "reportTime": "00:56",
+  "reportTime": "02:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 65,
+  "noticeCount": 66,
   "areas": [
     {
       "id": "J6939/26",
@@ -1482,6 +1482,18 @@
       "altitude": "GND \u2013 600FT AGL"
     },
     {
+      "id": "J7715/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612131230/2612131255",
+      "kind": "circle",
+      "center": [
+        14.64618333,
+        104.64133333
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1668,5 +1680,5 @@
       "notice": "WI AREA 2NM EITHER SIDE OF A LINE : ON RDL060 FM UDN DVOR TO DIST 70NM (UDON THANI, SAKON NAKHON AND BUENG KAN PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCFL290/FL310"
     }
   ],
-  "syncedAt": "2026-12-12T00:56:40+00:00"
+  "syncedAt": "2026-12-12T02:56:19+00:00"
 }
