@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
-  "reportTime": "08:56",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 66,
   "areas": [
     {
       "id": "J6939/26",
@@ -1335,35 +1335,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7702/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612120130/2612130930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          16.08803056,
-          99.271775
-        ],
-        [
-          16.08803056,
-          99.36069444
-        ],
-        [
-          16.002025,
-          99.36069444
-        ],
-        [
-          16.002025,
-          99.271775
-        ],
-        [
-          16.08803056,
-          99.271775
-        ]
-      ],
-      "altitude": "GND \u2013 3300FT AGL"
-    },
-    {
       "id": "J7707/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612110915/2612131659 11 0915-1659, 12 13 0400-1659",
@@ -1472,35 +1443,6 @@
         ]
       ],
       "altitude": "SFC \u2013 FL150"
-    },
-    {
-      "id": "J7722/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612130218/2612130930",
-      "kind": "polygon",
-      "points": [
-        [
-          15.86291389,
-          100.18020556
-        ],
-        [
-          15.86291389,
-          100.31776389
-        ],
-        [
-          15.73936389,
-          100.31776389
-        ],
-        [
-          15.73936389,
-          100.18020556
-        ],
-        [
-          15.86291389,
-          100.18020556
-        ]
-      ],
-      "altitude": "GND \u2013 3300FT AGL"
     },
     {
       "id": "J7723/26",
@@ -1711,5 +1653,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-13T08:56:25+00:00"
+  "syncedAt": "2026-12-13T10:56:12+00:00"
 }
