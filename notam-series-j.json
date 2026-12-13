@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
-  "reportTime": "17:42",
+  "reportTime": "19:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 57,
+  "noticeCount": 56,
   "areas": [
     {
       "id": "J6939/26",
@@ -1287,18 +1287,6 @@
       "altitude": "GND \u2013 FL130"
     },
     {
-      "id": "J7701/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612110600/2612131800 DAILY 0600-1800",
-      "kind": "circle",
-      "center": [
-        12.9515,
-        101.01931111
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7711/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612140100/2612140500",
@@ -1545,5 +1533,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-13T17:42:05+00:00"
+  "syncedAt": "2026-12-13T19:56:23+00:00"
 }
