@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "reportTime": "00:56",
+  "reportTime": "02:54",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 68,
   "areas": [
@@ -1474,6 +1474,47 @@
       "altitude": "SFC \u2013 FL150"
     },
     {
+      "id": "J7722/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612130218/2612130930",
+      "kind": "polygon",
+      "points": [
+        [
+          15.86291389,
+          100.18020556
+        ],
+        [
+          15.86291389,
+          100.31776389
+        ],
+        [
+          15.73936389,
+          100.31776389
+        ],
+        [
+          15.73936389,
+          100.18020556
+        ],
+        [
+          15.86291389,
+          100.18020556
+        ]
+      ],
+      "altitude": "GND \u2013 3300FT AGL"
+    },
+    {
+      "id": "J7723/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612130800/2612131659",
+      "kind": "circle",
+      "center": [
+        13.7245,
+        100.51177778
+      ],
+      "radiusMeters": 407.44,
+      "altitude": "GND \u2013 400FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1496,18 +1537,6 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 FL140"
-    },
-    {
-      "id": "J7675/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612142300/2612171200 DAILY 2300-0100, 0900-1200",
-      "kind": "circle",
-      "center": [
-        14.87329444,
-        100.68166667
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 5000FT AGL"
     },
     {
       "id": "J7639/26",
@@ -1557,18 +1586,6 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
-      "id": "J7712/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612122300/2612130200",
-      "kind": "circle",
-      "center": [
-        18.78702778,
-        99.008725
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 148FT AGL"
     },
     {
       "id": "J7713/26",
@@ -1694,5 +1711,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-13T00:56:19+00:00"
+  "syncedAt": "2026-12-13T02:54:45+00:00"
 }
