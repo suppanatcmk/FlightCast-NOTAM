@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "reportTime": "07:54",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 62,
   "areas": [
     {
       "id": "J6939/26",
@@ -1287,68 +1287,6 @@
       "altitude": "GND \u2013 FL130"
     },
     {
-      "id": "J7720/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612140200/2612160900 DAILY 0200-0900",
-      "kind": "polygon",
-      "points": [
-        [
-          12.43383056,
-          101.61833056
-        ],
-        [
-          11.91666667,
-          101.66666667
-        ],
-        [
-          11.91666667,
-          101.305
-        ],
-        [
-          12.30533056,
-          101.17566667
-        ],
-        [
-          12.42566667,
-          101.33683056
-        ],
-        [
-          12.43383056,
-          101.61833056
-        ]
-      ],
-      "altitude": "SFC \u2013 FL150"
-    },
-    {
-      "id": "J7724/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612140140/2612140900",
-      "kind": "polygon",
-      "points": [
-        [
-          6.85890833,
-          101.0686
-        ],
-        [
-          6.85705833,
-          101.06849722
-        ],
-        [
-          6.85343889,
-          101.05125
-        ],
-        [
-          6.85591389,
-          101.05056389
-        ],
-        [
-          6.85890833,
-          101.0686
-        ]
-      ],
-      "altitude": "GND \u2013 400FT AGL"
-    },
-    {
       "id": "J7730/26",
       "summary": "RADAR FLTCK WILL TAKE PLACE",
       "validityUtc": "2612150200/2612160500 DAILY 0200-0500",
@@ -1434,6 +1372,39 @@
         ]
       ],
       "altitude": "SFC \u2013 FL320"
+    },
+    {
+      "id": "J7736/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612150200/2612160900 DAILY 0200-0400 0600-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.43383056,
+          101.61833056
+        ],
+        [
+          11.91666667,
+          101.66666667
+        ],
+        [
+          11.91666667,
+          101.305
+        ],
+        [
+          12.30533056,
+          101.17566667
+        ],
+        [
+          12.42566667,
+          101.33683056
+        ],
+        [
+          12.43383056,
+          101.61833056
+        ]
+      ],
+      "altitude": "SFC \u2013 FL150"
     },
     {
       "id": "J6980/26",
@@ -1667,5 +1638,5 @@
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T07:54:11+00:00"
+  "syncedAt": "2026-12-14T09:56:21+00:00"
 }
