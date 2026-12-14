@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "reportTime": "23:56",
+  "date": "2026-12-14",
+  "reportTime": "01:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 56,
+  "noticeCount": 58,
   "areas": [
     {
       "id": "J6939/26",
@@ -1349,6 +1349,35 @@
       "altitude": "SFC \u2013 FL150"
     },
     {
+      "id": "J7724/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612140140/2612140900",
+      "kind": "polygon",
+      "points": [
+        [
+          6.85890833,
+          101.0686
+        ],
+        [
+          6.85705833,
+          101.06849722
+        ],
+        [
+          6.85343889,
+          101.05125
+        ],
+        [
+          6.85591389,
+          101.05056389
+        ],
+        [
+          6.85890833,
+          101.0686
+        ]
+      ],
+      "altitude": "GND \u2013 400FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1531,7 +1560,12 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
+    },
+    {
+      "id": "J7725/26",
+      "validityUtc": "2612140150/261215093014 0150-0930, 15 0130-0930",
+      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WITH IN AREA 173814.48N1000524.33E-173814.48N1000546.75E-173736.27N1000546.75E- 173736.27N1000524.33E-173814.48N1000524.33E (MUEANG DISTRICT UTTARADIT PROVINCE)GND/1500FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-13T23:56:41+00:00"
+  "syncedAt": "2026-12-14T01:56:14+00:00"
 }
