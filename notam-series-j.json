@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "reportTime": "11:56",
+  "reportTime": "13:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 61,
+  "noticeCount": 62,
   "areas": [
     {
       "id": "J6939/26",
@@ -1407,6 +1407,18 @@
       "altitude": "SFC \u2013 FL150"
     },
     {
+      "id": "J7737/26",
+      "summary": "170204.40N0994147.40E (MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)",
+      "validityUtc": "2612142300/2612150100 HOT AIR BALLOON WILL TAKE PLACE WI 3NM CENTRE",
+      "kind": "point",
+      "center": [
+        17.03455556,
+        99.6965
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1626,5 +1638,5 @@
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T11:56:22+00:00"
+  "syncedAt": "2026-12-14T13:56:23+00:00"
 }
