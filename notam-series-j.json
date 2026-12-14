@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 62,
+  "noticeCount": 61,
   "areas": [
     {
       "id": "J6939/26",
@@ -1517,18 +1517,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7716/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612140100/2612141100",
-      "kind": "circle",
-      "center": [
-        18.29160556,
-        99.49223056
-      ],
-      "radiusMeters": 148.16,
-      "altitude": "GND \u2013 148FT AGL"
-    },
-    {
       "id": "J7688/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612091000/2612151400 09 1000-1400, 10-15 0800-1400",
@@ -1638,5 +1626,5 @@
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T09:56:21+00:00"
+  "syncedAt": "2026-12-14T11:56:22+00:00"
 }
