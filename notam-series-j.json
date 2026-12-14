@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 58,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6939/26",
@@ -1378,6 +1378,35 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
+      "id": "J7730/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612150200/2612160500 DAILY 0200-0500",
+      "kind": "polygon",
+      "points": [
+        [
+          11.32378611,
+          99.46549444
+        ],
+        [
+          11.26715,
+          99.62519167
+        ],
+        [
+          7.77410278,
+          98.3674
+        ],
+        [
+          7.83017778,
+          98.209125
+        ],
+        [
+          11.32378611,
+          99.46549444
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1390,6 +1419,18 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
+      "id": "J7727/26",
+      "summary": "09 0050-0120 0135-0150 0235-0250 0335-0350 0535-0550 0620-0635 0810-0825MIL AIR DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2701080050/2701090825 08 0050-0120 0150-0205 0250-0320 0600-0615,",
+      "kind": "circle",
+      "center": [
+        13.91444444,
+        100.60555556
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 8000FT AMSL"
+    },
+    {
       "id": "J7708/26",
       "summary": "PJE WILL TAKE PLACE",
       "validityUtc": "2612260000/2612271000 DAILY 0000-1000",
@@ -1400,6 +1441,31 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 FL140"
+    },
+    {
+      "id": "J7728/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612210630/2612210930",
+      "kind": "polygon",
+      "points": [
+        [
+          14.97988889,
+          100.74819444
+        ],
+        [
+          14.927,
+          100.75719444
+        ],
+        [
+          14.89755556,
+          100.64145833
+        ],
+        [
+          14.97988889,
+          100.74819444
+        ]
+      ],
+      "altitude": "GND \u2013 13000FT AGL"
     },
     {
       "id": "J7639/26",
@@ -1523,6 +1589,18 @@
       "altitude": "GND \u2013 295FT AGL"
     },
     {
+      "id": "J7726/26",
+      "summary": "064708.55N1010913.09EGND/2000FT AMSL VTST (TRANG)",
+      "validityUtc": "2612140300/2612150530 14 0300-0600, 15 0100-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 2NM CENTRE",
+      "kind": "point",
+      "center": [
+        6.78570833,
+        101.15363611
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 2000FT AMSL"
+    },
+    {
       "id": "J7570/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
@@ -1564,8 +1642,13 @@
     {
       "id": "J7725/26",
       "validityUtc": "2612140150/261215093014 0150-0930, 15 0130-0930",
-      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WITH IN AREA 173814.48N1000524.33E-173814.48N1000546.75E-173736.27N1000546.75E- 173736.27N1000524.33E-173814.48N1000524.33E (MUEANG DISTRICT UTTARADIT PROVINCE)GND/1500FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WITH IN AREA 173814.48N1000524.33E-173814.48N1000546.75E-173736.27N1000546.75E- 173736.27N1000524.33E-173814.48N1000524.33E (MUEANG DISTRICT UTTARADIT PROVINCE)GND/1500FT AGL"
+    },
+    {
+      "id": "J7729/26",
+      "validityUtc": "2612150600/2612150900AIRPORT SURVEILLANCE RADAR (ASR) FLTCK WILL TAKE PLACE WI AREA",
+      "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T01:56:14+00:00"
+  "syncedAt": "2026-12-14T03:56:23+00:00"
 }
