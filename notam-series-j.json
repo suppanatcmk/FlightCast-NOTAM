@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "reportTime": "05:56",
+  "reportTime": "07:54",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 61,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6939/26",
@@ -1378,6 +1378,64 @@
       "altitude": "FL290 \u2013 FL310"
     },
     {
+      "id": "J7733/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612170200/2612180430 DAILY 0200-0430",
+      "kind": "polygon",
+      "points": [
+        [
+          17.00906667,
+          101.0252
+        ],
+        [
+          15.96569722,
+          104.90078611
+        ],
+        [
+          15.80563611,
+          104.853
+        ],
+        [
+          16.84746944,
+          100.98013056
+        ],
+        [
+          17.00906667,
+          101.0252
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
+      "id": "J7734/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612150200/2612180900 15 17 18 0200-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.69277778,
+          101.13166667
+        ],
+        [
+          9.89,
+          101.6425
+        ],
+        [
+          9.84277778,
+          101.37472222
+        ],
+        [
+          12.64388889,
+          100.86055556
+        ],
+        [
+          12.69277778,
+          101.13166667
+        ]
+      ],
+      "altitude": "SFC \u2013 FL320"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1609,5 +1667,5 @@
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T05:56:18+00:00"
+  "syncedAt": "2026-12-14T07:54:11+00:00"
 }
