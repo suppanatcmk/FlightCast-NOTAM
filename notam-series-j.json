@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 61,
   "areas": [
     {
       "id": "J6939/26",
@@ -1287,35 +1287,6 @@
       "altitude": "GND \u2013 FL130"
     },
     {
-      "id": "J7711/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612140100/2612140500",
-      "kind": "polygon",
-      "points": [
-        [
-          9.35960556,
-          99.83092222
-        ],
-        [
-          9.14561111,
-          99.91106389
-        ],
-        [
-          9.12762778,
-          99.85185556
-        ],
-        [
-          9.304725,
-          99.76742222
-        ],
-        [
-          9.35960556,
-          99.83092222
-        ]
-      ],
-      "altitude": "GND \u2013 700FT AGL"
-    },
-    {
       "id": "J7720/26",
       "summary": "GUN FRNG WILL TAKE PLACE",
       "validityUtc": "2612140200/2612160900 DAILY 0200-0900",
@@ -1443,7 +1414,7 @@
       "altitude": "GND \u2013 FL140"
     },
     {
-      "id": "J7728/26",
+      "id": "J7732/26",
       "summary": "GUN FRNG WILL TAKE PLACE",
       "validityUtc": "2612210630/2612210930",
       "kind": "polygon",
@@ -1515,18 +1486,6 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
-      "id": "J7713/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612140200/2612140500",
-      "kind": "circle",
-      "center": [
-        18.79128333,
-        99.00041667
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 148FT AGL"
     },
     {
       "id": "J7716/26",
@@ -1650,5 +1609,5 @@
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T03:56:23+00:00"
+  "syncedAt": "2026-12-14T05:56:18+00:00"
 }
