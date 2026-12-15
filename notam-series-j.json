@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "reportTime": "08:56",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 67,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6939/26",
@@ -544,35 +544,6 @@
         ]
       ],
       "altitude": "8000FT AMSL \u2013 FL170"
-    },
-    {
-      "id": "J7167/26",
-      "summary": "PARAGLIDING WILL TAKE PLACE",
-      "validityUtc": "2610220300/2612150900 DAILY 0300-0900",
-      "kind": "polygon",
-      "points": [
-        [
-          17.14713611,
-          101.07989722
-        ],
-        [
-          17.05151389,
-          101.4612
-        ],
-        [
-          16.67110278,
-          101.39818333
-        ],
-        [
-          16.81283333,
-          101.08016389
-        ],
-        [
-          17.14713611,
-          101.07989722
-        ]
-      ],
-      "altitude": "GND \u2013 6000FT AGL"
     },
     {
       "id": "J7220/26",
@@ -1448,35 +1419,6 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
-      "id": "J7740/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612150500/2612150900",
-      "kind": "polygon",
-      "points": [
-        [
-          12.50833333,
-          100.65
-        ],
-        [
-          12.50833333,
-          100.9
-        ],
-        [
-          12.34166667,
-          100.9
-        ],
-        [
-          12.34166667,
-          100.65
-        ],
-        [
-          12.50833333,
-          100.65
-        ]
-      ],
-      "altitude": "SFC \u2013 3000FT AMSL"
-    },
-    {
       "id": "J7741/26",
       "summary": "AERIAL PHOTO WILL TAKE PLACE",
       "validityUtc": "2612210200/2612240900 DAILY 0200-0900",
@@ -1557,6 +1499,42 @@
         ]
       ],
       "altitude": "FL290 \u2013 FL310"
+    },
+    {
+      "id": "J7749/26",
+      "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL",
+      "validityUtc": "2612152300/2612160100 HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        17.03455556,
+        99.6965
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7750/26",
+      "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL",
+      "validityUtc": "2612262300/2701010100 DAILY 2300-0100HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        17.03455556,
+        99.6965
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7751/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612171200/2612231600 17 18 1200-1300, 19-23 0400-1100 1300-1600",
+      "kind": "circle",
+      "center": [
+        13.66247222,
+        100.22272222
+      ],
+      "radiusMeters": 1037.12,
+      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J6980/26",
@@ -1681,6 +1659,30 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
+      "id": "J7752/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612160130/2612171000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        18.77584444,
+        100.78176944
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 296FT AGL"
+    },
+    {
+      "id": "J7753/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612160130/2612171000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        18.75847222,
+        100.79212222
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 296FT AGL"
+    },
+    {
       "id": "J7688/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612091000/2612151400 09 1000-1400, 10-15 0800-1400",
@@ -1761,17 +1763,7 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
-    },
-    {
-      "id": "J7725/26",
-      "validityUtc": "2612140150/261215093014 0150-0930, 15 0130-0930",
-      "notice": "UNMANNED AIRCRAFT WILL TAKE PLACE WITH IN AREA 173814.48N1000524.33E-173814.48N1000546.75E-173736.27N1000546.75E- 173736.27N1000524.33E-173814.48N1000524.33E (MUEANG DISTRICT UTTARADIT PROVINCE)GND/1500FT AGL"
-    },
-    {
-      "id": "J7729/26",
-      "validityUtc": "2612150600/2612150900AIRPORT SURVEILLANCE RADAR (ASR) FLTCK WILL TAKE PLACE WI AREA",
-      "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-15T08:56:20+00:00"
+  "syncedAt": "2026-12-15T10:56:24+00:00"
 }
