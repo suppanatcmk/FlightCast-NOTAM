@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 63,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6939/26",
@@ -1448,6 +1448,117 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
+      "id": "J7740/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612150500/2612150900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.50833333,
+          100.65
+        ],
+        [
+          12.50833333,
+          100.9
+        ],
+        [
+          12.34166667,
+          100.9
+        ],
+        [
+          12.34166667,
+          100.65
+        ],
+        [
+          12.50833333,
+          100.65
+        ]
+      ],
+      "altitude": "SFC \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7741/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612210200/2612240900 DAILY 0200-0900",
+      "kind": "circle",
+      "center": [
+        15.27731944,
+        100.29585833
+      ],
+      "radiusMeters": 14816.0,
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7742/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2612210200/2612240900 DAILY 0200-0900",
+      "kind": "circle",
+      "center": [
+        15.55856389,
+        100.50775833
+      ],
+      "radiusMeters": 18520.0,
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7744/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612180200/2612180500",
+      "kind": "polygon",
+      "points": [
+        [
+          7.15778611,
+          100.75799722
+        ],
+        [
+          6.98904722,
+          100.80965278
+        ],
+        [
+          6.70363333,
+          100.02677222
+        ],
+        [
+          6.87310833,
+          99.97141667
+        ],
+        [
+          7.15778611,
+          100.75799722
+        ]
+      ],
+      "altitude": "FL150 \u2013 FL220"
+    },
+    {
+      "id": "J7745/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612180200/2612180500",
+      "kind": "polygon",
+      "points": [
+        [
+          10.62298889,
+          99.21941389
+        ],
+        [
+          6.79176111,
+          100.52645556
+        ],
+        [
+          6.73814444,
+          100.36773056
+        ],
+        [
+          10.56883056,
+          99.05920556
+        ],
+        [
+          10.62298889,
+          99.21941389
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1507,18 +1618,6 @@
         ]
       ],
       "altitude": "GND \u2013 13000FT AGL"
-    },
-    {
-      "id": "J7639/26",
-      "summary": "ILS/DME RWY 19 FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612132300/2612150300 DAILY 2300-0300",
-      "kind": "circle",
-      "center": [
-        13.68583333,
-        100.74888889
-      ],
-      "radiusMeters": 31484.0,
-      "altitude": "GND \u2013 3000FT AMSL"
     },
     {
       "id": "J7604/26",
@@ -1665,7 +1764,12 @@
       "id": "J7729/26",
       "validityUtc": "2612150600/2612150900AIRPORT SURVEILLANCE RADAR (ASR) FLTCK WILL TAKE PLACE WI AREA",
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
+    },
+    {
+      "id": "J7743/26",
+      "validityUtc": "2612150230/2612150530FLTCK WILL TAKE PLACE WI AREA 102844.40N0992242.91E-",
+      "notice": "102625.41N0992421.37E-090734.44N0990957.09E-090558.29N0990735.38E- 090817.37N0990556.99E-102707.42N0992021.15E-102844.40N0992242.91E (SURAT THANI AND CHUMPHON PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCFL280/FL320"
     }
   ],
-  "syncedAt": "2026-12-15T01:56:46+00:00"
+  "syncedAt": "2026-12-15T03:56:16+00:00"
 }
