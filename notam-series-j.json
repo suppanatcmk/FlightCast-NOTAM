@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-14",
-  "reportTime": "23:56",
+  "date": "2026-12-15",
+  "reportTime": "01:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 62,
+  "noticeCount": 63,
   "areas": [
     {
       "id": "J6939/26",
@@ -1407,16 +1407,45 @@
       "altitude": "SFC \u2013 FL150"
     },
     {
-      "id": "J7737/26",
-      "summary": "170204.40N0994147.40E (MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)",
-      "validityUtc": "2612142300/2612150100 HOT AIR BALLOON WILL TAKE PLACE WI 3NM CENTRE",
-      "kind": "point",
-      "center": [
-        17.03455556,
-        99.6965
+      "id": "J7738/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612150200/2612171000 DAILY 0200-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          16.93145833,
+          104.68283056
+        ],
+        [
+          16.91095,
+          104.68286389
+        ],
+        [
+          16.91089444,
+          104.65004722
+        ],
+        [
+          16.93140556,
+          104.65000833
+        ],
+        [
+          16.93145833,
+          104.68283056
+        ]
       ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 3000FT AGL"
+      "altitude": "GND \u2013 650FT AGL"
+    },
+    {
+      "id": "J7739/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612150130/2612201100 DAILY 0130-1100",
+      "kind": "circle",
+      "center": [
+        18.37759722,
+        98.68158333
+      ],
+      "radiusMeters": 1296.4,
+      "altitude": "GND \u2013 500FT AGL"
     },
     {
       "id": "J6980/26",
@@ -1638,5 +1667,5 @@
       "notice": "141109N0995103E-141109N1000115E-125033N1000228E- 125033N0995206E-141109N0995103E (SUPHAN BURI, NAKHON PATHOM, SAMUT SAKHON, SAMUT SONGKHRAM, RATCHABURI, KANCHANABURI AND PHETCHABURI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL160"
     }
   ],
-  "syncedAt": "2026-12-14T23:56:19+00:00"
+  "syncedAt": "2026-12-15T01:56:46+00:00"
 }
