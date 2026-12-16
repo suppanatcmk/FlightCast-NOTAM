@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "reportTime": "00:56",
+  "reportTime": "01:11",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 67,
   "areas": [
     {
       "id": "J6939/26",
@@ -1501,18 +1501,6 @@
       "altitude": "FL290 \u2013 FL310"
     },
     {
-      "id": "J7749/26",
-      "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL",
-      "validityUtc": "2612152300/2612160100 HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
-      "kind": "point",
-      "center": [
-        17.03455556,
-        99.6965
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
       "id": "J7750/26",
       "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL",
       "validityUtc": "2612262300/2701010100 DAILY 2300-0100HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
@@ -1765,5 +1753,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-16T00:56:18+00:00"
+  "syncedAt": "2026-12-16T01:11:41+00:00"
 }
