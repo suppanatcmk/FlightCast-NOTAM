@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 68,
   "areas": [
@@ -1258,35 +1258,6 @@
       "altitude": "GND \u2013 FL130"
     },
     {
-      "id": "J7730/26",
-      "summary": "RADAR FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612150200/2612160500 DAILY 0200-0500",
-      "kind": "polygon",
-      "points": [
-        [
-          11.32378611,
-          99.46549444
-        ],
-        [
-          11.26715,
-          99.62519167
-        ],
-        [
-          7.77410278,
-          98.3674
-        ],
-        [
-          7.83017778,
-          98.209125
-        ],
-        [
-          11.32378611,
-          99.46549444
-        ]
-      ],
-      "altitude": "FL290 \u2013 FL310"
-    },
-    {
       "id": "J7733/26",
       "summary": "RADAR FLTCK WILL TAKE PLACE",
       "validityUtc": "2612170200/2612180430 DAILY 0200-0430",
@@ -1554,6 +1525,18 @@
       "altitude": "SFC \u2013 4000FT AMSL"
     },
     {
+      "id": "J7756/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612161100/2612201659 DAILY 1100-1659",
+      "kind": "circle",
+      "center": [
+        8.00544444,
+        98.31297222
+      ],
+      "radiusMeters": 1037.12,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1782,5 +1765,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-16T04:56:23+00:00"
+  "syncedAt": "2026-12-16T06:56:42+00:00"
 }
