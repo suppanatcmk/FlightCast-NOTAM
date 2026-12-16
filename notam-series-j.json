@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "reportTime": "10:56",
+  "reportTime": "12:25",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 67,
   "areas": [
@@ -1732,5 +1732,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-16T10:56:17+00:00"
+  "syncedAt": "2026-12-16T12:25:02+00:00"
 }
