@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "reportTime": "06:56",
+  "reportTime": "08:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 80,
+  "noticeCount": 83,
   "areas": [
     {
       "id": "J6939/26",
@@ -1812,6 +1812,30 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
+      "id": "J7776/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701010130/2701131000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        12.82872222,
+        101.03333333
+      ],
+      "radiusMeters": 2444.64,
+      "altitude": "GND \u2013 700FT AGL"
+    },
+    {
+      "id": "J7778/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612191100/2612191200",
+      "kind": "circle",
+      "center": [
+        17.72291667,
+        102.93686111
+      ],
+      "radiusMeters": 5556.0,
+      "altitude": "GND \u2013 2000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2006,18 +2030,6 @@
       "altitude": "GND \u2013 3500FT AMSL"
     },
     {
-      "id": "J7601/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612170300/2612170800",
-      "kind": "circle",
-      "center": [
-        9.12677778,
-        99.16477778
-      ],
-      "radiusMeters": 111.12,
-      "altitude": "GND \u2013 295FT AGL"
-    },
-    {
       "id": "J7570/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
@@ -2028,6 +2040,30 @@
       ],
       "radiusMeters": 3333.6,
       "altitude": "GND \u2013 296FT AGL"
+    },
+    {
+      "id": "J7777/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612200100/2612201055",
+      "kind": "circle",
+      "center": [
+        17.25398333,
+        104.18441389
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 295FT AGL"
+    },
+    {
+      "id": "J7779/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612280000/2612301000 DAILY 0000-1000",
+      "kind": "circle",
+      "center": [
+        17.48905556,
+        101.72041667
+      ],
+      "radiusMeters": 555.6,
+      "altitude": "GND \u2013 300FT AGL"
     }
   ],
   "unmapped": [
@@ -2057,5 +2093,5 @@
       "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-17T06:56:21+00:00"
+  "syncedAt": "2026-12-17T08:56:24+00:00"
 }
