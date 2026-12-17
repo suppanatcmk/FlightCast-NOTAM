@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "reportTime": "02:25",
+  "reportTime": "04:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 66,
+  "noticeCount": 75,
   "areas": [
     {
       "id": "J6939/26",
@@ -1287,35 +1287,6 @@
       "altitude": "FL290 \u2013 FL310"
     },
     {
-      "id": "J7734/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612150200/2612180900 15 17 18 0200-0900",
-      "kind": "polygon",
-      "points": [
-        [
-          12.69277778,
-          101.13166667
-        ],
-        [
-          9.89,
-          101.6425
-        ],
-        [
-          9.84277778,
-          101.37472222
-        ],
-        [
-          12.64388889,
-          100.86055556
-        ],
-        [
-          12.69277778,
-          101.13166667
-        ]
-      ],
-      "altitude": "SFC \u2013 FL320"
-    },
-    {
       "id": "J7738/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612150200/2612171000 DAILY 0200-1000",
@@ -1502,6 +1473,265 @@
       ],
       "radiusMeters": 1037.12,
       "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7757/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612172300/2612181100",
+      "kind": "polygon",
+      "points": [
+        [
+          8.00164722,
+          98.39134444
+        ],
+        [
+          7.99541111,
+          98.38558333
+        ],
+        [
+          7.99155833,
+          98.371075
+        ],
+        [
+          8.00006389,
+          98.37777222
+        ],
+        [
+          8.00164722,
+          98.39134444
+        ]
+      ],
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7758/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612190130/2612251100 DAILY 0130-1100",
+      "kind": "circle",
+      "center": [
+        17.89001667,
+        98.73292222
+      ],
+      "radiusMeters": 1759.4,
+      "altitude": "GND \u2013 500FT AGL"
+    },
+    {
+      "id": "J7759/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612170342/2612180900 17 0342-0900, 18 0200-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          12.43383056,
+          101.61833056
+        ],
+        [
+          11.91666667,
+          101.66666667
+        ],
+        [
+          11.91666667,
+          101.305
+        ],
+        [
+          12.30533056,
+          101.17566667
+        ],
+        [
+          12.42566667,
+          101.33683056
+        ],
+        [
+          12.43383056,
+          101.61833056
+        ]
+      ],
+      "altitude": "SFC \u2013 FL150"
+    },
+    {
+      "id": "J7760/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612192300/2612221100 DAILY 2300-1100",
+      "kind": "polygon",
+      "points": [
+        [
+          8.00160556,
+          98.38405278
+        ],
+        [
+          8.00143333,
+          98.39120278
+        ],
+        [
+          8.001425,
+          98.39150556
+        ],
+        [
+          7.99675278,
+          98.39723611
+        ],
+        [
+          7.98888611,
+          98.39808056
+        ],
+        [
+          7.99511111,
+          98.379275
+        ],
+        [
+          8.00018889,
+          98.38192222
+        ],
+        [
+          8.00160556,
+          98.38405278
+        ]
+      ],
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7762/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612200130/2612230930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          14.75246944,
+          99.46439722
+        ],
+        [
+          14.75246944,
+          99.51100278
+        ],
+        [
+          14.68004167,
+          99.51100278
+        ],
+        [
+          14.68004167,
+          99.46439722
+        ],
+        [
+          14.75246944,
+          99.46439722
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7763/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612210130/2612240930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          12.58233889,
+          99.49698611
+        ],
+        [
+          12.58233889,
+          99.55237778
+        ],
+        [
+          12.50084722,
+          99.55237778
+        ],
+        [
+          12.50084722,
+          99.49698889
+        ],
+        [
+          12.58233889,
+          99.49698611
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7764/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612211100/2612211600",
+      "kind": "polygon",
+      "points": [
+        [
+          13.66385556,
+          100.22305833
+        ],
+        [
+          13.66190278,
+          100.22404167
+        ],
+        [
+          13.66067222,
+          100.22195
+        ],
+        [
+          13.66291944,
+          100.22083611
+        ],
+        [
+          13.66385556,
+          100.22305833
+        ]
+      ],
+      "altitude": "GND \u2013 600FT AGL"
+    },
+    {
+      "id": "J7766/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612210200/2612241000 DAILY 0200-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          13.80591389,
+          100.51779444
+        ],
+        [
+          13.79970833,
+          100.53221389
+        ],
+        [
+          13.76105,
+          100.51206111
+        ],
+        [
+          13.75963333,
+          100.52294722
+        ],
+        [
+          13.75094722,
+          100.52156944
+        ],
+        [
+          13.75713333,
+          100.467825
+        ],
+        [
+          13.76688611,
+          100.46965278
+        ],
+        [
+          13.76343889,
+          100.49501111
+        ],
+        [
+          13.80591389,
+          100.51779444
+        ]
+      ],
+      "altitude": "GND \u2013 400FT AGL"
+    },
+    {
+      "id": "J7767/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612210200/2612230700 21 22 0200-0900, 23 0200-0700",
+      "kind": "circle",
+      "center": [
+        14.12561111,
+        99.44686111
+      ],
+      "radiusMeters": 37040.0,
+      "altitude": "GND \u2013 2000FT AMSL"
     },
     {
       "id": "J6980/26",
@@ -1718,7 +1948,12 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
+    },
+    {
+      "id": "J7765/26",
+      "validityUtc": "2612211100/2612241400DAILY 1100-1400VT D20 TEMPO ACT INCREMENT",
+      "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-17T02:25:30+00:00"
+  "syncedAt": "2026-12-17T04:56:21+00:00"
 }
