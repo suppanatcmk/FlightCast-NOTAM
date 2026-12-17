@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "reportTime": "09:49",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 83,
+  "noticeCount": 81,
   "areas": [
     {
       "id": "J6939/26",
@@ -1258,35 +1258,6 @@
       "altitude": "FL290 \u2013 FL310"
     },
     {
-      "id": "J7738/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612150200/2612171000 DAILY 0200-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          16.93145833,
-          104.68283056
-        ],
-        [
-          16.91095,
-          104.68286389
-        ],
-        [
-          16.91089444,
-          104.65004722
-        ],
-        [
-          16.93140556,
-          104.65000833
-        ],
-        [
-          16.93145833,
-          104.68283056
-        ]
-      ],
-      "altitude": "GND \u2013 650FT AGL"
-    },
-    {
       "id": "J7739/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612150130/2612201100 DAILY 0130-1100",
@@ -1819,6 +1790,18 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
+      "id": "J7782/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612180130/2612241000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        16.55028889,
+        103.94898611
+      ],
+      "radiusMeters": 7408.0,
+      "altitude": "GND \u2013 650FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1916,18 +1899,6 @@
       "altitude": "GND \u2013 1500FT AMSL"
     },
     {
-      "id": "J7747/26",
-      "summary": "PJE WILL TAKE PLACE",
-      "validityUtc": "2612170200/2612171000 0200-0500 0600-1000",
-      "kind": "circle",
-      "center": [
-        12.60805556,
-        100.93916667
-      ],
-      "radiusMeters": 3704.0,
-      "altitude": "GND \u2013 12000FT AMSL"
-    },
-    {
       "id": "J7754/26",
       "summary": "MIL AIR EXER WILL TAKE PLACE",
       "validityUtc": "2612160230/2612180900 DAILY 0230-0900",
@@ -1977,28 +1948,16 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7752/26",
+      "id": "J7781/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612160130/2612171000 DAILY 0130-1000",
+      "validityUtc": "2612180100/2612201000 DAILY 0100-1000",
       "kind": "circle",
       "center": [
-        18.77584444,
-        100.78176944
+        19.93147222,
+        99.86102778
       ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 296FT AGL"
-    },
-    {
-      "id": "J7753/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612160130/2612171000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        18.75847222,
-        100.79212222
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 296FT AGL"
+      "radiusMeters": 370.4,
+      "altitude": "GND \u2013 148FT AGL"
     },
     {
       "id": "J7671/26",
@@ -2076,5 +2035,5 @@
       "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-17T09:49:45+00:00"
+  "syncedAt": "2026-12-17T11:56:22+00:00"
 }
