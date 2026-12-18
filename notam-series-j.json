@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "reportTime": "10:56",
+  "reportTime": "12:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 97,
+  "noticeCount": 95,
   "areas": [
     {
       "id": "J6939/26",
@@ -1289,35 +1289,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7757/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612172300/2612181100",
-      "kind": "polygon",
-      "points": [
-        [
-          8.00164722,
-          98.39134444
-        ],
-        [
-          7.99541111,
-          98.38558333
-        ],
-        [
-          7.99155833,
-          98.371075
-        ],
-        [
-          8.00006389,
-          98.37777222
-        ],
-        [
-          8.00164722,
-          98.39134444
-        ]
-      ],
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7758/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612190130/2612251100 DAILY 0130-1100",
@@ -1879,16 +1850,16 @@
       "altitude": "6000FT AMSL \u2013 7500FT AMSL"
     },
     {
-      "id": "J7812/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612181100/2612181230",
+      "id": "J7814/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701050200/2701261000 05 12 19 26 0200-1000",
       "kind": "circle",
       "center": [
-        7.003075,
-        100.46830278
+        13.67739444,
+        100.61731389
       ],
-      "radiusMeters": 185.2,
-      "altitude": "GND \u2013 1000FT AGL"
+      "radiusMeters": 166.68,
+      "altitude": "GND \u2013 400FT AGL"
     },
     {
       "id": "J6980/26",
@@ -1918,18 +1889,6 @@
       "id": "J7708/26",
       "summary": "PJE WILL TAKE PLACE",
       "validityUtc": "2612260000/2612271000 DAILY 0000-1000",
-      "kind": "circle",
-      "center": [
-        14.10194444,
-        99.91722222
-      ],
-      "radiusMeters": 18520.0,
-      "altitude": "GND \u2013 FL140"
-    },
-    {
-      "id": "J7798/26",
-      "summary": "PJE WILL TAKE PLACE",
-      "validityUtc": "2612180730/2612181100",
       "kind": "circle",
       "center": [
         14.10194444,
@@ -2047,18 +2006,6 @@
       ],
       "radiusMeters": 370.4,
       "altitude": "GND \u2013 148FT AGL"
-    },
-    {
-      "id": "J7671/26",
-      "summary": "ILS/DME RWY 32 FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612170600/2612181100 17 0600-1100 18 0200-0500 0700-1100",
-      "kind": "circle",
-      "center": [
-        16.78305556,
-        100.27916667
-      ],
-      "radiusMeters": 27780.0,
-      "altitude": "GND \u2013 3500FT AMSL"
     },
     {
       "id": "J7570/26",
@@ -2219,7 +2166,12 @@
       "id": "J7806/26",
       "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D46 TEMPO ACT INCREMENT",
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL200"
+    },
+    {
+      "id": "J7815/26",
+      "validityUtc": "2612210300/2612250850DAILY 0300-0500 0730-0850ROCKET FRNG WILL TAKE PLACE WI AREA 145438.74N1003834.77E-",
+      "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-18T10:56:10+00:00"
+  "syncedAt": "2026-12-18T12:56:31+00:00"
 }
