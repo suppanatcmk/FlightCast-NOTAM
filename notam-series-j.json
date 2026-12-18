@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "reportTime": "04:56",
+  "reportTime": "06:35",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 95,
+  "noticeCount": 91,
   "areas": [
     {
       "id": "J6939/26",
@@ -1265,64 +1265,6 @@
       "altitude": "GND \u2013 10000FT AMSL"
     },
     {
-      "id": "J7744/26",
-      "summary": "RADAR FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612180200/2612180500",
-      "kind": "polygon",
-      "points": [
-        [
-          7.15778611,
-          100.75799722
-        ],
-        [
-          6.98904722,
-          100.80965278
-        ],
-        [
-          6.70363333,
-          100.02677222
-        ],
-        [
-          6.87310833,
-          99.97141667
-        ],
-        [
-          7.15778611,
-          100.75799722
-        ]
-      ],
-      "altitude": "FL150 \u2013 FL220"
-    },
-    {
-      "id": "J7745/26",
-      "summary": "RADAR FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612180200/2612180500",
-      "kind": "polygon",
-      "points": [
-        [
-          10.62298889,
-          99.21941389
-        ],
-        [
-          6.79176111,
-          100.52645556
-        ],
-        [
-          6.73814444,
-          100.36773056
-        ],
-        [
-          10.56883056,
-          99.05920556
-        ],
-        [
-          10.62298889,
-          99.21941389
-        ]
-      ],
-      "altitude": "FL290 \u2013 FL310"
-    },
-    {
       "id": "J7750/26",
       "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL",
       "validityUtc": "2612262300/2701010100 DAILY 2300-0100HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
@@ -1808,220 +1750,6 @@
         ]
       ],
       "altitude": "GND \u2013 500FT AGL"
-    },
-    {
-      "id": "J7784/26",
-      "summary": "WI AREA 2NM EITHER SIDE OF A LINE: 090746.24N0990805.09E-102839.15N0990904.93E (SURAT THANI AND CHUMPHON PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCFL280/FL320",
-      "validityUtc": "2612180200/2612180530 MIL AIRPORT SURVEILLANCE RADAR (ASR) FLTCK WILL TAKE PLACE",
-      "kind": "corridor",
-      "halfWidthNm": 2.0,
-      "points": [
-        [
-          10.47795029,
-          99.11753866
-        ],
-        [
-          10.48231738,
-          99.11788174
-        ],
-        [
-          10.48660279,
-          99.11879784
-        ],
-        [
-          10.49073317,
-          99.12027129
-        ],
-        [
-          10.49463786,
-          99.1222769
-        ],
-        [
-          10.49825004,
-          99.12478038
-        ],
-        [
-          10.50150788,
-          99.12773889
-        ],
-        [
-          10.50435564,
-          99.13110182
-        ],
-        [
-          10.50674458,
-          99.13481162
-        ],
-        [
-          10.50863381,
-          99.1388048
-        ],
-        [
-          10.509991,
-          99.14301303
-        ],
-        [
-          10.51079292,
-          99.14736429
-        ],
-        [
-          10.51102584,
-          99.1517841
-        ],
-        [
-          10.51068579,
-          99.15619681
-        ],
-        [
-          10.50977857,
-          99.16052689
-        ],
-        [
-          10.50831971,
-          99.16470024
-        ],
-        [
-          10.5063342,
-          99.16864544
-        ],
-        [
-          10.50385599,
-          99.17229495
-        ],
-        [
-          10.50092752,
-          99.17558634
-        ],
-        [
-          10.4975989,
-          99.17846328
-        ],
-        [
-          10.49392709,
-          99.18087654
-        ],
-        [
-          10.48997492,
-          99.18278486
-        ],
-        [
-          10.48581004,
-          99.18415559
-        ],
-        [
-          10.4815037,
-          99.18496529
-        ],
-        [
-          10.4771296,
-          99.18520014
-        ],
-        [
-          9.12910075,
-          99.16844157
-        ],
-        [
-          9.12473336,
-          99.16809921
-        ],
-        [
-          9.12044775,
-          99.16718621
-        ],
-        [
-          9.11631723,
-          99.16571822
-        ],
-        [
-          9.11241248,
-          99.16372036
-        ],
-        [
-          9.1088003,
-          99.16122684
-        ],
-        [
-          9.10554248,
-          99.15828032
-        ],
-        [
-          9.10269476,
-          99.15493123
-        ],
-        [
-          9.10030584,
-          99.15123686
-        ],
-        [
-          9.0984166,
-          99.14726042
-        ],
-        [
-          9.09705935,
-          99.14306994
-        ],
-        [
-          9.09625731,
-          99.13873708
-        ],
-        [
-          9.0960242,
-          99.13433598
-        ],
-        [
-          9.096364,
-          99.12994192
-        ],
-        [
-          9.0972709,
-          99.12563005
-        ],
-        [
-          9.0987294,
-          99.12147413
-        ],
-        [
-          9.10071453,
-          99.11754526
-        ],
-        [
-          9.10319235,
-          99.11391065
-        ],
-        [
-          9.10612047,
-          99.11063248
-        ],
-        [
-          9.10944879,
-          99.10776684
-        ],
-        [
-          9.11312038,
-          99.10536276
-        ],
-        [
-          9.11707243,
-          99.10346139
-        ],
-        [
-          9.12123732,
-          99.10209527
-        ],
-        [
-          9.12554381,
-          99.10128779
-        ],
-        [
-          9.1299182,
-          99.10105279
-        ],
-        [
-          10.47795029,
-          99.11753866
-        ]
-      ],
-      "altitude": "FL280 \u2013 FL320"
     },
     {
       "id": "J7786/26",
@@ -2761,11 +2489,6 @@
       "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     },
     {
-      "id": "J7789/26",
-      "validityUtc": "2612180400/2612180500AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "BRG250 AT DIST 35NM FM TL NDB THEN HDG260/30NM6000FT AMSL/7000FT AMSL"
-    },
-    {
       "id": "J7793/26",
       "validityUtc": "2612210900/2612241400DAILY 0900-1400VT D43 TEMPO ACT INCREMENT",
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
@@ -2776,11 +2499,6 @@
       "notice": "RMK: ACFT MAY FILE FPL ON THE AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCSFC/15000FT AMSL"
     },
     {
-      "id": "J7795/26",
-      "validityUtc": "2612220700/2612221100VT D21 AREA 3 ACTSFC/3000FT AMSL",
-      "notice": ""
-    },
-    {
       "id": "J7796/26",
       "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D30W AREA 2 TEMPO ACT INCREMENT",
       "notice": "RMK:ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BY CIV/MIL ATCGND/UNL"
@@ -2789,7 +2507,12 @@
       "id": "J7797/26",
       "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D30W AREA 1 TEMPO ACT INCREMENT",
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
+    },
+    {
+      "id": "J7801/26",
+      "validityUtc": "2612180700/2612180900AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "BRG190 AT DIST 37NM FM TL NDB THEN HDG235/30NM4000FT AMSL/6000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-18T04:56:32+00:00"
+  "syncedAt": "2026-12-18T06:35:50+00:00"
 }
