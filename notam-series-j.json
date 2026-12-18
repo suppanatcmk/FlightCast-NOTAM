@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "reportTime": "00:37",
+  "reportTime": "02:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 82,
+  "noticeCount": 83,
   "areas": [
     {
       "id": "J6939/26",
@@ -1811,7 +1811,7 @@
     },
     {
       "id": "J7784/26",
-      "summary": "WI AREA 2NM EITHER SIDE OF A LINE: 090746.24N0990805.09E-102839.15N0990904.93E (SURAT THANI AND CHUMPHON PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCFL280/FL320 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)",
+      "summary": "WI AREA 2NM EITHER SIDE OF A LINE: 090746.24N0990805.09E-102839.15N0990904.93E (SURAT THANI AND CHUMPHON PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCFL280/FL320",
       "validityUtc": "2612180200/2612180530 MIL AIRPORT SURVEILLANCE RADAR (ASR) FLTCK WILL TAKE PLACE",
       "kind": "corridor",
       "halfWidthNm": 2.0,
@@ -2022,6 +2022,35 @@
         ]
       ],
       "altitude": "FL280 \u2013 FL320"
+    },
+    {
+      "id": "J7786/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612190130/2612200930 DAILY 0130-0930",
+      "kind": "polygon",
+      "points": [
+        [
+          14.1447,
+          100.08370833
+        ],
+        [
+          14.1447,
+          100.13037222
+        ],
+        [
+          14.07216667,
+          100.13037222
+        ],
+        [
+          14.07216667,
+          100.08370833
+        ],
+        [
+          14.1447,
+          100.08370833
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AGL"
     },
     {
       "id": "J6980/26",
@@ -2257,5 +2286,5 @@
       "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-18T00:37:05+00:00"
+  "syncedAt": "2026-12-18T02:56:39+00:00"
 }
