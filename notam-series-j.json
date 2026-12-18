@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "reportTime": "06:35",
+  "reportTime": "08:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 91,
+  "noticeCount": 96,
   "areas": [
     {
       "id": "J6939/26",
@@ -891,18 +891,6 @@
       "radiusMeters": 18520.0,
       "exclusion": "EXCLUDING YANGON FIR",
       "altitude": "GND \u2013 UNL"
-    },
-    {
-      "id": "J7600/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612170600/2612180830 DAILY 0600-0830",
-      "kind": "circle",
-      "center": [
-        14.82027778,
-        100.68138889
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 1500FT AGL"
     },
     {
       "id": "J7603/26",
@@ -2232,6 +2220,59 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
+      "id": "J7803/26",
+      "summary": "GUN FRNG WILL TAKE PLACE",
+      "validityUtc": "2612220700/2612221100",
+      "kind": "polygon",
+      "points": [
+        [
+          12.48333333,
+          100.96666667
+        ],
+        [
+          12.48333333,
+          101.25
+        ],
+        [
+          12.33333333,
+          101.25
+        ],
+        [
+          12.33333333,
+          100.96666667
+        ],
+        [
+          12.48333333,
+          100.96666667
+        ]
+      ],
+      "altitude": "SFC \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7804/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612190130/2612211000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        14.52905,
+        100.94936389
+      ],
+      "radiusMeters": 6852.4,
+      "altitude": "GND \u2013 700FT AGL"
+    },
+    {
+      "id": "J7805/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612291500/2612311659 29 30 1500-1659, 31 0400-1200 1630-1659",
+      "kind": "circle",
+      "center": [
+        8.66430556,
+        98.24430556
+      ],
+      "radiusMeters": 1018.6,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2460,6 +2501,30 @@
       ],
       "radiusMeters": 555.6,
       "altitude": "GND \u2013 300FT AGL"
+    },
+    {
+      "id": "J7807/26",
+      "summary": "CENTRE 151505N1045213E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL",
+      "validityUtc": "2612220400/2612220445 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 10NM",
+      "kind": "point",
+      "center": [
+        15.25138889,
+        104.87027778
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7808/26",
+      "summary": "ILS/DME RWY 23 FLTCK WILL TAKE PLACE",
+      "validityUtc": "2612220445/2612220530",
+      "kind": "circle",
+      "center": [
+        15.25138889,
+        104.87027778
+      ],
+      "radiusMeters": 18520.0,
+      "altitude": "GND \u2013 3000FT AMSL"
     }
   ],
   "unmapped": [
@@ -2511,8 +2576,13 @@
     {
       "id": "J7801/26",
       "validityUtc": "2612180700/2612180900AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "BRG190 AT DIST 37NM FM TL NDB THEN HDG235/30NM4000FT AMSL/6000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "BRG190 AT DIST 37NM FM TL NDB THEN HDG235/30NM4000FT AMSL/6000FT AMSL"
+    },
+    {
+      "id": "J7806/26",
+      "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D46 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL200 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-18T06:35:50+00:00"
+  "syncedAt": "2026-12-18T08:56:23+00:00"
 }
