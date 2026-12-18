@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "reportTime": "12:56",
+  "reportTime": "13:53",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 95,
+  "noticeCount": 101,
   "areas": [
     {
       "id": "J6939/26",
@@ -1862,6 +1862,151 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
+      "id": "J7817/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612190300/2612190830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          100.19055556
+        ],
+        [
+          13.72277778,
+          100.35722222
+        ],
+        [
+          13.55611111,
+          100.35722222
+        ],
+        [
+          13.55611111,
+          100.19055556
+        ],
+        [
+          13.72277778,
+          100.19055556
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7818/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612190300/2612190830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          99.965
+        ],
+        [
+          13.72277778,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          99.965
+        ],
+        [
+          13.72277778,
+          99.965
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7819/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612190300/2612190830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.48083333,
+          99.8725
+        ],
+        [
+          13.48083333,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          99.8725
+        ],
+        [
+          13.48083333,
+          99.8725
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7820/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612190300/2612190830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.47444444,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.18833333
+        ]
+      ],
+      "altitude": "SFC \u2013 4000FT AMSL"
+    },
+    {
+      "id": "J7821/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612190300/2612190830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          100.35722222
+        ],
+        [
+          13.72277778,
+          100.52388889
+        ],
+        [
+          13.55611111,
+          100.52388889
+        ],
+        [
+          13.55611111,
+          100.35722222
+        ],
+        [
+          13.72277778,
+          100.35722222
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2032,6 +2177,18 @@
       "altitude": "GND \u2013 295FT AGL"
     },
     {
+      "id": "J7816/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612190300/2612190700",
+      "kind": "circle",
+      "center": [
+        17.23884444,
+        104.11806389
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 180FT AGL"
+    },
+    {
       "id": "J7791/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612230115/2612240545 23 0115-0915 24 0145-0545",
@@ -2173,5 +2330,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-18T12:56:31+00:00"
+  "syncedAt": "2026-12-18T13:53:34+00:00"
 }
