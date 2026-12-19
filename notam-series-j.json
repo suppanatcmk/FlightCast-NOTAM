@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "reportTime": "05:56",
+  "reportTime": "07:54",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 102,
+  "noticeCount": 103,
   "areas": [
     {
       "id": "J6939/26",
@@ -2007,6 +2007,39 @@
       "altitude": "GND \u2013 3000FT AMSL"
     },
     {
+      "id": "J7826/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612210100/2612290900 21-25 29 0100-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          14.79276111,
+          100.80255833
+        ],
+        [
+          14.76471667,
+          100.87661389
+        ],
+        [
+          14.69373889,
+          100.84299167
+        ],
+        [
+          14.721575,
+          100.77187222
+        ],
+        [
+          14.75798333,
+          100.59848333
+        ],
+        [
+          14.79276111,
+          100.80255833
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2177,18 +2210,6 @@
       "altitude": "GND \u2013 295FT AGL"
     },
     {
-      "id": "J7816/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612190300/2612190700",
-      "kind": "circle",
-      "center": [
-        17.23884444,
-        104.11806389
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 180FT AGL"
-    },
-    {
       "id": "J7791/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612230115/2612240545 23 0115-0915 24 0145-0545",
@@ -2327,7 +2348,12 @@
     {
       "id": "J7824/26",
       "validityUtc": "2612190630/2612190800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG050 AT DIST 20NM FM TL NDB THEN HDG180/30NM -BRG240 AT DIST 50NM FM TL NDB THEN HDG180/30NM4000FT AMSL/7000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "-BRG050 AT DIST 20NM FM TL NDB THEN HDG180/30NM -BRG240 AT DIST 50NM FM TL NDB THEN HDG180/30NM4000FT AMSL/7000FT AMSL"
+    },
+    {
+      "id": "J7825/26",
+      "validityUtc": "2612190630/2612190805AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL068 AT DIST 30NM FM HHN DVOR -RDL335 AT DIST 32NM FM HHN DVOR -RDL333 AT DIST 57NM FM HHN DVOR6000FT AMSL/7500FT AMSL"
     },
     {
       "id": "J7815/26",
@@ -2335,5 +2361,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-19T05:56:19+00:00"
+  "syncedAt": "2026-12-19T07:54:58+00:00"
 }
