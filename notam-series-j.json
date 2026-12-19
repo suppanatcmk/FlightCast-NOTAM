@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 97,
+  "noticeCount": 95,
   "areas": [
     {
       "id": "J6939/26",
@@ -1581,18 +1581,6 @@
       "altitude": "GND \u2013 700FT AGL"
     },
     {
-      "id": "J7774/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612170630/2612191000 17 0630-1000, 18 19 0600-1000",
-      "kind": "circle",
-      "center": [
-        16.98207222,
-        104.56594722
-      ],
-      "radiusMeters": 2500.2,
-      "altitude": "GND \u2013 500FT AGL"
-    },
-    {
       "id": "J7776/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2701010130/2701131000 DAILY 0130-1000",
@@ -2122,18 +2110,6 @@
       "altitude": "GND \u2013 300FT AGL"
     },
     {
-      "id": "J7813/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612182300/2612191000",
-      "kind": "circle",
-      "center": [
-        17.48594444,
-        101.73427778
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 300FT AGL"
-    },
-    {
       "id": "J7807/26",
       "summary": "CENTRE 151505N1045213E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL",
       "validityUtc": "2612220400/2612220445 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 10NM",
@@ -2227,5 +2203,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-19T09:56:43+00:00"
+  "syncedAt": "2026-12-19T11:56:18+00:00"
 }
