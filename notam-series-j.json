@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 91,
+  "noticeCount": 87,
   "areas": [
     {
       "id": "J6939/26",
@@ -1217,18 +1217,6 @@
       "altitude": "GND \u2013 FL130"
     },
     {
-      "id": "J7739/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612150130/2612201100 DAILY 0130-1100",
-      "kind": "circle",
-      "center": [
-        18.37759722,
-        98.68158333
-      ],
-      "radiusMeters": 1296.4,
-      "altitude": "GND \u2013 500FT AGL"
-    },
-    {
       "id": "J7741/26",
       "summary": "AERIAL PHOTO WILL TAKE PLACE",
       "validityUtc": "2612210200/2612240900 DAILY 0200-0900",
@@ -1617,43 +1605,6 @@
       "altitude": "GND \u2013 650FT AGL"
     },
     {
-      "id": "J7787/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612190130/2612201000 DAILY 0130-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          15.2175,
-          100.22689444
-        ],
-        [
-          15.08734722,
-          100.31556944
-        ],
-        [
-          15.06349444,
-          100.27555
-        ],
-        [
-          15.15588056,
-          100.21398333
-        ],
-        [
-          15.12957778,
-          100.16915833
-        ],
-        [
-          15.170025,
-          100.14552778
-        ],
-        [
-          15.2175,
-          100.22689444
-        ]
-      ],
-      "altitude": "GND \u2013 820FT AGL"
-    },
-    {
       "id": "J7790/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612220300/2612230900 DAILY 0300-0900",
@@ -1968,18 +1919,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7781/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612180100/2612201000 DAILY 0100-1000",
-      "kind": "circle",
-      "center": [
-        19.93147222,
-        99.86102778
-      ],
-      "radiusMeters": 370.4,
-      "altitude": "GND \u2013 148FT AGL"
-    },
-    {
       "id": "J7570/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
@@ -1990,18 +1929,6 @@
       ],
       "radiusMeters": 3333.6,
       "altitude": "GND \u2013 296FT AGL"
-    },
-    {
-      "id": "J7777/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612200100/2612201055",
-      "kind": "circle",
-      "center": [
-        17.25398333,
-        104.18441389
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 295FT AGL"
     },
     {
       "id": "J7791/26",
@@ -2128,5 +2055,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-20T09:56:23+00:00"
+  "syncedAt": "2026-12-20T11:56:32+00:00"
 }
