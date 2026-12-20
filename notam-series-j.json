@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "reportTime": "16:56",
+  "reportTime": "18:22",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 91,
+  "noticeCount": 90,
   "areas": [
     {
       "id": "J6939/26",
@@ -1265,18 +1265,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7756/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612161100/2612201659 DAILY 1100-1659",
-      "kind": "circle",
-      "center": [
-        8.00544444,
-        98.31297222
-      ],
-      "radiusMeters": 1037.12,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7758/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612190130/2612251100 DAILY 0130-1100",
@@ -2171,5 +2159,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-20T16:56:49+00:00"
+  "syncedAt": "2026-12-20T18:22:29+00:00"
 }
