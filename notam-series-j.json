@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "reportTime": "07:56",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 97,
+  "noticeCount": 91,
   "areas": [
     {
       "id": "J6939/26",
@@ -1617,35 +1617,6 @@
       "altitude": "GND \u2013 650FT AGL"
     },
     {
-      "id": "J7786/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612190130/2612200930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          14.1447,
-          100.08370833
-        ],
-        [
-          14.1447,
-          100.13037222
-        ],
-        [
-          14.07216667,
-          100.13037222
-        ],
-        [
-          14.07216667,
-          100.08370833
-        ],
-        [
-          14.1447,
-          100.08370833
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
       "id": "J7787/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612190130/2612201000 DAILY 0130-1000",
@@ -1861,122 +1832,6 @@
         ]
       ],
       "altitude": "FL150 \u2013 FL320"
-    },
-    {
-      "id": "J7829/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612200300/2612200830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          100.19055556
-        ],
-        [
-          13.72277778,
-          100.35722222
-        ],
-        [
-          13.55611111,
-          100.35722222
-        ],
-        [
-          13.55611111,
-          100.19055556
-        ],
-        [
-          13.72277778,
-          100.19055556
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7830/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612200300/2612200830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.0275,
-          100.57916667
-        ],
-        [
-          13.0275,
-          100.74583333
-        ],
-        [
-          12.86083333,
-          100.74583333
-        ],
-        [
-          12.86083333,
-          100.57916667
-        ],
-        [
-          13.0275,
-          100.57916667
-        ]
-      ],
-      "altitude": "GND \u2013 4000FT AMSL"
-    },
-    {
-      "id": "J7831/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612200300/2612200830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          99.965
-        ],
-        [
-          13.72277778,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          99.965
-        ],
-        [
-          13.72277778,
-          99.965
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7832/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612200300/2612200830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.47444444,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.18833333
-        ]
-      ],
-      "altitude": "GND \u2013 4000FT AMSL"
     },
     {
       "id": "J6980/26",
@@ -2268,15 +2123,10 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL200"
     },
     {
-      "id": "J7838/26",
-      "validityUtc": "2612200645/2612200800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG275 AT DIST 45NM FM TL NDB THEN HDG220/30NM -BRG245 AT DIST 45NM FM TL NDB THEN HDG220/30NM7000FT AMSL/8800FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
-    },
-    {
       "id": "J7815/26",
       "validityUtc": "2612210300/2612250850DAILY 0300-0500 0730-0850ROCKET FRNG WILL TAKE PLACE WI AREA 145438.74N1003834.77E-",
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-20T07:56:17+00:00"
+  "syncedAt": "2026-12-20T09:56:23+00:00"
 }
