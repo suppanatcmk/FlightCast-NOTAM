@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "reportTime": "13:19",
+  "reportTime": "14:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 87,
+  "noticeCount": 91,
   "areas": [
     {
       "id": "J6939/26",
@@ -1785,6 +1785,122 @@
       "altitude": "FL150 \u2013 FL320"
     },
     {
+      "id": "J7839/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612210300/2612210830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          99.965
+        ],
+        [
+          13.72277778,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          99.965
+        ],
+        [
+          13.72277778,
+          99.965
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7840/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612210300/2612210830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          100.35722222
+        ],
+        [
+          13.72277778,
+          100.52388889
+        ],
+        [
+          13.55611111,
+          100.52388889
+        ],
+        [
+          13.55611111,
+          100.35722222
+        ],
+        [
+          13.72277778,
+          100.35722222
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7841/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612210300/2612210830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.48083333,
+          99.8725
+        ],
+        [
+          13.48083333,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          99.8725
+        ],
+        [
+          13.48083333,
+          99.8725
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7842/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612210300/2612210830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.47444444,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.18833333
+        ]
+      ],
+      "altitude": "SFC \u2013 4000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2055,5 +2171,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-20T13:19:23+00:00"
+  "syncedAt": "2026-12-20T14:56:18+00:00"
 }
