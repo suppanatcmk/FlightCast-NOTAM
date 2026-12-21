@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "reportTime": "05:56",
+  "reportTime": "07:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 104,
+  "noticeCount": 107,
   "areas": [
     {
       "id": "J6939/26",
@@ -2419,6 +2419,30 @@
       "altitude": "FL200 \u2013 FL250"
     },
     {
+      "id": "J7858/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612220130/2612301000 DAILY 0130-1000",
+      "kind": "circle",
+      "center": [
+        16.75321111,
+        99.41666667
+      ],
+      "radiusMeters": 6278.28,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7859/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612221200/2612311800 22-30 1200-1500, 31 1600-1800",
+      "kind": "circle",
+      "center": [
+        14.96279167,
+        103.08504722
+      ],
+      "radiusMeters": 370.4,
+      "altitude": "GND \u2013 1700FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2638,7 +2662,7 @@
     },
     {
       "id": "J7853/26",
-      "summary": "RADIUS 10NM CENTRE 172311N1024718EGND/6000FT AMSL VTUK (KHON KAEN)",
+      "summary": "RADIUS 10NM CENTRE 172311N1024718EGND/6000FT AMSL VTUI (SAKON NAKHON/BAN KHAI)",
       "validityUtc": "2701090100/2701090715 0100-0130, 0200-0230, 0300-0400, 0510-0530, 0600-0715MIL AIR DISPLAY WILL TAKE PLACE",
       "kind": "circle",
       "center": [
@@ -2647,6 +2671,18 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 6000FT AMSL"
+    },
+    {
+      "id": "J7857/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612220900/2612221500",
+      "kind": "circle",
+      "center": [
+        17.25410556,
+        104.18398611
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 295FT AGL"
     },
     {
       "id": "J7791/26",
@@ -2785,5 +2821,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-21T05:56:14+00:00"
+  "syncedAt": "2026-12-21T07:56:13+00:00"
 }
