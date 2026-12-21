@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "reportTime": "14:57",
+  "reportTime": "16:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 100,
+  "noticeCount": 98,
   "areas": [
     {
       "id": "J6939/26",
@@ -1376,35 +1376,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7764/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612211100/2612211600",
-      "kind": "polygon",
-      "points": [
-        [
-          13.66385556,
-          100.22305833
-        ],
-        [
-          13.66190278,
-          100.22404167
-        ],
-        [
-          13.66067222,
-          100.22195
-        ],
-        [
-          13.66291944,
-          100.22083611
-        ],
-        [
-          13.66385556,
-          100.22305833
-        ]
-      ],
-      "altitude": "GND \u2013 600FT AGL"
-    },
-    {
       "id": "J7766/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612210200/2612241000 DAILY 0200-1000",
@@ -1460,35 +1431,6 @@
       ],
       "radiusMeters": 37040.0,
       "altitude": "GND \u2013 2000FT AMSL"
-    },
-    {
-      "id": "J7768/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612210900/2612211600",
-      "kind": "polygon",
-      "points": [
-        [
-          13.66531944,
-          100.22209722
-        ],
-        [
-          13.66412778,
-          100.222625
-        ],
-        [
-          13.66335,
-          100.22128056
-        ],
-        [
-          13.66464167,
-          100.22070278
-        ],
-        [
-          13.66531944,
-          100.22209722
-        ]
-      ],
-      "altitude": "GND \u2013 500FT AGL"
     },
     {
       "id": "J7769/26",
@@ -2639,5 +2581,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-21T14:57:04+00:00"
+  "syncedAt": "2026-12-21T16:56:11+00:00"
 }
