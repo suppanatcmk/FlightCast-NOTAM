@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "reportTime": "08:53",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 103,
+  "noticeCount": 101,
   "areas": [
     {
       "id": "J6939/26",
@@ -1617,18 +1617,6 @@
       "altitude": "GND \u2013 6000FT AGL"
     },
     {
-      "id": "J7804/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612190130/2612211000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        14.52905,
-        100.94936389
-      ],
-      "radiusMeters": 6852.4,
-      "altitude": "GND \u2013 700FT AGL"
-    },
-    {
       "id": "J7805/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612291500/2612311659 29 30 1500-1659, 31 0400-1200 1630-1659",
@@ -2346,31 +2334,6 @@
       "altitude": "GND \u2013 FL140"
     },
     {
-      "id": "J7732/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612210630/2612210930",
-      "kind": "polygon",
-      "points": [
-        [
-          14.97988889,
-          100.74819444
-        ],
-        [
-          14.927,
-          100.75719444
-        ],
-        [
-          14.89755556,
-          100.64145833
-        ],
-        [
-          14.97988889,
-          100.74819444
-        ]
-      ],
-      "altitude": "GND \u2013 13000FT AGL"
-    },
-    {
       "id": "J7746/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612202300/2612251200 DAILY 2300-0100 0900-1200",
@@ -2688,5 +2651,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-21T08:53:40+00:00"
+  "syncedAt": "2026-12-21T10:56:22+00:00"
 }
