@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "reportTime": "08:53",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 96,
+  "noticeCount": 100,
   "areas": [
     {
       "id": "J6939/26",
@@ -2204,6 +2204,42 @@
       "altitude": "GND \u2013 1700FT AGL"
     },
     {
+      "id": "J7872/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612231200/2612231400",
+      "kind": "circle",
+      "center": [
+        16.0696,
+        104.37539444
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7873/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612281500/2612311800 28 29 30 1500-1659, 31 1600-1800",
+      "kind": "circle",
+      "center": [
+        13.72685278,
+        100.54851111
+      ],
+      "radiusMeters": 370.4,
+      "altitude": "GND \u2013 900FT AGL"
+    },
+    {
+      "id": "J7875/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612221300/2612221500",
+      "kind": "circle",
+      "center": [
+        8.00565,
+        98.29651389
+      ],
+      "radiusMeters": 3000.24,
+      "altitude": "GND \u2013 2000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2286,6 +2322,18 @@
       ],
       "radiusMeters": 9260.0,
       "altitude": "GND \u2013 1500FT AMSL"
+    },
+    {
+      "id": "J7876/26",
+      "summary": "PJE WILL TAKE PLACE",
+      "validityUtc": "2612230200/2612230400",
+      "kind": "circle",
+      "center": [
+        12.60805556,
+        100.94027778
+      ],
+      "radiusMeters": 1852.0,
+      "altitude": "GND \u2013 12000FT AMSL"
     },
     {
       "id": "J7604/26",
@@ -2557,5 +2605,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-22T08:53:50+00:00"
+  "syncedAt": "2026-12-22T10:56:24+00:00"
 }
