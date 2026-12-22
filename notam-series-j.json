@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 103,
+  "noticeCount": 102,
   "areas": [
     {
       "id": "J6939/26",
@@ -2643,18 +2643,6 @@
       ],
       "radiusMeters": 555.6,
       "altitude": "GND \u2013 300FT AGL"
-    },
-    {
-      "id": "J7808/26",
-      "summary": "ILS/DME RWY 23 FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612220445/2612220530",
-      "kind": "circle",
-      "center": [
-        15.25138889,
-        104.87027778
-      ],
-      "radiusMeters": 18520.0,
-      "altitude": "GND \u2013 3000FT AMSL"
     }
   ],
   "unmapped": [
@@ -2709,5 +2697,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-22T04:56:43+00:00"
+  "syncedAt": "2026-12-22T06:56:14+00:00"
 }
