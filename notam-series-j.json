@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "reportTime": "16:45",
+  "reportTime": "19:01",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 100,
   "areas": [
@@ -2631,5 +2631,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-22T16:45:58+00:00"
+  "syncedAt": "2026-12-22T19:01:06+00:00"
 }
