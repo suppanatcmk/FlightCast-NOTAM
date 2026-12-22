@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "reportTime": "02:56",
+  "reportTime": "04:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 103,
   "areas": [
@@ -2465,6 +2465,30 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
+      "id": "J7870/26",
+      "summary": "CENTRE 184617N0985746E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/2500FT AMSL VTCN (NAN/NAN NAKHON)",
+      "validityUtc": "2612290600/2612301100 DAILY 0600-1100PAPI RWY 18/36 FLTCK WILL TAKE PLACE RADIUS 6NM",
+      "kind": "point",
+      "center": [
+        18.77138889,
+        98.96277778
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 2500FT AMSL"
+    },
+    {
+      "id": "J7871/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612312300/2701010800",
+      "kind": "circle",
+      "center": [
+        18.83829167,
+        100.80404167
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 82FT AGL"
+    },
+    {
       "id": "J7845/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612241130/2612241500",
@@ -2621,18 +2645,6 @@
       "altitude": "GND \u2013 300FT AGL"
     },
     {
-      "id": "J7807/26",
-      "summary": "CENTRE 151505N1045213E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL",
-      "validityUtc": "2612220400/2612220445 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 10NM",
-      "kind": "point",
-      "center": [
-        15.25138889,
-        104.87027778
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
       "id": "J7808/26",
       "summary": "ILS/DME RWY 23 FLTCK WILL TAKE PLACE",
       "validityUtc": "2612220445/2612220530",
@@ -2642,18 +2654,6 @@
         104.87027778
       ],
       "radiusMeters": 18520.0,
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7811/26",
-      "summary": "CENTRE 160700N1034626E RMK:DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/3000FT AMSL \u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026..",
-      "validityUtc": "2612220100/2612220400 DVOR/DME FLTCK WILL TAKE PLACE RADIUS 10NM",
-      "kind": "point",
-      "center": [
-        16.11666667,
-        103.77388889
-      ],
-      "pointRole": "location",
       "altitude": "GND \u2013 3000FT AMSL"
     }
   ],
@@ -2709,5 +2709,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-22T02:56:22+00:00"
+  "syncedAt": "2026-12-22T04:56:43+00:00"
 }
