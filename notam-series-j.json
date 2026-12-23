@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "reportTime": "13:56",
+  "reportTime": "15:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 101,
+  "noticeCount": 100,
   "areas": [
     {
       "id": "J6939/26",
@@ -1932,18 +1932,6 @@
       "altitude": "GND \u2013 1700FT AGL"
     },
     {
-      "id": "J7872/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612231200/2612231400",
-      "kind": "circle",
-      "center": [
-        16.0696,
-        104.37539444
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7873/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612281500/2612311800 28 29 30 1500-1659, 31 1600-1800",
@@ -2620,5 +2608,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-23T13:56:26+00:00"
+  "syncedAt": "2026-12-23T15:56:23+00:00"
 }
