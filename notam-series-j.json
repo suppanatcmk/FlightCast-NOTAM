@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "reportTime": "09:58",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 100,
+  "noticeCount": 95,
   "areas": [
     {
       "id": "J6939/26",
@@ -1448,35 +1448,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7844/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612210144/2612231000 21 0144-1000, 22 23 0100-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          15.09395556,
-          100.31166389
-        ],
-        [
-          14.82298056,
-          100.47161389
-        ],
-        [
-          14.79810556,
-          100.42703889
-        ],
-        [
-          15.06835833,
-          100.26622222
-        ],
-        [
-          15.09395556,
-          100.31166389
-        ]
-      ],
-      "altitude": "GND \u2013 820FT AGL"
-    },
-    {
       "id": "J7847/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612251100/2612251345",
@@ -2328,6 +2299,18 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
+      "id": "J7906/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612241100/2612241300",
+      "kind": "circle",
+      "center": [
+        19.92346667,
+        99.86533333
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J7867/26",
       "summary": "PAPI FLTCK WILL TAKE PLACE",
       "validityUtc": "2612280600/2612281100",
@@ -2386,18 +2369,6 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 6000FT AMSL"
-    },
-    {
-      "id": "J7884/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612230500/2612231100",
-      "kind": "circle",
-      "center": [
-        17.25403333,
-        104.18392222
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 295FT AGL"
     },
     {
       "id": "J7894/26",
@@ -2487,30 +2458,10 @@
       "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     },
     {
-      "id": "J7793/26",
-      "validityUtc": "2612210900/2612241400DAILY 0900-1400VT D43 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
-    },
-    {
-      "id": "J7796/26",
-      "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D30W AREA 2 TEMPO ACT INCREMENT",
-      "notice": "RMK:ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BY CIV/MIL ATCGND/UNL"
-    },
-    {
-      "id": "J7797/26",
-      "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D30W AREA 1 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
-    },
-    {
-      "id": "J7806/26",
-      "validityUtc": "2612211000/2612241400DAILY 1000-1400VT D46 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL200"
-    },
-    {
       "id": "J7815/26",
       "validityUtc": "2612210300/2612250850DAILY 0300-0500 0730-0850ROCKET FRNG WILL TAKE PLACE WI AREA 145438.74N1003834.77E-",
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-23T09:58:49+00:00"
+  "syncedAt": "2026-12-23T11:56:17+00:00"
 }
