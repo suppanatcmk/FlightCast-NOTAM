@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "reportTime": "05:56",
+  "reportTime": "07:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 104,
+  "noticeCount": 105,
   "areas": [
     {
       "id": "J6939/26",
@@ -1355,18 +1355,6 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
-      "id": "J7767/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612210200/2612230700 21 22 0200-0900, 23 0200-0700",
-      "kind": "circle",
-      "center": [
-        14.12561111,
-        99.44686111
-      ],
-      "radiusMeters": 37040.0,
-      "altitude": "GND \u2013 2000FT AMSL"
-    },
-    {
       "id": "J7769/26",
       "summary": "RADAR FLTCK WILL TAKE PLACE",
       "validityUtc": "2612220600/2612230830 DAILY 0600-0830",
@@ -2320,7 +2308,7 @@
     },
     {
       "id": "J7891/26",
-      "summary": "143908.47N1011114.88E (SARABURI AND NAKHON RATCHASIMA PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)",
+      "summary": "143908.47N1011114.88E (SARABURI AND NAKHON RATCHASIMA PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
       "validityUtc": "2612230700/2612250700 23 0700-0800, 25 0600-0700MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
       "kind": "point",
       "center": [
@@ -2329,6 +2317,18 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7893/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612310900/2612311659",
+      "kind": "circle",
+      "center": [
+        13.74168056,
+        100.54561944
+      ],
+      "radiusMeters": 37.04,
+      "altitude": "GND \u2013 900FT AGL"
     },
     {
       "id": "J6980/26",
@@ -2691,10 +2691,15 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL200"
     },
     {
+      "id": "J7892/26",
+      "validityUtc": "2612230630/2612230805AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL006 AT DIST 60NM FM HHN DVOR -RDL023 AT DIST 49NM FM HHN DVOR3000FT AMSL/4000FT AMSL"
+    },
+    {
       "id": "J7815/26",
       "validityUtc": "2612210300/2612250850DAILY 0300-0500 0730-0850ROCKET FRNG WILL TAKE PLACE WI AREA 145438.74N1003834.77E-",
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-23T05:56:18+00:00"
+  "syncedAt": "2026-12-23T07:56:21+00:00"
 }
