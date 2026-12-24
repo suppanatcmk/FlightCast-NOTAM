@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "reportTime": "17:44",
+  "reportTime": "19:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 81,
   "areas": [
@@ -2307,5 +2307,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-24T17:44:34+00:00"
+  "syncedAt": "2026-12-24T19:56:18+00:00"
 }
