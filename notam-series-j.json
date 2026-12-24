@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23",
-  "reportTime": "23:56",
+  "date": "2026-12-24",
+  "reportTime": "01:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 99,
+  "noticeCount": 97,
   "areas": [
     {
       "id": "J6939/26",
@@ -1190,30 +1190,6 @@
       ],
       "radiusMeters": 5556.0,
       "altitude": "GND \u2013 FL130"
-    },
-    {
-      "id": "J7741/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612210200/2612240900 DAILY 0200-0900",
-      "kind": "circle",
-      "center": [
-        15.27731944,
-        100.29585833
-      ],
-      "radiusMeters": 14816.0,
-      "altitude": "GND \u2013 10000FT AMSL"
-    },
-    {
-      "id": "J7742/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612210200/2612240900 DAILY 0200-0900",
-      "kind": "circle",
-      "center": [
-        15.55856389,
-        100.50775833
-      ],
-      "radiusMeters": 18520.0,
-      "altitude": "GND \u2013 10000FT AMSL"
     },
     {
       "id": "J7750/26",
@@ -2596,5 +2572,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-23T23:56:33+00:00"
+  "syncedAt": "2026-12-24T01:56:14+00:00"
 }
