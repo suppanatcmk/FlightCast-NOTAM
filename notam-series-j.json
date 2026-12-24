@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "reportTime": "01:56",
+  "reportTime": "02:38",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 97,
+  "noticeCount": 98,
   "areas": [
     {
       "id": "J6939/26",
@@ -2203,6 +2203,35 @@
       "altitude": "GND \u2013 900FT AGL"
     },
     {
+      "id": "J7915/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612240300/2612240830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.09980556,
+          100.10836111
+        ],
+        [
+          13.09980556,
+          100.27619444
+        ],
+        [
+          12.93313889,
+          100.27619444
+        ],
+        [
+          12.93313889,
+          100.10836111
+        ],
+        [
+          13.09980556,
+          100.10836111
+        ]
+      ],
+      "altitude": "SFC \u2013 7000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2572,5 +2601,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-24T01:56:14+00:00"
+  "syncedAt": "2026-12-24T02:38:38+00:00"
 }
