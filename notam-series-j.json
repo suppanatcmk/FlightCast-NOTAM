@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "reportTime": "08:56",
+  "reportTime": "10:22",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 89,
+  "noticeCount": 85,
   "areas": [
     {
       "id": "J6939/26",
@@ -1216,80 +1216,6 @@
       "altitude": "GND \u2013 500FT AGL"
     },
     {
-      "id": "J7763/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612210130/2612240930 DAILY 0130-0930",
-      "kind": "polygon",
-      "points": [
-        [
-          12.58233889,
-          99.49698611
-        ],
-        [
-          12.58233889,
-          99.55237778
-        ],
-        [
-          12.50084722,
-          99.55237778
-        ],
-        [
-          12.50084722,
-          99.49698889
-        ],
-        [
-          12.58233889,
-          99.49698611
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
-      "id": "J7766/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612210200/2612241000 DAILY 0200-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          13.80591389,
-          100.51779444
-        ],
-        [
-          13.79970833,
-          100.53221389
-        ],
-        [
-          13.76105,
-          100.51206111
-        ],
-        [
-          13.75963333,
-          100.52294722
-        ],
-        [
-          13.75094722,
-          100.52156944
-        ],
-        [
-          13.75713333,
-          100.467825
-        ],
-        [
-          13.76688611,
-          100.46965278
-        ],
-        [
-          13.76343889,
-          100.49501111
-        ],
-        [
-          13.80591389,
-          100.51779444
-        ]
-      ],
-      "altitude": "GND \u2013 400FT AGL"
-    },
-    {
       "id": "J7776/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2701010130/2701131000 DAILY 0130-1000",
@@ -1300,18 +1226,6 @@
       ],
       "radiusMeters": 2444.64,
       "altitude": "GND \u2013 700FT AGL"
-    },
-    {
-      "id": "J7782/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612180130/2612241000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        16.55028889,
-        103.94898611
-      ],
-      "radiusMeters": 7408.0,
-      "altitude": "GND \u2013 650FT AGL"
     },
     {
       "id": "J7792/26",
@@ -1908,47 +1822,6 @@
       "altitude": "GND \u2013 900FT AGL"
     },
     {
-      "id": "J7886/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612240100/2612240900",
-      "kind": "polygon",
-      "points": [
-        [
-          12.50833333,
-          100.65
-        ],
-        [
-          12.50833333,
-          100.9
-        ],
-        [
-          12.34166667,
-          100.9
-        ],
-        [
-          12.34166667,
-          100.65
-        ],
-        [
-          12.50833333,
-          100.65
-        ]
-      ],
-      "altitude": "SFC \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7887/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612240600/2612241000",
-      "kind": "circle",
-      "center": [
-        12.66364722,
-        100.81826389
-      ],
-      "radiusMeters": 7408.0,
-      "altitude": "SFC \u2013 5000FT AGL"
-    },
-    {
       "id": "J7891/26",
       "summary": "143908.47N1011114.88E (SARABURI AND NAKHON RATCHASIMA PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
       "validityUtc": "2612230700/2612250700 23 0700-0800, 25 0600-0700MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
@@ -2208,6 +2081,18 @@
       "altitude": "GND \u2013 82FT AGL"
     },
     {
+      "id": "J7921/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612292300/2612301100",
+      "kind": "circle",
+      "center": [
+        18.74271667,
+        100.77441667
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 276FT AGL"
+    },
+    {
       "id": "J7845/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612241130/2612241500",
@@ -2408,5 +2293,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-24T08:56:22+00:00"
+  "syncedAt": "2026-12-24T10:22:40+00:00"
 }
