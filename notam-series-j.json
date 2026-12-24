@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 99,
+  "noticeCount": 98,
   "areas": [
     {
       "id": "J6939/26",
@@ -2268,18 +2268,6 @@
       "altitude": "GND \u2013 FL140"
     },
     {
-      "id": "J7885/26",
-      "summary": "140607N0995502EGND/6000FT AMSL VTBL (LOP BURI/KHOK KATHIAM)",
-      "validityUtc": "2612240300/2612240600 MIL AIR DISPLAY WILL TAKE PLACE RADIUS 10NM CENTRE",
-      "kind": "point",
-      "center": [
-        14.10194444,
-        99.91722222
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 6000FT AMSL"
-    },
-    {
       "id": "J7746/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612202300/2612251200 DAILY 2300-0100 0900-1200",
@@ -2521,18 +2509,6 @@
       "altitude": "GND \u2013 295FT AGL"
     },
     {
-      "id": "J7791/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612230115/2612240545 23 0115-0915 24 0145-0545",
-      "kind": "circle",
-      "center": [
-        16.44638889,
-        102.81694444
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
       "id": "J7851/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612220845/2612241130",
@@ -2596,9 +2572,14 @@
       "notice": "(RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATC)GND/8000FT AMSL"
     },
     {
-      "id": "J7917/26",
-      "validityUtc": "2612240330/2612240510AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL006 AT DIST 60NM FM HHN DVOR -RDL023 AT DIST 49NM FM HHN DVOR3500FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "id": "J7918/26",
+      "validityUtc": "2612240645/2612240800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "-BRG208 AT DIST 50NM FM TL NDB -BRG205 AT DIST 88NM FM TL NDB4000FT AMSL/8000FT AMSL"
+    },
+    {
+      "id": "J7919/26",
+      "validityUtc": "2612240630/2612240755AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL001 AT DIST 46NM FM HHN DVOR -RDL023 AT DIST 49NM FM HHN DVOR3500FT AMSL/4000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     },
     {
       "id": "J7815/26",
@@ -2606,5 +2587,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL"
     }
   ],
-  "syncedAt": "2026-12-24T04:56:33+00:00"
+  "syncedAt": "2026-12-24T06:56:22+00:00"
 }
