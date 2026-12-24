@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "reportTime": "10:22",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 85,
+  "noticeCount": 83,
   "areas": [
     {
       "id": "J6939/26",
@@ -1228,18 +1228,6 @@
       "altitude": "GND \u2013 700FT AGL"
     },
     {
-      "id": "J7792/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612240515/2612241030",
-      "kind": "circle",
-      "center": [
-        16.45222222,
-        103.53083333
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
       "id": "J7805/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612291500/2612311659 29 30 1500-1659, 31 0400-1200 1630-1659",
@@ -1972,6 +1960,35 @@
       "altitude": "GND \u2013 2000FT AGL"
     },
     {
+      "id": "J7922/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612250100/2612261000 DAILY 0100-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          15.00845278,
+          100.36218056
+        ],
+        [
+          14.78938333,
+          100.49100556
+        ],
+        [
+          14.76155556,
+          100.44097778
+        ],
+        [
+          14.9806,
+          100.31211389
+        ],
+        [
+          15.00845278,
+          100.36218056
+        ]
+      ],
+      "altitude": "GND \u2013 820FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2202,7 +2219,7 @@
     },
     {
       "id": "J7853/26",
-      "summary": "RADIUS 10NM CENTRE 172311N1024718EGND/6000FT AMSL VTUI (SAKON NAKHON/BAN KHAI)",
+      "summary": "RADIUS 10NM CENTRE 172311N1024718EGND/6000FT AMSL VTUL (LOEI)",
       "validityUtc": "2701090100/2701090715 0100-0130, 0200-0230, 0300-0400, 0510-0530, 0600-0715MIL AIR DISPLAY WILL TAKE PLACE",
       "kind": "circle",
       "center": [
@@ -2211,30 +2228,6 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 6000FT AMSL"
-    },
-    {
-      "id": "J7894/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612240500/2612241055",
-      "kind": "circle",
-      "center": [
-        17.25414722,
-        104.18385833
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 295FT AGL"
-    },
-    {
-      "id": "J7851/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612220845/2612241130",
-      "kind": "circle",
-      "center": [
-        16.42333333,
-        102.86277778
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 6000FT AGL"
     },
     {
       "id": "J7779/26",
@@ -2293,5 +2286,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-24T10:22:40+00:00"
+  "syncedAt": "2026-12-24T11:56:16+00:00"
 }
