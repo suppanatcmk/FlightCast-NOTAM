@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "reportTime": "08:56",
+  "reportTime": "10:30",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 82,
+  "noticeCount": 76,
   "areas": [
     {
       "id": "J6939/26",
@@ -723,64 +723,6 @@
       "altitude": "GND \u2013 7000FT AGL"
     },
     {
-      "id": "J7577/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612030000/2612251000 DAILY 0000-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          17.83333333,
-          99.16666667
-        ],
-        [
-          17.83333333,
-          99.83333333
-        ],
-        [
-          17.16666667,
-          99.83333333
-        ],
-        [
-          17.16666667,
-          99.16666667
-        ],
-        [
-          17.83333333,
-          99.16666667
-        ]
-      ],
-      "altitude": "6000FT AMSL \u2013 7500FT AMSL"
-    },
-    {
-      "id": "J7581/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612030000/2612251000 DAILY 0000-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          17.33333333,
-          99.16666667
-        ],
-        [
-          17.33333333,
-          99.83333333
-        ],
-        [
-          16.66666667,
-          99.83333333
-        ],
-        [
-          16.66666667,
-          99.16666667
-        ],
-        [
-          17.33333333,
-          99.16666667
-        ]
-      ],
-      "altitude": "6000FT AMSL \u2013 7500FT AMSL"
-    },
-    {
       "id": "J7585/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612050100/2702281030 DEC 05-20 26-FEB 28 0100-1030",
@@ -1172,35 +1114,6 @@
       ],
       "radiusMeters": 1018.6,
       "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J7809/26",
-      "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2612200000/2612251000 DAILY 0000-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          17.33333333,
-          99.66666667
-        ],
-        [
-          17.33333333,
-          100.33333333
-        ],
-        [
-          16.66666667,
-          100.33333333
-        ],
-        [
-          16.66666667,
-          99.66666667
-        ],
-        [
-          17.33333333,
-          99.66666667
-        ]
-      ],
-      "altitude": "6000FT AMSL \u2013 7500FT AMSL"
     },
     {
       "id": "J7814/26",
@@ -1829,18 +1742,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7907/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612240130/2612251000 DAILY 0130-1000",
-      "kind": "circle",
-      "center": [
-        7.53898333,
-        100.40489167
-      ],
-      "radiusMeters": 5000.4,
-      "altitude": "GND \u2013 500FT AGL"
-    },
-    {
       "id": "J7912/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612240100/2612271000 DAILY 0100-1000",
@@ -2032,6 +1933,18 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
+      "id": "J7941/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612270800/2612301659 DAILY 0800-1659",
+      "kind": "circle",
+      "center": [
+        18.289,
+        99.489
+      ],
+      "radiusMeters": 111.12,
+      "altitude": "GND \u2013 394FT AGL"
+    },
+    {
       "id": "J7871/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612312300/2701010800",
@@ -2090,18 +2003,6 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 296FT AGL"
-    },
-    {
-      "id": "J7846/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612241550/2612250930",
-      "kind": "circle",
-      "center": [
-        19.92233611,
-        99.85427222
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 3000FT AGL"
     },
     {
       "id": "J7848/26",
@@ -2231,11 +2132,6 @@
       "notice": ""
     },
     {
-      "id": "J7636/26",
-      "validityUtc": "2612030842/2612251000REF NON-AIRAC AIP SUP A37/26",
-      "notice": "MIL AIR EXER IN BANGKOK FIR AIR TACTICAL OPERATIONS EVALUATION MISSION CMPL NO LONGER IN FORCEGND/FL400"
-    },
-    {
       "id": "J7717/26",
       "validityUtc": "2701210000/2702032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A02/27 WEF 21 JAN 2027 TIL 01 JAN 2028.THE UPPER-AIR BALLOON OBS IN BANGKOK FIR 2027-2028 ROYAL THAI NAVY (SATTAHIP WMO CODE 48477)GND/FL520"
@@ -2244,12 +2140,7 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
-    },
-    {
-      "id": "J7937/26",
-      "validityUtc": "2612250730/2612250900AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "BRG240 AT DIST 55NM FM TL NDB THEN HDG210/30NM7500FT AMSL/8500FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-25T08:56:23+00:00"
+  "syncedAt": "2026-12-25T10:31:00+00:00"
 }
