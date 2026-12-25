@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "reportTime": "03:06",
+  "reportTime": "04:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 84,
   "areas": [
@@ -2154,7 +2154,7 @@
     },
     {
       "id": "J7870/26",
-      "summary": "CENTRE 184617N0985746E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/2500FT AMSL VTCN (NAN/NAN NAKHON)",
+      "summary": "CENTRE 184617N0985746E RMK: DEP/ARR ACFT WILL BE DLA DURING THIS PERIODGND/2500FT AMSL",
       "validityUtc": "2612290600/2612301100 DAILY 0600-1100PAPI RWY 18/36 FLTCK WILL TAKE PLACE RADIUS 6NM",
       "kind": "point",
       "center": [
@@ -2163,6 +2163,18 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 2500FT AMSL"
+    },
+    {
+      "id": "J7931/26",
+      "summary": "MIL AIR EXER WILL TAKE PLACE",
+      "validityUtc": "2612280400/2612290420 28 0400-0420 0700-0720, 29 0400-0420",
+      "kind": "circle",
+      "center": [
+        18.77138889,
+        98.96277778
+      ],
+      "radiusMeters": 9260.0,
+      "altitude": "GND \u2013 6000FT AMSL"
     },
     {
       "id": "J7871/26",
@@ -2331,11 +2343,6 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     },
     {
-      "id": "J7929/26",
-      "validityUtc": "2612250330/2612250430AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG208 AT DIST 50NM FM TL NDB -BRG205 AT DIST 88NM FM TL NDB8000FT AMSL/9000FT AMSL"
-    },
-    {
       "id": "J7930/26",
       "validityUtc": "2612250330/2612250515AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
       "notice": "WILL TAKE PLACE ON -RDL346 AT DIST 47NM FM HHN DVOR -RDL344 AT DIST 58NM FM HHN DVOR6500FT AMSL/8000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
@@ -2346,5 +2353,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-25T03:06:59+00:00"
+  "syncedAt": "2026-12-25T04:56:23+00:00"
 }
