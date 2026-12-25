@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "reportTime": "14:56",
+  "reportTime": "17:01",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 81,
+  "noticeCount": 79,
   "areas": [
     {
       "id": "J6939/26",
@@ -1017,18 +1017,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7697/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612250800/2612251600",
-      "kind": "circle",
-      "center": [
-        13.72353333,
-        100.528275
-      ],
-      "radiusMeters": 92.6,
-      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7698/26",
@@ -2130,18 +2118,6 @@
       "altitude": "GND \u2013 296FT AGL"
     },
     {
-      "id": "J7849/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612251400/2612251600",
-      "kind": "circle",
-      "center": [
-        19.90825556,
-        99.84474167
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
       "id": "J7932/26",
       "summary": "SKY LANTERN (KHOMLOY) FESTIVAL WILL TAKE PLACE WI 10NM CENTRE 164511.30N1011211.10E DIRECTION UNKNOWNGND/6000FT AGL VTPO (SUKHOTHAI)",
       "validityUtc": "2612251100/2701021700 DAILY 1100-1700",
@@ -2277,5 +2253,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
     }
   ],
-  "syncedAt": "2026-12-25T14:56:25+00:00"
+  "syncedAt": "2026-12-25T17:01:20+00:00"
 }
