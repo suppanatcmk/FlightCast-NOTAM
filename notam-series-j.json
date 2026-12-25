@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 84,
+  "noticeCount": 88,
   "areas": [
     {
       "id": "J6939/26",
@@ -1027,18 +1027,6 @@
       ],
       "radiusMeters": 9260.0,
       "altitude": "GND \u2013 FL130"
-    },
-    {
-      "id": "J7669/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612170100/2612311000 DAILY 0100-1000",
-      "kind": "circle",
-      "center": [
-        18.36877222,
-        98.40384167
-      ],
-      "radiusMeters": 16668.0,
-      "altitude": "GND \u2013 3300FT AGL"
     },
     {
       "id": "J7677/26",
@@ -2201,6 +2189,42 @@
       "altitude": "GND \u2013 276FT AGL"
     },
     {
+      "id": "J7933/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612310500/2612311800",
+      "kind": "circle",
+      "center": [
+        18.77626944,
+        100.77085
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 296FT AGL"
+    },
+    {
+      "id": "J7934/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701012300/2701020500",
+      "kind": "circle",
+      "center": [
+        18.83922778,
+        100.80380278
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 99FT AGL"
+    },
+    {
+      "id": "J7935/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701161235/2701161400",
+      "kind": "circle",
+      "center": [
+        18.77596389,
+        100.77380833
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 296FT AGL"
+    },
+    {
       "id": "J7846/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612241550/2612250930",
@@ -2235,6 +2259,18 @@
       ],
       "radiusMeters": 1852.0,
       "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
+      "id": "J7932/26",
+      "summary": "SKY LANTERN (KHOMLOY) FESTIVAL WILL TAKE PLACE WI 10NM CENTRE 164511.30N1011211.10E DIRECTION UNKNOWNGND/6000FT AGL VTPO (SUKHOTHAI)",
+      "validityUtc": "2612251100/2701021700 DAILY 1100-1700",
+      "kind": "point",
+      "center": [
+        16.75313889,
+        101.20308333
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 6000FT AGL"
     },
     {
       "id": "J7867/26",
@@ -2343,9 +2379,14 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     },
     {
-      "id": "J7930/26",
-      "validityUtc": "2612250330/2612250515AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL346 AT DIST 47NM FM HHN DVOR -RDL344 AT DIST 58NM FM HHN DVOR6500FT AMSL/8000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "id": "J7936/26",
+      "validityUtc": "2612250630/2612250815AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL026 AT DIST 67NM FM HHN DVOR -RDL023 AT DIST 49NM FM HHN DVOR2500FT AMSL/5500FT AMSL"
+    },
+    {
+      "id": "J7937/26",
+      "validityUtc": "2612250730/2612250900AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "BRG240 AT DIST 55NM FM TL NDB THEN HDG210/30NM7500FT AMSL/8500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     },
     {
       "id": "J7815/26",
@@ -2353,5 +2394,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-25T04:56:23+00:00"
+  "syncedAt": "2026-12-25T06:56:31+00:00"
 }
