@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "reportTime": "10:30",
+  "reportTime": "12:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 76,
+  "noticeCount": 79,
   "areas": [
     {
       "id": "J6939/26",
@@ -835,31 +835,6 @@
       "altitude": "GND \u2013 3500FT AGL"
     },
     {
-      "id": "J7614/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612030900/2612251100 03 0900-1300, 10 18 25 0500-1100",
-      "kind": "polygon",
-      "points": [
-        [
-          15.35,
-          100.88607778
-        ],
-        [
-          15.31911944,
-          100.91520556
-        ],
-        [
-          15.307725,
-          100.88775833
-        ],
-        [
-          15.35,
-          100.88607778
-        ]
-      ],
-      "altitude": "GND \u2013 11000FT AGL"
-    },
-    {
       "id": "J7615/26",
       "summary": "GUN FRNG WILL TAKE PLACE",
       "validityUtc": "2612041200/2612270500 04 11 19 26 1200-1600 2300-0500",
@@ -1078,18 +1053,6 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
-      "id": "J7758/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612190130/2612251100 DAILY 0130-1100",
-      "kind": "circle",
-      "center": [
-        17.89001667,
-        98.73292222
-      ],
-      "radiusMeters": 1759.4,
-      "altitude": "GND \u2013 500FT AGL"
     },
     {
       "id": "J7776/26",
@@ -1812,6 +1775,105 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
+      "id": "J7945/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612260300/2612261030",
+      "kind": "polygon",
+      "points": [
+        [
+          14.77949444,
+          100.69218611
+        ],
+        [
+          14.77886667,
+          100.69428611
+        ],
+        [
+          14.77728056,
+          100.69414167
+        ],
+        [
+          14.77839167,
+          100.69219167
+        ],
+        [
+          14.77949444,
+          100.69218611
+        ]
+      ],
+      "altitude": "GND \u2013 500FT AGL"
+    },
+    {
+      "id": "J7946/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612271100/2612271200",
+      "kind": "circle",
+      "center": [
+        15.12656944,
+        104.91835
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J7947/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612260130/2612260930 0130-0500 0600-0930AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.9225,
+          99.975
+        ],
+        [
+          13.9225,
+          100.14166667
+        ],
+        [
+          13.75583333,
+          100.14166667
+        ],
+        [
+          13.75583333,
+          99.975
+        ],
+        [
+          13.9225,
+          99.975
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7948/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612260300/2612260830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.47444444,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.18833333
+        ]
+      ],
+      "altitude": "GND \u2013 4000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1846,18 +1908,6 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 FL140"
-    },
-    {
-      "id": "J7746/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612202300/2612251200 DAILY 2300-0100 0900-1200",
-      "kind": "circle",
-      "center": [
-        14.87463889,
-        100.66338889
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 5000FT AGL"
     },
     {
       "id": "J7772/26",
@@ -2005,18 +2055,6 @@
       "altitude": "GND \u2013 296FT AGL"
     },
     {
-      "id": "J7848/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2612250930/2612251045",
-      "kind": "circle",
-      "center": [
-        19.92910833,
-        99.78300556
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
       "id": "J7849/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612251400/2612251600",
@@ -2090,7 +2128,7 @@
     },
     {
       "id": "J7853/26",
-      "summary": "RADIUS 10NM CENTRE 172311N1024718EGND/6000FT AMSL VTUL (LOEI)",
+      "summary": "RADIUS 10NM CENTRE 172311N1024718EGND/6000FT AMSL VTUI (SAKON NAKHON/BAN KHAI)",
       "validityUtc": "2701090100/2701090715 0100-0130, 0200-0230, 0300-0400, 0510-0530, 0600-0715MIL AIR DISPLAY WILL TAKE PLACE",
       "kind": "circle",
       "center": [
@@ -2099,6 +2137,18 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 6000FT AMSL"
+    },
+    {
+      "id": "J7944/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612261100/2612261500",
+      "kind": "circle",
+      "center": [
+        17.25456111,
+        104.18415278
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 295FT AGL"
     },
     {
       "id": "J7779/26",
@@ -2140,7 +2190,17 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
+    },
+    {
+      "id": "J7942/26",
+      "validityUtc": "2612260000/2612260300VT D30W AREA 1 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
+    },
+    {
+      "id": "J7943/26",
+      "validityUtc": "2612260000/2612260300VT D43 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
     }
   ],
-  "syncedAt": "2026-12-25T10:31:00+00:00"
+  "syncedAt": "2026-12-25T12:56:19+00:00"
 }
