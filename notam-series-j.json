@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
-  "reportTime": "22:54",
+  "date": "2026-12-25",
+  "reportTime": "00:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 81,
+  "noticeCount": 82,
   "areas": [
     {
       "id": "J6939/26",
@@ -2039,6 +2039,35 @@
       "altitude": "GND \u2013 7000FT AMSL"
     },
     {
+      "id": "J7928/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612250300/2612250830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.09980556,
+          100.10836111
+        ],
+        [
+          13.09980556,
+          100.27619444
+        ],
+        [
+          12.93313889,
+          100.27619444
+        ],
+        [
+          12.93313889,
+          100.10836111
+        ],
+        [
+          13.09980556,
+          100.10836111
+        ]
+      ],
+      "altitude": "SFC \u2013 7000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2307,5 +2336,5 @@
       "notice": "145438.74N1003857.80E-145426.90N1003857.80E- 145426.90N1003834.77E-145438.74N1003834.77EGND/3300FT AGL VTBW (PRACHIN BURI/WATTHANA NAKHON)"
     }
   ],
-  "syncedAt": "2026-12-24T22:54:18+00:00"
+  "syncedAt": "2026-12-25T00:56:23+00:00"
 }
