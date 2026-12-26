@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 77,
+  "noticeCount": 80,
   "areas": [
     {
       "id": "J6939/26",
@@ -2241,7 +2241,22 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
+    },
+    {
+      "id": "J7952/26",
+      "validityUtc": "2612260610/2612260740AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON RDL345 AT DIST 58NM FM HHN DVOR7500FT AMSL/8500FT AMSL"
+    },
+    {
+      "id": "J7953/26",
+      "validityUtc": "2612260615/2612260755AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON RDL026 AT DIST 66NM FM HHN DVOR2500FT AMSL/3500FT AMSL"
+    },
+    {
+      "id": "J7954/26",
+      "validityUtc": "2612270000/2612270300VT D30W AREA 1 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-26T04:56:23+00:00"
+  "syncedAt": "2026-12-26T06:56:10+00:00"
 }
