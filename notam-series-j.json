@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "reportTime": "08:56",
+  "reportTime": "09:57",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 75,
+  "noticeCount": 74,
   "areas": [
     {
       "id": "J6939/26",
@@ -1792,35 +1792,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7947/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612260130/2612260930 0130-0500 0600-0930AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.9225,
-          99.975
-        ],
-        [
-          13.9225,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          99.975
-        ],
-        [
-          13.9225,
-          99.975
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2137,5 +2108,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-26T08:56:23+00:00"
+  "syncedAt": "2026-12-26T09:57:57+00:00"
 }
