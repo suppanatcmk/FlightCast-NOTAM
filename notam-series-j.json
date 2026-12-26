@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "reportTime": "09:57",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 74,
+  "noticeCount": 71,
   "areas": [
     {
       "id": "J6939/26",
@@ -1710,35 +1710,6 @@
       "altitude": "GND \u2013 900FT AGL"
     },
     {
-      "id": "J7922/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612250100/2612261000 DAILY 0100-1000",
-      "kind": "polygon",
-      "points": [
-        [
-          15.00845278,
-          100.36218056
-        ],
-        [
-          14.78938333,
-          100.49100556
-        ],
-        [
-          14.76155556,
-          100.44097778
-        ],
-        [
-          14.9806,
-          100.31211389
-        ],
-        [
-          15.00845278,
-          100.36218056
-        ]
-      ],
-      "altitude": "GND \u2013 820FT AGL"
-    },
-    {
       "id": "J7939/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612250750/2612311659 25 0750-1659, 26-31 0700-1659",
@@ -1749,35 +1720,6 @@
       ],
       "radiusMeters": 1018.6,
       "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J7945/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612260300/2612261030",
-      "kind": "polygon",
-      "points": [
-        [
-          14.77949444,
-          100.69218611
-        ],
-        [
-          14.77886667,
-          100.69428611
-        ],
-        [
-          14.77728056,
-          100.69414167
-        ],
-        [
-          14.77839167,
-          100.69219167
-        ],
-        [
-          14.77949444,
-          100.69218611
-        ]
-      ],
-      "altitude": "GND \u2013 500FT AGL"
     },
     {
       "id": "J7946/26",
@@ -1997,18 +1939,6 @@
       "altitude": "GND \u2013 2000FT AMSL"
     },
     {
-      "id": "J7890/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612260100/2612261000",
-      "kind": "circle",
-      "center": [
-        6.54047222,
-        101.72341667
-      ],
-      "radiusMeters": 1852.0,
-      "altitude": "GND \u2013 296FT AGL"
-    },
-    {
       "id": "J7570/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
@@ -2108,5 +2038,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-26T09:57:57+00:00"
+  "syncedAt": "2026-12-26T11:56:33+00:00"
 }
