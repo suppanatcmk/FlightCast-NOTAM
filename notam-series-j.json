@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
-  "reportTime": "07:15",
+  "reportTime": "08:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 72,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6939/26",
@@ -1709,122 +1709,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7956/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612270300/2612270830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          100.19055556
-        ],
-        [
-          13.72277778,
-          100.35722222
-        ],
-        [
-          13.55611111,
-          100.35722222
-        ],
-        [
-          13.55611111,
-          100.19055556
-        ],
-        [
-          13.72277778,
-          100.19055556
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7957/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612270300/2612270830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.9225,
-          99.975
-        ],
-        [
-          13.9225,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          99.975
-        ],
-        [
-          13.9225,
-          99.975
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7958/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612270300/2612270830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          99.965
-        ],
-        [
-          13.72277778,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          99.965
-        ],
-        [
-          13.72277778,
-          99.965
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7959/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612270300/2612270830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.47444444,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.18833333
-        ]
-      ],
-      "altitude": "SFC \u2013 4000FT AMSL"
-    },
-    {
       "id": "J7960/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612272300/2701051100 DAILY 2300-1100",
@@ -2119,5 +2003,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-27T07:15:02+00:00"
+  "syncedAt": "2026-12-27T08:56:23+00:00"
 }
