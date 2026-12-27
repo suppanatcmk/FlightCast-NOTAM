@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
-  "reportTime": "02:56",
+  "reportTime": "05:01",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 75,
+  "noticeCount": 72,
   "areas": [
     {
       "id": "J6939/26",
@@ -833,31 +833,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7615/26",
-      "summary": "GUN FRNG WILL TAKE PLACE",
-      "validityUtc": "2612041200/2612270500 04 11 19 26 1200-1600 2300-0500",
-      "kind": "polygon",
-      "points": [
-        [
-          15.18654722,
-          100.91010556
-        ],
-        [
-          15.16626667,
-          100.927825
-        ],
-        [
-          15.16134167,
-          100.91121944
-        ],
-        [
-          15.18654722,
-          100.91010556
-        ]
-      ],
-      "altitude": "GND \u2013 11000FT AGL"
     },
     {
       "id": "J7631/26",
@@ -2142,17 +2117,7 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
-    },
-    {
-      "id": "J7954/26",
-      "validityUtc": "2612270000/2612270300VT D30W AREA 1 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
-    },
-    {
-      "id": "J7955/26",
-      "validityUtc": "2612270000/2612270300VT D43 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
     }
   ],
-  "syncedAt": "2026-12-27T02:56:13+00:00"
+  "syncedAt": "2026-12-27T05:01:16+00:00"
 }
