@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
-  "reportTime": "12:56",
+  "reportTime": "14:37",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 68,
+  "noticeCount": 69,
   "areas": [
     {
       "id": "J6939/26",
@@ -1796,6 +1796,35 @@
       "altitude": "SFC \u2013 4000FT AMSL"
     },
     {
+      "id": "J7965/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          100.35722222
+        ],
+        [
+          13.72277778,
+          100.52388889
+        ],
+        [
+          13.55611111,
+          100.52388889
+        ],
+        [
+          13.55611111,
+          100.35722222
+        ],
+        [
+          13.72277778,
+          100.35722222
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2054,5 +2083,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-27T12:56:34+00:00"
+  "syncedAt": "2026-12-27T14:37:56+00:00"
 }
