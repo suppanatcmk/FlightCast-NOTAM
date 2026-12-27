@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
-  "reportTime": "10:56",
+  "reportTime": "12:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 66,
+  "noticeCount": 68,
   "areas": [
     {
       "id": "J6939/26",
@@ -1668,18 +1668,6 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J7946/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612271100/2612271200",
-      "kind": "circle",
-      "center": [
-        15.12656944,
-        104.91835
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
       "id": "J7960/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612272300/2701051100 DAILY 2300-1100",
@@ -1690,6 +1678,122 @@
       ],
       "radiusMeters": 10000.8,
       "altitude": "GND \u2013 600FT AGL"
+    },
+    {
+      "id": "J7961/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.9225,
+          99.975
+        ],
+        [
+          13.9225,
+          100.14166667
+        ],
+        [
+          13.75583333,
+          100.14166667
+        ],
+        [
+          13.75583333,
+          99.975
+        ],
+        [
+          13.9225,
+          99.975
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7962/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          99.965
+        ],
+        [
+          13.72277778,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          99.965
+        ],
+        [
+          13.72277778,
+          99.965
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7963/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.48083333,
+          99.8725
+        ],
+        [
+          13.48083333,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          99.8725
+        ],
+        [
+          13.48083333,
+          99.8725
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7964/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.47444444,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.18833333
+        ]
+      ],
+      "altitude": "SFC \u2013 4000FT AMSL"
     },
     {
       "id": "J6980/26",
@@ -1885,18 +1989,6 @@
       "altitude": "GND \u2013 2000FT AMSL"
     },
     {
-      "id": "J7570/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2611262300/2612271100 DAILY 2300-1100",
-      "kind": "circle",
-      "center": [
-        7.46834444,
-        99.60630556
-      ],
-      "radiusMeters": 3333.6,
-      "altitude": "GND \u2013 296FT AGL"
-    },
-    {
       "id": "J7852/26",
       "summary": "172311N1024718EGND/6000FT AMSL",
       "validityUtc": "2701050340/2701080830 DAILY 0340-0500, 0710-0830MIL AIR DISPLAY WILL TAKE PLACE RADIUS 10NM CENTRE",
@@ -1962,5 +2054,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-27T10:56:21+00:00"
+  "syncedAt": "2026-12-27T12:56:34+00:00"
 }
