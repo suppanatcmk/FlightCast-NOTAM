@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "reportTime": "12:56",
+  "reportTime": "14:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 78,
+  "noticeCount": 76,
   "areas": [
     {
       "id": "J6939/26",
@@ -1721,18 +1721,6 @@
       "altitude": "GND \u2013 UNL"
     },
     {
-      "id": "J7984/26",
-      "summary": "082700N0985032E (PLAI PHRAYA AND AO LUEK DISTRICT KRABI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
-      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
-      "kind": "point",
-      "center": [
-        8.45,
-        98.84222222
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 10000FT AMSL"
-    },
-    {
       "id": "J7986/26",
       "summary": "063448N1011813E (YALA AND PATTANI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
       "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
@@ -2084,24 +2072,12 @@
     },
     {
       "id": "J7978/26",
-      "summary": "063305N1014409EGND/10000FT AMSL VTSK (PATTANI)",
+      "summary": "063305N1014409EGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
       "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
       "kind": "point",
       "center": [
         6.55138889,
         101.73583333
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 10000FT AMSL"
-    },
-    {
-      "id": "J7985/26",
-      "summary": "064658N1010851E RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
-      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
-      "kind": "point",
-      "center": [
-        6.78277778,
-        101.1475
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 10000FT AMSL"
@@ -2218,5 +2194,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-28T12:56:16+00:00"
+  "syncedAt": "2026-12-28T14:56:15+00:00"
 }
