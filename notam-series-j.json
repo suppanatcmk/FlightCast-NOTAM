@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "reportTime": "08:56",
+  "reportTime": "10:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 70,
   "areas": [
@@ -1938,9 +1938,9 @@
       "altitude": "GND \u2013 10000FT AMSL"
     },
     {
-      "id": "J7979/26",
+      "id": "J7983/26",
       "summary": "082426N0995733E RMK: ACFT MAY FILE FPL ON THE AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCGND/10000FT AMSL VTST (TRANG)",
-      "validityUtc": "2701070130/2701090530 DAILY 0830-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
       "kind": "point",
       "center": [
         8.40722222,
@@ -2044,5 +2044,5 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-28T08:56:20+00:00"
+  "syncedAt": "2026-12-28T10:56:31+00:00"
 }
