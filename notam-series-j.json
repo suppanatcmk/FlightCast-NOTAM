@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 72,
+  "noticeCount": 74,
   "areas": [
     {
       "id": "J6939/26",
@@ -1825,9 +1825,21 @@
       "altitude": "GND \u2013 3000FT AMSL"
     },
     {
-      "id": "J7967/26",
+      "id": "J7971/26",
+      "summary": "1100-1300 1700-1900 2300-2359THE UPPER-AIR BALLOON OBSERVATION WILL BE RELEASED AT 124135.0N1005854.1E (THE METEOROLOGY DIVISION, HYDROGRAPHIC DEPARTMENT, ROYAL THAI NAVY (SATTAHIP) CHON BURI PROVINCE) DIRECTION UNKNOWNGND/FL520",
+      "validityUtc": "2701012300/2701202359 01 2300-2359, 02-20 0000-0100 0500-0700",
+      "kind": "point",
+      "center": [
+        12.69305556,
+        100.98169444
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 FL520"
+    },
+    {
+      "id": "J7973/26",
       "summary": "AERIAL PHOTO WILL TAKE PLACE",
-      "validityUtc": "2701040000/2701311000",
+      "validityUtc": "2701040000/2701311000 DAILY 0000-1000",
       "kind": "polygon",
       "points": [
         [
@@ -2047,6 +2059,35 @@
       "altitude": "GND \u2013 2000FT AGL"
     },
     {
+      "id": "J7974/26",
+      "summary": "AERIAL PHOTO WILL TAKE PLACE",
+      "validityUtc": "2701040000/2701311000 DAILY 0000-1000",
+      "kind": "polygon",
+      "points": [
+        [
+          7.83333333,
+          99.66666667
+        ],
+        [
+          7.83333333,
+          100.33333333
+        ],
+        [
+          7.16666667,
+          100.33333333
+        ],
+        [
+          7.16666667,
+          99.66666667
+        ],
+        [
+          7.83333333,
+          99.66666667
+        ]
+      ],
+      "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
       "id": "J7852/26",
       "summary": "172311N1024718EGND/6000FT AMSL",
       "validityUtc": "2701050340/2701080830 DAILY 0340-0500, 0710-0830MIL AIR DISPLAY WILL TAKE PLACE RADIUS 10NM CENTRE",
@@ -2112,15 +2153,15 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     },
     {
-      "id": "J7968/26",
-      "validityUtc": "2612280330/2612280500AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG192 AT DIST 34NM FM TL NDB -BRG208 AT DIST 50NM FM TL NDB4500FT AMSL/5500FT AMSL"
+      "id": "J7975/26",
+      "validityUtc": "2612280530/2612280700AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "BRG160 AT DIST 31NM FM TL NDB4500FT AMSL/5500FT AMSL"
     },
     {
-      "id": "J7970/26",
-      "validityUtc": "2612280330/2612280510AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON RDL005 AT DIST 72NM FM HHN DVOR5000FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "id": "J7976/26",
+      "validityUtc": "2612280630/2612280800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "BRG141 AT DIST 37NM FM TL NDB4500FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-28T03:56:25+00:00"
+  "syncedAt": "2026-12-28T05:56:20+00:00"
 }
