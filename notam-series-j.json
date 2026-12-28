@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "reportTime": "14:56",
+  "reportTime": "16:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 76,
   "areas": [
@@ -2194,5 +2194,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-28T14:56:15+00:00"
+  "syncedAt": "2026-12-28T16:56:28+00:00"
 }
