@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "reportTime": "06:31",
+  "reportTime": "08:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 75,
+  "noticeCount": 70,
   "areas": [
     {
       "id": "J6939/26",
@@ -791,19 +791,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AMSL"
-    },
-    {
-      "id": "J7594/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2611280615/2612281100",
-      "kind": "circle",
-      "center": [
-        18.46722222,
-        97.43888889
-      ],
-      "radiusMeters": 18520.0,
-      "exclusion": "EXCLUDING YANGON FIR",
-      "altitude": "GND \u2013 UNL"
     },
     {
       "id": "J7606/26",
@@ -1680,151 +1667,6 @@
       "altitude": "GND \u2013 600FT AGL"
     },
     {
-      "id": "J7961/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.9225,
-          99.975
-        ],
-        [
-          13.9225,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          99.975
-        ],
-        [
-          13.9225,
-          99.975
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7962/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          99.965
-        ],
-        [
-          13.72277778,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          99.965
-        ],
-        [
-          13.72277778,
-          99.965
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7963/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.48083333,
-          99.8725
-        ],
-        [
-          13.48083333,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          99.8725
-        ],
-        [
-          13.48083333,
-          99.8725
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7964/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.47444444,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.18833333
-        ]
-      ],
-      "altitude": "SFC \u2013 4000FT AMSL"
-    },
-    {
-      "id": "J7965/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612280300/2612280830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          100.35722222
-        ],
-        [
-          13.72277778,
-          100.52388889
-        ],
-        [
-          13.55611111,
-          100.52388889
-        ],
-        [
-          13.55611111,
-          100.35722222
-        ],
-        [
-          13.72277778,
-          100.35722222
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
       "id": "J7971/26",
       "summary": "1100-1300 1700-1900 2300-2359THE UPPER-AIR BALLOON OBSERVATION WILL BE RELEASED AT 124135.0N1005854.1E (THE METEOROLOGY DIVISION, HYDROGRAPHIC DEPARTMENT, ROYAL THAI NAVY (SATTAHIP) CHON BURI PROVINCE) DIRECTION UNKNOWNGND/FL520",
       "validityUtc": "2701012300/2701202359 01 2300-2359, 02-20 0000-0100 0500-0700",
@@ -1864,6 +1706,19 @@
         ]
       ],
       "altitude": "5000FT AMSL \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7981/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612280825/2701281100",
+      "kind": "circle",
+      "center": [
+        18.46722222,
+        97.43888889
+      ],
+      "radiusMeters": 18520.0,
+      "exclusion": "EXCLUDING YANGON FIR",
+      "altitude": "GND \u2013 UNL"
     },
     {
       "id": "J6980/26",
@@ -1963,6 +1818,18 @@
       "altitude": "GND \u2013 394FT AGL"
     },
     {
+      "id": "J7980/26",
+      "summary": "SKY LANTERN (KHOMLOY) WILL BE RELEASED",
+      "validityUtc": "2612311300/2612311500",
+      "kind": "circle",
+      "center": [
+        18.25886389,
+        99.38663333
+      ],
+      "radiusMeters": 18520.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
       "id": "J7871/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612312300/2701010800",
@@ -2059,6 +1926,30 @@
       "altitude": "GND \u2013 2000FT AGL"
     },
     {
+      "id": "J7978/26",
+      "summary": "063305N1014409EGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        6.55138889,
+        101.73583333
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7979/26",
+      "summary": "082426N0995733E RMK: ACFT MAY FILE FPL ON THE AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COOR BTN CIV/MIL ATCGND/10000FT AMSL VTST (TRANG)",
+      "validityUtc": "2701070130/2701090530 DAILY 0830-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
+      "kind": "point",
+      "center": [
+        8.40722222,
+        99.95916667
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
       "id": "J7974/26",
       "summary": "AERIAL PHOTO WILL TAKE PLACE",
       "validityUtc": "2701040000/2701311000 DAILY 0000-1000",
@@ -2151,22 +2042,7 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
-    },
-    {
-      "id": "J7975/26",
-      "validityUtc": "2612280530/2612280700AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "BRG160 AT DIST 31NM FM TL NDB4500FT AMSL/5500FT AMSL"
-    },
-    {
-      "id": "J7976/26",
-      "validityUtc": "2612280630/2612280800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "BRG141 AT DIST 37NM FM TL NDB4500FT AMSL/5500FT AMSL"
-    },
-    {
-      "id": "J7977/26",
-      "validityUtc": "2612280630/2612280805AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL006 AT DIST 60NM FM HHN DVOR -RDL001 AT DIST 46NM FM HHN DVOR5000FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-28T06:31:37+00:00"
+  "syncedAt": "2026-12-28T08:56:20+00:00"
 }
