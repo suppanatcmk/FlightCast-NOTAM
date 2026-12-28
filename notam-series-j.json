@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "reportTime": "05:56",
+  "reportTime": "06:31",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 74,
+  "noticeCount": 75,
   "areas": [
     {
       "id": "J6939/26",
@@ -2160,8 +2160,13 @@
     {
       "id": "J7976/26",
       "validityUtc": "2612280630/2612280800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "BRG141 AT DIST 37NM FM TL NDB4500FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "notice": "BRG141 AT DIST 37NM FM TL NDB4500FT AMSL/5500FT AMSL"
+    },
+    {
+      "id": "J7977/26",
+      "validityUtc": "2612280630/2612280805AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL006 AT DIST 60NM FM HHN DVOR -RDL001 AT DIST 46NM FM HHN DVOR5000FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-28T05:56:20+00:00"
+  "syncedAt": "2026-12-28T06:31:37+00:00"
 }
