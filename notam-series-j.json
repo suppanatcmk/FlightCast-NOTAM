@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "reportTime": "10:56",
+  "reportTime": "12:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 70,
+  "noticeCount": 78,
   "areas": [
     {
       "id": "J6939/26",
@@ -1721,6 +1721,175 @@
       "altitude": "GND \u2013 UNL"
     },
     {
+      "id": "J7984/26",
+      "summary": "082700N0985032E (PLAI PHRAYA AND AO LUEK DISTRICT KRABI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
+      "kind": "point",
+      "center": [
+        8.45,
+        98.84222222
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7986/26",
+      "summary": "063448N1011813E (YALA AND PATTANI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        6.58,
+        101.30361111
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7988/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          100.19055556
+        ],
+        [
+          13.72277778,
+          100.35722222
+        ],
+        [
+          13.55611111,
+          100.35722222
+        ],
+        [
+          13.55611111,
+          100.19055556
+        ],
+        [
+          13.72277778,
+          100.19055556
+        ]
+      ],
+      "altitude": "GND \u2013 3000FT AMSL"
+    },
+    {
+      "id": "J7989/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.9225,
+          99.975
+        ],
+        [
+          13.9225,
+          100.14166667
+        ],
+        [
+          13.75583333,
+          100.14166667
+        ],
+        [
+          13.75583333,
+          99.975
+        ],
+        [
+          13.9225,
+          99.975
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7990/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.72277778,
+          99.965
+        ],
+        [
+          13.72277778,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          100.13166667
+        ],
+        [
+          13.55611111,
+          99.965
+        ],
+        [
+          13.72277778,
+          99.965
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7991/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.48083333,
+          99.8725
+        ],
+        [
+          13.48083333,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          100.03916667
+        ],
+        [
+          13.31416667,
+          99.8725
+        ],
+        [
+          13.48083333,
+          99.8725
+        ]
+      ],
+      "altitude": "GND \u2013 7000FT AMSL"
+    },
+    {
+      "id": "J7992/26",
+      "summary": "WILL TAKE PLACE",
+      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "kind": "polygon",
+      "points": [
+        [
+          13.47444444,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.355
+        ],
+        [
+          13.30777778,
+          100.18833333
+        ],
+        [
+          13.47444444,
+          100.18833333
+        ]
+      ],
+      "altitude": "SFC \u2013 4000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -1891,7 +2060,7 @@
     },
     {
       "id": "J7932/26",
-      "summary": "SKY LANTERN (KHOMLOY) FESTIVAL WILL TAKE PLACE WI 10NM CENTRE 164511.30N1011211.10E DIRECTION UNKNOWNGND/6000FT AGL VTPO (SUKHOTHAI)",
+      "summary": "SKY LANTERN (KHOMLOY) FESTIVAL WILL TAKE PLACE WI 10NM CENTRE 164511.30N1011211.10E DIRECTION UNKNOWNGND/6000FT AGL VTPP (PHITSANULOK)",
       "validityUtc": "2612251100/2701021700 DAILY 1100-1700",
       "kind": "point",
       "center": [
@@ -1900,18 +2069,6 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
-      "id": "J7867/26",
-      "summary": "PAPI FLTCK WILL TAKE PLACE",
-      "validityUtc": "2612280600/2612281100",
-      "kind": "circle",
-      "center": [
-        17.2375,
-        99.81833333
-      ],
-      "radiusMeters": 11112.0,
-      "altitude": "GND \u2013 2000FT AMSL"
     },
     {
       "id": "J7969/26",
@@ -1927,12 +2084,24 @@
     },
     {
       "id": "J7978/26",
-      "summary": "063305N1014409EGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
+      "summary": "063305N1014409EGND/10000FT AMSL VTSK (PATTANI)",
       "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
       "kind": "point",
       "center": [
         6.55138889,
         101.73583333
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7985/26",
+      "summary": "064658N1010851E RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
+      "kind": "point",
+      "center": [
+        6.78277778,
+        101.1475
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 10000FT AMSL"
@@ -2042,7 +2211,12 @@
       "id": "J7718/26",
       "validityUtc": "2702180000/2703032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
+    },
+    {
+      "id": "J7987/26",
+      "validityUtc": "2701041000/2701071400VT D30W AREA 1 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-28T10:56:31+00:00"
+  "syncedAt": "2026-12-28T12:56:16+00:00"
 }
