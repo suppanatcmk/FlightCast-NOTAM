@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "reportTime": "07:56",
+  "reportTime": "09:35",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 88,
+  "noticeCount": 83,
   "areas": [
     {
       "id": "J6939/26",
@@ -1041,39 +1041,6 @@
       "altitude": "GND \u2013 400FT AGL"
     },
     {
-      "id": "J7826/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612210100/2612290900 21-25 29 0100-0900",
-      "kind": "polygon",
-      "points": [
-        [
-          14.79276111,
-          100.80255833
-        ],
-        [
-          14.76471667,
-          100.87661389
-        ],
-        [
-          14.69373889,
-          100.84299167
-        ],
-        [
-          14.721575,
-          100.77187222
-        ],
-        [
-          14.75798333,
-          100.59848333
-        ],
-        [
-          14.79276111,
-          100.80255833
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AGL"
-    },
-    {
       "id": "J7855/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2701010100/2703311100 DAILY 0100-1100",
@@ -1733,151 +1700,6 @@
       "altitude": "GND \u2013 10000FT AMSL"
     },
     {
-      "id": "J7988/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          100.19055556
-        ],
-        [
-          13.72277778,
-          100.35722222
-        ],
-        [
-          13.55611111,
-          100.35722222
-        ],
-        [
-          13.55611111,
-          100.19055556
-        ],
-        [
-          13.72277778,
-          100.19055556
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
-      "id": "J7989/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.9225,
-          99.975
-        ],
-        [
-          13.9225,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          99.975
-        ],
-        [
-          13.9225,
-          99.975
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7990/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          99.965
-        ],
-        [
-          13.72277778,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          99.965
-        ],
-        [
-          13.72277778,
-          99.965
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7991/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.48083333,
-          99.8725
-        ],
-        [
-          13.48083333,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          99.8725
-        ],
-        [
-          13.48083333,
-          99.8725
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J7992/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612290300/2612290830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.47444444,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.18833333
-        ]
-      ],
-      "altitude": "SFC \u2013 4000FT AMSL"
-    },
-    {
       "id": "J7995/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2612291000/2612291300",
@@ -2007,6 +1829,101 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J8012/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2701050530/2701060800 DAILY 0530-0800",
+      "kind": "polygon",
+      "points": [
+        [
+          15.37055556,
+          100.37111111
+        ],
+        [
+          15.20416667,
+          100.39166667
+        ],
+        [
+          15.00555556,
+          98.74694444
+        ],
+        [
+          11.96638889,
+          100.44861111
+        ],
+        [
+          11.88638889,
+          100.29916667
+        ],
+        [
+          15.14027778,
+          98.47361111
+        ],
+        [
+          15.37055556,
+          100.37111111
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
+      "id": "J8013/26",
+      "summary": "RADAR FLTCK WILL TAKE PLACE",
+      "validityUtc": "2701050600/2701060900 DAILY 0600-0900",
+      "kind": "polygon",
+      "points": [
+        [
+          17.25455833,
+          103.98714722
+        ],
+        [
+          17.14138889,
+          104.11465278
+        ],
+        [
+          14.23851667,
+          101.38383611
+        ],
+        [
+          14.3504,
+          101.25625
+        ],
+        [
+          17.25455833,
+          103.98714722
+        ]
+      ],
+      "altitude": "FL290 \u2013 FL310"
+    },
+    {
+      "id": "J8014/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701020300/2701301130 DAILY 0300-1130",
+      "kind": "polygon",
+      "points": [
+        [
+          8.45487222,
+          98.44236667
+        ],
+        [
+          8.45095,
+          98.451425
+        ],
+        [
+          8.44149722,
+          98.44136667
+        ],
+        [
+          8.44413611,
+          98.43396111
+        ],
+        [
+          8.45487222,
+          98.44236667
+        ]
+      ],
+      "altitude": "GND \u2013 1400FT AGL"
     },
     {
       "id": "J6980/26",
@@ -2350,17 +2267,7 @@
       "id": "J8009/26",
       "validityUtc": "2701040900/2701071400DAILY 0900-1400VT D43 TEMPO ACT INCREMENT",
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
-    },
-    {
-      "id": "J8010/26",
-      "validityUtc": "2612290630/2612290800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG192 AT DIST 34NM FM TL NDB -BRG208 AT DIST 50NM FM TL NDB3000FT AMSL/4000FT AMSL"
-    },
-    {
-      "id": "J8011/26",
-      "validityUtc": "2612290630/2612290805AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL018 AT DIST 63NM FM HHN DVOR -RDL023 AT DIST 50NM FM HHN DVOR2500FT AMSL/3500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-29T07:56:12+00:00"
+  "syncedAt": "2026-12-29T09:35:52+00:00"
 }
