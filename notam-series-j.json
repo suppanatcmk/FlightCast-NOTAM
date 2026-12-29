@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "reportTime": "00:01",
+  "reportTime": "01:54",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 76,
+  "noticeCount": 77,
   "areas": [
     {
       "id": "J6939/26",
@@ -1878,6 +1878,18 @@
       "altitude": "SFC \u2013 4000FT AMSL"
     },
     {
+      "id": "J7995/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612291000/2612291300",
+      "kind": "circle",
+      "center": [
+        16.02944444,
+        103.90583333
+      ],
+      "radiusMeters": 1852.0,
+      "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2194,5 +2206,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     }
   ],
-  "syncedAt": "2026-12-29T00:01:02+00:00"
+  "syncedAt": "2026-12-29T01:54:27+00:00"
 }
