@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "reportTime": "01:54",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 77,
+  "noticeCount": 84,
   "areas": [
     {
       "id": "J6939/26",
@@ -1890,6 +1890,125 @@
       "altitude": "GND \u2013 6000FT AGL"
     },
     {
+      "id": "J7997/26",
+      "summary": "082700N0985032E (PLAI PHRAYA AND AO LUEK DISTRICT KRABI PROVINCE) RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        8.45,
+        98.84222222
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7998/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612290700/2612291659 0700-0800 1200-1659",
+      "kind": "polygon",
+      "points": [
+        [
+          15.0,
+          103.56138889
+        ],
+        [
+          14.97805556,
+          103.64388889
+        ],
+        [
+          14.83527778,
+          103.56888889
+        ],
+        [
+          14.85444444,
+          103.48722222
+        ],
+        [
+          15.0,
+          103.56138889
+        ]
+      ],
+      "altitude": "3500FT AMSL \u2013 FL140"
+    },
+    {
+      "id": "J7999/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612290700/2612291659",
+      "kind": "polygon",
+      "points": [
+        [
+          16.1025,
+          103.85
+        ],
+        [
+          16.1025,
+          103.93833333
+        ],
+        [
+          15.56138889,
+          103.93833333
+        ],
+        [
+          14.97805556,
+          103.64388889
+        ],
+        [
+          15.0,
+          103.56138889
+        ],
+        [
+          15.58416667,
+          103.85
+        ],
+        [
+          16.1025,
+          103.85
+        ]
+      ],
+      "altitude": "FL130 \u2013 FL170"
+    },
+    {
+      "id": "J8001/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612301100/2612301230",
+      "kind": "polygon",
+      "points": [
+        [
+          13.71322778,
+          100.45864722
+        ],
+        [
+          13.71114444,
+          100.45929167
+        ],
+        [
+          13.71062778,
+          100.45732222
+        ],
+        [
+          13.71278611,
+          100.45665
+        ],
+        [
+          13.71322778,
+          100.45864722
+        ]
+      ],
+      "altitude": "GND \u2013 700FT AGL"
+    },
+    {
+      "id": "J8002/26",
+      "summary": "092932N0995514E (KO SAMUI DISTRICT SURAT THANI PROVINCE)GND/10000FT AMSL",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 4NM CENTRE",
+      "kind": "point",
+      "center": [
+        9.49222222,
+        99.92055556
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2084,12 +2203,24 @@
     },
     {
       "id": "J7978/26",
-      "summary": "063305N1014409EGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
+      "summary": "063305N1014409EGND/10000FT AMSL VTSK (PATTANI)",
       "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
       "kind": "point",
       "center": [
         6.55138889,
         101.73583333
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 10000FT AMSL"
+    },
+    {
+      "id": "J7996/26",
+      "summary": "064658N1010851E RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/10000FT AMSL VTSN (NAKHON SI TAMMARAT/CHA-IAN)",
+      "validityUtc": "2701070130/2701090530 DAILY 0130-0530MIL AIR DISPLAY WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        6.78277778,
+        101.1475
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 10000FT AMSL"
@@ -2201,10 +2332,15 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     },
     {
-      "id": "J7987/26",
-      "validityUtc": "2701041000/2701071400VT D30W AREA 1 TEMPO ACT INCREMENT",
-      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
+      "id": "J8000/26",
+      "validityUtc": "2612290330/2612290500AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "-BRG192 AT DIST 34NM FM TL NDB -BRG160 AT DIST 31NM FM TL NDB3500FT AMSL/5000FT AMSL"
+    },
+    {
+      "id": "J8003/26",
+      "validityUtc": "2612290330/2612290505AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL005 AT DIST 72NM FM HHN DVOR -RDL006 AT DIST 60NM FM HHN DVOR4000FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-29T01:54:27+00:00"
+  "syncedAt": "2026-12-29T03:56:19+00:00"
 }
