@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 84,
+  "noticeCount": 88,
   "areas": [
     {
       "id": "J6939/26",
@@ -2070,18 +2070,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7931/26",
-      "summary": "MIL AIR EXER WILL TAKE PLACE",
-      "validityUtc": "2612280400/2612290420 28 0400-0420 0700-0720, 29 0400-0420",
-      "kind": "circle",
-      "center": [
-        18.77138889,
-        98.96277778
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 6000FT AMSL"
-    },
-    {
       "id": "J7940/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612280800/2612301659 DAILY 0800-1659",
@@ -2176,6 +2164,18 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 296FT AGL"
+    },
+    {
+      "id": "J8005/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612290442/2612291100",
+      "kind": "circle",
+      "center": [
+        18.742575,
+        100.77445278
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 286FT AGL"
     },
     {
       "id": "J7932/26",
@@ -2332,15 +2332,35 @@
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A03/27 WEF 18 FEB 2027. REVISION OF THAILAND'S SPECIAL USE AIRSPACEGND/UNL"
     },
     {
-      "id": "J8000/26",
-      "validityUtc": "2612290330/2612290500AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG192 AT DIST 34NM FM TL NDB -BRG160 AT DIST 31NM FM TL NDB3500FT AMSL/5000FT AMSL"
+      "id": "J8006/26",
+      "validityUtc": "2701041000/2701071400DAILY 1000-1400VT D30W AREA 1 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/UNL"
     },
     {
-      "id": "J8003/26",
-      "validityUtc": "2612290330/2612290505AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL005 AT DIST 72NM FM HHN DVOR -RDL006 AT DIST 60NM FM HHN DVOR4000FT AMSL/5500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
+      "id": "J8007/26",
+      "validityUtc": "2701041000/2701071400DAILY 1000-1400VT D30W AREA 2 TEMPO ACT INCREMENT",
+      "notice": "RMK:ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BY CIV/MIL ATCGND/UNL"
+    },
+    {
+      "id": "J8008/26",
+      "validityUtc": "2701041000/2701071400DAILY 1000-1400VT D46 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL200"
+    },
+    {
+      "id": "J8009/26",
+      "validityUtc": "2701040900/2701071400DAILY 0900-1400VT D43 TEMPO ACT INCREMENT",
+      "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
+    },
+    {
+      "id": "J8010/26",
+      "validityUtc": "2612290630/2612290800AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "-BRG192 AT DIST 34NM FM TL NDB -BRG208 AT DIST 50NM FM TL NDB3000FT AMSL/4000FT AMSL"
+    },
+    {
+      "id": "J8011/26",
+      "validityUtc": "2612290630/2612290805AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL018 AT DIST 63NM FM HHN DVOR -RDL023 AT DIST 50NM FM HHN DVOR2500FT AMSL/3500FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-29T03:56:19+00:00"
+  "syncedAt": "2026-12-29T05:56:16+00:00"
 }
