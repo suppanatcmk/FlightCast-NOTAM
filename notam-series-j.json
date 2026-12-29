@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "reportTime": "15:56",
+  "reportTime": "17:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 84,
+  "noticeCount": 82,
   "areas": [
     {
       "id": "J6939/26",
@@ -1700,72 +1700,6 @@
       "altitude": "GND \u2013 10000FT AMSL"
     },
     {
-      "id": "J7998/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612290700/2612291659 0700-0800 1200-1659",
-      "kind": "polygon",
-      "points": [
-        [
-          15.0,
-          103.56138889
-        ],
-        [
-          14.97805556,
-          103.64388889
-        ],
-        [
-          14.83527778,
-          103.56888889
-        ],
-        [
-          14.85444444,
-          103.48722222
-        ],
-        [
-          15.0,
-          103.56138889
-        ]
-      ],
-      "altitude": "3500FT AMSL \u2013 FL140"
-    },
-    {
-      "id": "J7999/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612290700/2612291659",
-      "kind": "polygon",
-      "points": [
-        [
-          16.1025,
-          103.85
-        ],
-        [
-          16.1025,
-          103.93833333
-        ],
-        [
-          15.56138889,
-          103.93833333
-        ],
-        [
-          14.97805556,
-          103.64388889
-        ],
-        [
-          15.0,
-          103.56138889
-        ],
-        [
-          15.58416667,
-          103.85
-        ],
-        [
-          16.1025,
-          103.85
-        ]
-      ],
-      "altitude": "FL130 \u2013 FL170"
-    },
-    {
       "id": "J8001/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612301100/2612301230",
@@ -2366,5 +2300,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
     }
   ],
-  "syncedAt": "2026-12-29T15:56:41+00:00"
+  "syncedAt": "2026-12-29T17:56:14+00:00"
 }
