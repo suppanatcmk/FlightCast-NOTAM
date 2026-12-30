@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "reportTime": "01:56",
+  "reportTime": "03:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 82,
+  "noticeCount": 86,
   "areas": [
     {
       "id": "J6939/26",
@@ -1981,6 +1981,30 @@
       "altitude": "GND \u2013 3000FT AMSL"
     },
     {
+      "id": "J8020/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612300300/2612301500",
+      "kind": "circle",
+      "center": [
+        13.17393056,
+        100.91968889
+      ],
+      "radiusMeters": 148.16,
+      "altitude": "GND \u2013 900FT AGL"
+    },
+    {
+      "id": "J8023/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612311000/2612311659",
+      "kind": "circle",
+      "center": [
+        13.72138611,
+        100.51708056
+      ],
+      "radiusMeters": 92.6,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
       "id": "J6980/26",
       "summary": "TEMPO RESTRICTED AREA ACT",
       "validityUtc": "2609300210/2612311659",
@@ -2124,6 +2148,18 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 296FT AGL"
+    },
+    {
+      "id": "J8022/26",
+      "summary": "SKY LANTERN (KHOMLOY) WILL BE RELEASED AT 184417.33N1004706.23E DIRECTION UNKNOWNGND/6000FT AGL VTPB (PHETCHABUN)",
+      "validityUtc": "2612311500/2612311800",
+      "kind": "point",
+      "center": [
+        18.73814722,
+        100.78506389
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 6000FT AGL"
     },
     {
       "id": "J7932/26",
@@ -2298,7 +2334,12 @@
       "id": "J8009/26",
       "validityUtc": "2701040900/2701071400DAILY 0900-1400VT D43 TEMPO ACT INCREMENT",
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
+    },
+    {
+      "id": "J8021/26",
+      "validityUtc": "2612300315/2612300445AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "-BRG141 AT DIST 37NM FM TL NDB -BRG160 AT DIST 31NM FM TL NDB3000FT AMSL/5000FT AMSL"
     }
   ],
-  "syncedAt": "2026-12-30T01:56:25+00:00"
+  "syncedAt": "2026-12-30T03:56:19+00:00"
 }
