@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "reportTime": "05:56",
+  "reportTime": "06:25",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 88,
   "areas": [
@@ -2358,5 +2358,5 @@
       "notice": "WILL TAKE PLACE ON -RDL005 AT DIST 72NM FM HHN DVOR -RDL006 AT DIST 60NM FM HHN DVOR4000FT AMSL/5000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-30T05:56:25+00:00"
+  "syncedAt": "2026-12-30T06:25:26+00:00"
 }
