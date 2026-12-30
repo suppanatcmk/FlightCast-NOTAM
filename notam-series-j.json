@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "reportTime": "15:09",
+  "reportTime": "19:22",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 81,
+  "noticeCount": 80,
   "areas": [
     {
       "id": "J6939/26",
@@ -1984,18 +1984,6 @@
       "altitude": "GND \u2013 3000FT AGL"
     },
     {
-      "id": "J7940/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612280800/2612301659 DAILY 0800-1659",
-      "kind": "circle",
-      "center": [
-        18.28902778,
-        99.489
-      ],
-      "radiusMeters": 407.44,
-      "altitude": "GND \u2013 400FT AGL"
-    },
-    {
       "id": "J7980/26",
       "summary": "SKY LANTERN (KHOMLOY) WILL BE RELEASED",
       "validityUtc": "2612311300/2612311500",
@@ -2254,5 +2242,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2026-12-30T15:09:47+00:00"
+  "syncedAt": "2026-12-30T19:22:25+00:00"
 }
