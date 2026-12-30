@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "reportTime": "06:25",
+  "reportTime": "08:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 88,
+  "noticeCount": 84,
   "areas": [
     {
       "id": "J6939/26",
@@ -1836,151 +1836,6 @@
       "altitude": "GND \u2013 1400FT AGL"
     },
     {
-      "id": "J8015/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612300300/2612300830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.9225,
-          99.975
-        ],
-        [
-          13.9225,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          99.975
-        ],
-        [
-          13.9225,
-          99.975
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J8016/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612300300/2612300830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          99.965
-        ],
-        [
-          13.72277778,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          99.965
-        ],
-        [
-          13.72277778,
-          99.965
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J8017/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612300300/2612300830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.48083333,
-          99.8725
-        ],
-        [
-          13.48083333,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          99.8725
-        ],
-        [
-          13.48083333,
-          99.8725
-        ]
-      ],
-      "altitude": "GND \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J8018/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612300300/2612300830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.47444444,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.18833333
-        ]
-      ],
-      "altitude": "SFC \u2013 4000FT AMSL"
-    },
-    {
-      "id": "J8019/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2612300300/2612300830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          100.35722222
-        ],
-        [
-          13.72277778,
-          100.52388889
-        ],
-        [
-          13.55611111,
-          100.52388889
-        ],
-        [
-          13.55611111,
-          100.35722222
-        ],
-        [
-          13.72277778,
-          100.35722222
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
       "id": "J8020/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612300300/2612301500",
@@ -2015,6 +1870,18 @@
       ],
       "radiusMeters": 3704.0,
       "altitude": "GND \u2013 500FT AGL"
+    },
+    {
+      "id": "J8029/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612311300/2612311710",
+      "kind": "circle",
+      "center": [
+        8.68276667,
+        99.94634444
+      ],
+      "radiusMeters": 3148.4,
+      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7727/26",
@@ -2100,6 +1967,30 @@
       ],
       "radiusMeters": 18520.0,
       "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J8030/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701010800/2701011659",
+      "kind": "circle",
+      "center": [
+        18.289,
+        99.489
+      ],
+      "radiusMeters": 111.12,
+      "altitude": "GND \u2013 394FT AGL"
+    },
+    {
+      "id": "J8033/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701021000/2701031500 DAILY 1000-1500",
+      "kind": "circle",
+      "center": [
+        18.29323611,
+        99.50082222
+      ],
+      "radiusMeters": 74.08,
+      "altitude": "GND \u2013 148FT AGL"
     },
     {
       "id": "J7871/26",
@@ -2343,20 +2234,10 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
     },
     {
-      "id": "J8026/26",
-      "validityUtc": "2612300615/2612300745AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG205 AT DIST 88NM FM TL NDB -BRG208 AT DIST 50NM FM TL NDB3000FT AMSL/5000FT AMSL"
-    },
-    {
       "id": "J8027/26",
       "validityUtc": "2612300515/2703311659VT R3 ACTGND/6000FT AMSL",
       "notice": ""
-    },
-    {
-      "id": "J8028/26",
-      "validityUtc": "2612300615/2612300750AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL005 AT DIST 72NM FM HHN DVOR -RDL006 AT DIST 60NM FM HHN DVOR4000FT AMSL/5000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-30T06:25:26+00:00"
+  "syncedAt": "2026-12-30T08:56:29+00:00"
 }
