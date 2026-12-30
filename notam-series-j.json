@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 86,
+  "noticeCount": 88,
   "areas": [
     {
       "id": "J6939/26",
@@ -2005,16 +2005,16 @@
       "altitude": "GND \u2013 1000FT AGL"
     },
     {
-      "id": "J6980/26",
-      "summary": "TEMPO RESTRICTED AREA ACT",
-      "validityUtc": "2609300210/2612311659",
+      "id": "J8024/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2612301100/2612311600 DAILY 1100-1600",
       "kind": "circle",
       "center": [
-        13.92395,
-        100.62030833
+        12.93898056,
+        100.88375556
       ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 3000FT AGL"
+      "radiusMeters": 3704.0,
+      "altitude": "GND \u2013 500FT AGL"
     },
     {
       "id": "J7727/26",
@@ -2027,6 +2027,18 @@
       ],
       "radiusMeters": 9260.0,
       "altitude": "GND \u2013 8000FT AMSL"
+    },
+    {
+      "id": "J8025/26",
+      "summary": "TEMPO RESTRICTED AREA ACT",
+      "validityUtc": "2612300509/2703311659",
+      "kind": "circle",
+      "center": [
+        13.92395,
+        100.62030833
+      ],
+      "radiusMeters": 926.0,
+      "altitude": "GND \u2013 3000FT AGL"
     },
     {
       "id": "J7604/26",
@@ -2301,11 +2313,6 @@
   ],
   "unmapped": [
     {
-      "id": "J6983/26",
-      "validityUtc": "2609300315/2612311659VT R3 ACTGND/6000FT AMSL",
-      "notice": ""
-    },
-    {
       "id": "J7717/26",
       "validityUtc": "2701210000/2702032359",
       "notice": "TRIGGER NOTAM-AIRAC AIP SUP A02/27 WEF 21 JAN 2027 TIL 01 JAN 2028.THE UPPER-AIR BALLOON OBS IN BANGKOK FIR 2027-2028 ROYAL THAI NAVY (SATTAHIP WMO CODE 48477)GND/FL520"
@@ -2336,10 +2343,20 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350"
     },
     {
-      "id": "J8021/26",
-      "validityUtc": "2612300315/2612300445AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
-      "notice": "-BRG141 AT DIST 37NM FM TL NDB -BRG160 AT DIST 31NM FM TL NDB3000FT AMSL/5000FT AMSL"
+      "id": "J8026/26",
+      "validityUtc": "2612300615/2612300745AIRSPACE RESERVATION RAINMAKING WILL TAKE PLACE ON",
+      "notice": "-BRG205 AT DIST 88NM FM TL NDB -BRG208 AT DIST 50NM FM TL NDB3000FT AMSL/5000FT AMSL"
+    },
+    {
+      "id": "J8027/26",
+      "validityUtc": "2612300515/2703311659VT R3 ACTGND/6000FT AMSL",
+      "notice": ""
+    },
+    {
+      "id": "J8028/26",
+      "validityUtc": "2612300615/2612300750AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
+      "notice": "WILL TAKE PLACE ON -RDL005 AT DIST 72NM FM HHN DVOR -RDL006 AT DIST 60NM FM HHN DVOR4000FT AMSL/5000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2026-12-30T03:56:19+00:00"
+  "syncedAt": "2026-12-30T05:56:25+00:00"
 }
