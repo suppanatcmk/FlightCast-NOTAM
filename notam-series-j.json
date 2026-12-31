@@ -1,90 +1,9 @@
 {
   "date": "2026-12-31",
-  "reportTime": "16:56",
+  "reportTime": "18:45",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 80,
+  "noticeCount": 61,
   "areas": [
-    {
-      "id": "J6996/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2610012200/2612311659",
-      "kind": "circle",
-      "center": [
-        14.8779,
-        103.4983
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 3500FT AMSL"
-    },
-    {
-      "id": "J6997/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2610012200/2612311659",
-      "kind": "polygon",
-      "points": [
-        [
-          14.78472222,
-          103.50527778
-        ],
-        [
-          14.59472222,
-          105.21277778
-        ],
-        [
-          14.36138889,
-          105.21277778
-        ],
-        [
-          14.36472222,
-          105.15083333
-        ],
-        [
-          14.24416667,
-          105.12138889
-        ],
-        [
-          14.24472222,
-          105.04611111
-        ],
-        [
-          14.41583333,
-          105.00444444
-        ],
-        [
-          14.45611111,
-          104.74277778
-        ],
-        [
-          14.38138889,
-          104.47861111
-        ],
-        [
-          14.41777778,
-          104.27333333
-        ],
-        [
-          14.36222222,
-          103.95194444
-        ],
-        [
-          14.46166667,
-          103.69611111
-        ],
-        [
-          14.3225,
-          103.09944444
-        ],
-        [
-          14.4225,
-          103.09944444
-        ],
-        [
-          14.78472222,
-          103.50527778
-        ]
-      ],
-      "altitude": "8000FT AMSL \u2013 FL170"
-    },
     {
       "id": "J7220/26",
       "summary": "PARAGLIDING WILL TAKE PLACE",
@@ -113,35 +32,6 @@
         ]
       ],
       "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
-      "id": "J7533/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612311300/2612311659",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72381944,
-          100.52881944
-        ],
-        [
-          13.7235,
-          100.52893889
-        ],
-        [
-          13.72316944,
-          100.52814167
-        ],
-        [
-          13.72361389,
-          100.52796389
-        ],
-        [
-          13.72381944,
-          100.52881944
-        ]
-      ],
-      "altitude": "GND \u2013 1100FT AGL"
     },
     {
       "id": "J7535/26",
@@ -502,18 +392,6 @@
       ],
       "radiusMeters": 2444.64,
       "altitude": "GND \u2013 700FT AGL"
-    },
-    {
-      "id": "J7805/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612291500/2612311659 29 30 1500-1659, 31 0400-1200 1630-1659",
-      "kind": "circle",
-      "center": [
-        8.66430556,
-        98.24430556
-      ],
-      "radiusMeters": 1018.6,
-      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7814/26",
@@ -976,42 +854,6 @@
       "altitude": "FL200 \u2013 FL250"
     },
     {
-      "id": "J7859/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612221200/2612311800 22-30 1200-1500, 31 1600-1800",
-      "kind": "circle",
-      "center": [
-        14.96279167,
-        103.08504722
-      ],
-      "radiusMeters": 370.4,
-      "altitude": "GND \u2013 1700FT AGL"
-    },
-    {
-      "id": "J7873/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612281500/2612311800 28 29 30 1500-1659, 31 1600-1800",
-      "kind": "circle",
-      "center": [
-        13.72685278,
-        100.54851111
-      ],
-      "radiusMeters": 370.4,
-      "altitude": "GND \u2013 900FT AGL"
-    },
-    {
-      "id": "J7893/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612310900/2612311659",
-      "kind": "circle",
-      "center": [
-        13.74168056,
-        100.54561944
-      ],
-      "radiusMeters": 37.04,
-      "altitude": "GND \u2013 900FT AGL"
-    },
-    {
       "id": "J7897/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2612240100/2702281030 DAILY 0100-1030",
@@ -1047,42 +889,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7898/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311600/2612311720",
-      "kind": "circle",
-      "center": [
-        13.55939167,
-        100.28524444
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J7899/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311659/2612311710",
-      "kind": "circle",
-      "center": [
-        13.57239444,
-        100.29031944
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J7939/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612250750/2612311659 25 0750-1659, 26-31 0700-1659",
-      "kind": "circle",
-      "center": [
-        13.72677778,
-        100.51258333
-      ],
-      "radiusMeters": 1018.6,
-      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7960/26",
@@ -1280,42 +1086,6 @@
         ]
       ],
       "altitude": "GND \u2013 1400FT AGL"
-    },
-    {
-      "id": "J8023/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612311000/2612311659",
-      "kind": "circle",
-      "center": [
-        13.72138611,
-        100.51708056
-      ],
-      "radiusMeters": 92.6,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J8029/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311300/2612311710",
-      "kind": "circle",
-      "center": [
-        8.68276667,
-        99.94634444
-      ],
-      "radiusMeters": 3148.4,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J8035/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311200/2612311700",
-      "kind": "circle",
-      "center": [
-        10.35222222,
-        99.24235833
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J8043/26",
@@ -1576,18 +1346,6 @@
       "altitude": "GND \u2013 82FT AGL"
     },
     {
-      "id": "J7933/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612310500/2612311800",
-      "kind": "circle",
-      "center": [
-        18.77626944,
-        100.77085
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 296FT AGL"
-    },
-    {
       "id": "J7934/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2701012300/2701020500",
@@ -1610,66 +1368,6 @@
       ],
       "radiusMeters": 926.0,
       "altitude": "GND \u2013 296FT AGL"
-    },
-    {
-      "id": "J8022/26",
-      "summary": "SKY LANTERN (KHOMLOY) WILL BE RELEASED AT 184417.33N1004706.23E DIRECTION UNKNOWNGND/6000FT AGL VTCT (CHIANG RAI/MAE FAH LUANG-CHIANG RAI INTL AIRPORT)",
-      "validityUtc": "2612311500/2612311800",
-      "kind": "point",
-      "center": [
-        18.73814722,
-        100.78506389
-      ],
-      "pointRole": "location",
-      "altitude": "GND \u2013 6000FT AGL"
-    },
-    {
-      "id": "J8052/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311646/2612311715",
-      "kind": "circle",
-      "center": [
-        19.92327778,
-        99.82168056
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J8053/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311659/2612311720",
-      "kind": "circle",
-      "center": [
-        19.92374444,
-        99.85444722
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J8054/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311659/2612311720",
-      "kind": "circle",
-      "center": [
-        19.92478333,
-        99.8674
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
-    },
-    {
-      "id": "J8055/26",
-      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
-      "validityUtc": "2612311700/2612311715",
-      "kind": "circle",
-      "center": [
-        19.90663611,
-        99.82677778
-      ],
-      "radiusMeters": 2778.0,
-      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7932/26",
@@ -1834,5 +1532,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2026-12-31T16:56:19+00:00"
+  "syncedAt": "2026-12-31T18:45:20+00:00"
 }
