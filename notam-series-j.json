@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "reportTime": "12:56",
+  "reportTime": "14:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 78,
+  "noticeCount": 82,
   "areas": [
     {
       "id": "J6996/26",
@@ -1637,7 +1637,7 @@
     },
     {
       "id": "J8022/26",
-      "summary": "SKY LANTERN (KHOMLOY) WILL BE RELEASED AT 184417.33N1004706.23E DIRECTION UNKNOWNGND/6000FT AGL VTPB (PHETCHABUN)",
+      "summary": "SKY LANTERN (KHOMLOY) WILL BE RELEASED AT 184417.33N1004706.23E DIRECTION UNKNOWNGND/6000FT AGL VTCT (CHIANG RAI/MAE FAH LUANG-CHIANG RAI INTL AIRPORT)",
       "validityUtc": "2612311500/2612311800",
       "kind": "point",
       "center": [
@@ -1646,6 +1646,54 @@
       ],
       "pointRole": "location",
       "altitude": "GND \u2013 6000FT AGL"
+    },
+    {
+      "id": "J8052/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612311646/2612311715",
+      "kind": "circle",
+      "center": [
+        19.92327778,
+        99.82168056
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J8053/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612311659/2612311720",
+      "kind": "circle",
+      "center": [
+        19.92374444,
+        99.85444722
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J8054/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612311659/2612311720",
+      "kind": "circle",
+      "center": [
+        19.92478333,
+        99.8674
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
+    },
+    {
+      "id": "J8055/26",
+      "summary": "FIREWORKS DISPLAY WILL TAKE PLACE",
+      "validityUtc": "2612311700/2612311715",
+      "kind": "circle",
+      "center": [
+        19.90663611,
+        99.82677778
+      ],
+      "radiusMeters": 2778.0,
+      "altitude": "GND \u2013 1000FT AGL"
     },
     {
       "id": "J7932/26",
@@ -1810,5 +1858,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2026-12-31T12:56:37+00:00"
+  "syncedAt": "2026-12-31T14:56:13+00:00"
 }
