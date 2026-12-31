@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "reportTime": "02:42",
+  "reportTime": "04:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 82,
   "areas": [
@@ -2283,5 +2283,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2026-12-31T02:42:19+00:00"
+  "syncedAt": "2026-12-31T04:56:17+00:00"
 }
