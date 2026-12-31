@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "reportTime": "00:56",
+  "reportTime": "02:42",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 80,
+  "noticeCount": 82,
   "areas": [
     {
       "id": "J6939/26",
@@ -1935,6 +1935,47 @@
       "altitude": "4000FT AMSL \u2013 7000FT AMSL"
     },
     {
+      "id": "J8043/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701010130/2701010140",
+      "kind": "polygon",
+      "points": [
+        [
+          17.08800556,
+          102.70103611
+        ],
+        [
+          17.08793611,
+          102.70931389
+        ],
+        [
+          17.07594167,
+          102.70921111
+        ],
+        [
+          17.07596389,
+          102.70096111
+        ],
+        [
+          17.08800556,
+          102.70103611
+        ]
+      ],
+      "altitude": "GND \u2013 600FT AGL"
+    },
+    {
+      "id": "J8044/26",
+      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
+      "validityUtc": "2701020100/2701021100",
+      "kind": "circle",
+      "center": [
+        17.08093333,
+        102.70613333
+      ],
+      "radiusMeters": 92.6,
+      "altitude": "GND \u2013 600FT AGL"
+    },
+    {
       "id": "J7727/26",
       "summary": "09 0050-0120 0135-0150 0235-0250 0335-0350 0535-0550 0620-0635 0810-0825MIL AIR DISPLAY WILL TAKE PLACE",
       "validityUtc": "2701080050/2701090825 08 0050-0120 0150-0205 0250-0320 0600-0615,",
@@ -2242,5 +2283,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2026-12-31T00:56:32+00:00"
+  "syncedAt": "2026-12-31T02:42:19+00:00"
 }
