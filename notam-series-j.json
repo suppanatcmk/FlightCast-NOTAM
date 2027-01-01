@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "reportTime": "08:19",
+  "reportTime": "09:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 59,
+  "noticeCount": 54,
   "areas": [
     {
       "id": "J7220/26",
@@ -1088,151 +1088,6 @@
       "altitude": "GND \u2013 600FT AGL"
     },
     {
-      "id": "J8047/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2701010300/2701010830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.9225,
-          99.975
-        ],
-        [
-          13.9225,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          100.14166667
-        ],
-        [
-          13.75583333,
-          99.975
-        ],
-        [
-          13.9225,
-          99.975
-        ]
-      ],
-      "altitude": "4000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J8048/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2701010300/2701010830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          99.965
-        ],
-        [
-          13.72277778,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          100.13166667
-        ],
-        [
-          13.55611111,
-          99.965
-        ],
-        [
-          13.72277778,
-          99.965
-        ]
-      ],
-      "altitude": "4000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J8049/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2701010300/2701010830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.48083333,
-          99.8725
-        ],
-        [
-          13.48083333,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          100.03916667
-        ],
-        [
-          13.31416667,
-          99.8725
-        ],
-        [
-          13.48083333,
-          99.8725
-        ]
-      ],
-      "altitude": "4000FT AMSL \u2013 7000FT AMSL"
-    },
-    {
-      "id": "J8050/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2701010300/2701010830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.47444444,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.355
-        ],
-        [
-          13.30777778,
-          100.18833333
-        ],
-        [
-          13.47444444,
-          100.18833333
-        ]
-      ],
-      "altitude": "SFC \u2013 4000FT AMSL"
-    },
-    {
-      "id": "J8051/26",
-      "summary": "WILL TAKE PLACE",
-      "validityUtc": "2701010300/2701010830 AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "kind": "polygon",
-      "points": [
-        [
-          13.72277778,
-          100.35722222
-        ],
-        [
-          13.72277778,
-          100.52388889
-        ],
-        [
-          13.55611111,
-          100.52388889
-        ],
-        [
-          13.55611111,
-          100.35722222
-        ],
-        [
-          13.72277778,
-          100.35722222
-        ]
-      ],
-      "altitude": "GND \u2013 3000FT AMSL"
-    },
-    {
       "id": "J0004/27",
       "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)",
       "validityUtc": "2701012300/2701020100 HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
@@ -1491,5 +1346,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2027-01-01T08:19:12+00:00"
+  "syncedAt": "2027-01-01T09:56:16+00:00"
 }
