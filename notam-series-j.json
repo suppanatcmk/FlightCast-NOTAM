@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "reportTime": "06:56",
+  "reportTime": "08:19",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
   "noticeCount": 59,
   "areas": [
@@ -1233,6 +1233,18 @@
       "altitude": "GND \u2013 3000FT AMSL"
     },
     {
+      "id": "J0004/27",
+      "summary": "170204.40N0994147.40E (BAN DAN LAN HOI, KHIRI MAT, SI SAMRONG, MUEANG DISTRICT SUKHOTHAI PROVINCE)GND/3000FT AGL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)",
+      "validityUtc": "2701012300/2701020100 HOT AIR BALLOON WILL TAKE PLACE RADIUS 5NM CENTRE",
+      "kind": "point",
+      "center": [
+        17.03455556,
+        99.6965
+      ],
+      "pointRole": "location",
+      "altitude": "GND \u2013 3000FT AGL"
+    },
+    {
       "id": "J7727/26",
       "summary": "09 0050-0120 0135-0150 0235-0250 0335-0350 0535-0550 0620-0635 0810-0825MIL AIR DISPLAY WILL TAKE PLACE",
       "validityUtc": "2701080050/2701090825 08 0050-0120 0150-0205 0250-0320 0600-0615,",
@@ -1291,18 +1303,6 @@
       ],
       "radiusMeters": 74.08,
       "altitude": "GND \u2013 148FT AGL"
-    },
-    {
-      "id": "J7871/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2612312300/2701010800",
-      "kind": "circle",
-      "center": [
-        18.83829167,
-        100.80404167
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 82FT AGL"
     },
     {
       "id": "J7934/26",
@@ -1491,5 +1491,5 @@
       "notice": ""
     }
   ],
-  "syncedAt": "2027-01-01T06:56:33+00:00"
+  "syncedAt": "2027-01-01T08:19:12+00:00"
 }
