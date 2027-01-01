@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "reportTime": "04:56",
+  "reportTime": "06:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 60,
+  "noticeCount": 59,
   "areas": [
     {
       "id": "J7220/26",
@@ -1489,12 +1489,7 @@
       "id": "J8027/26",
       "validityUtc": "2612300515/2703311659VT R3 ACTGND/6000FT AMSL",
       "notice": ""
-    },
-    {
-      "id": "J0003/27",
-      "validityUtc": "2701010332/2701010505AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL073 AT DIST 83NM FM HHN DVOR -RDL068 AT DIST 30NM FM HHN DVOR5000FT AMSL/6000FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2027-01-01T04:56:22+00:00"
+  "syncedAt": "2027-01-01T06:56:33+00:00"
 }
