@@ -1,8 +1,8 @@
 {
   "date": "2027-01-02",
-  "reportTime": "03:56",
+  "reportTime": "05:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 58,
+  "noticeCount": 56,
   "areas": [
     {
       "id": "J7220/26",
@@ -1281,18 +1281,6 @@
       "altitude": "GND \u2013 148FT AGL"
     },
     {
-      "id": "J7934/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2701012300/2701020500",
-      "kind": "circle",
-      "center": [
-        18.83922778,
-        100.80380278
-      ],
-      "radiusMeters": 926.0,
-      "altitude": "GND \u2013 99FT AGL"
-    },
-    {
       "id": "J7935/26",
       "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
       "validityUtc": "2701161235/2701161400",
@@ -1465,12 +1453,7 @@
       "id": "J8027/26",
       "validityUtc": "2612300515/2703311659VT R3 ACTGND/6000FT AMSL",
       "notice": ""
-    },
-    {
-      "id": "J0011/27",
-      "validityUtc": "2701020300/2701020505AIRSPACE RESERVATION WATER SPRAY TO CLEAN AIR POLLUTION",
-      "notice": "WILL TAKE PLACE ON -RDL344 AT DIST 69NM FM HHN DVOR -RDL344 AT DIST 58NM FM HHN DVOR6600FT AMSL/7600FT AMSL VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2027-01-02T03:56:14+00:00"
+  "syncedAt": "2027-01-02T05:56:22+00:00"
 }
