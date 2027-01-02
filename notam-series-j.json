@@ -1,8 +1,8 @@
 {
   "date": "2027-01-02",
-  "reportTime": "09:56",
+  "reportTime": "11:56",
   "source": "https://notamthai.aerothai.aero/ResultSummaryBySeries.aspx",
-  "noticeCount": 53,
+  "noticeCount": 51,
   "areas": [
     {
       "id": "J7220/26",
@@ -271,18 +271,6 @@
         ]
       ],
       "altitude": "GND \u2013 3500FT AGL"
-    },
-    {
-      "id": "J7666/26",
-      "summary": "PJE WILL TAKE PLACE",
-      "validityUtc": "2612080230/2701051130 DEC 08 0230-1130, 09-JAN 05 0030-1130",
-      "kind": "circle",
-      "center": [
-        17.50480556,
-        103.54958333
-      ],
-      "radiusMeters": 9260.0,
-      "altitude": "GND \u2013 FL130"
     },
     {
       "id": "J7677/26",
@@ -1076,18 +1064,6 @@
       "altitude": "GND \u2013 1400FT AGL"
     },
     {
-      "id": "J8044/26",
-      "summary": "UNMANNED AIRCRAFT WILL TAKE PLACE",
-      "validityUtc": "2701020100/2701021100",
-      "kind": "circle",
-      "center": [
-        17.08093333,
-        102.70613333
-      ],
-      "radiusMeters": 92.6,
-      "altitude": "GND \u2013 600FT AGL"
-    },
-    {
       "id": "J7727/26",
       "summary": "09 0050-0120 0135-0150 0235-0250 0335-0350 0535-0550 0620-0635 0810-0825MIL AIR DISPLAY WILL TAKE PLACE",
       "validityUtc": "2701080050/2701090825 08 0050-0120 0150-0205 0250-0320 0600-0615,",
@@ -1320,5 +1296,5 @@
       "notice": "RMK: ACFT MAY FILE FPL ON AFFECTED RTE BUT EXP RADAR VECTORED BY ATC SUBJECTED TO COORDINATION BTN CIV/MIL ATCGND/FL350 VTBD (BANGKOK/DON MUEANG INTL AIRPORT)"
     }
   ],
-  "syncedAt": "2027-01-02T09:56:40+00:00"
+  "syncedAt": "2027-01-02T11:56:32+00:00"
 }
